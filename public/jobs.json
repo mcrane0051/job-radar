@@ -1,89 +1,6 @@
 {
   "jobs": [
     {
-      "id": "job-rpdnrt",
-      "title": "Senior Product Designer",
-      "company": "Apollo GraphQL",
-      "companyDomain": "apollographql.com",
-      "industry": "Developer Tools, Cloud Infrastructure, B2B SaaS",
-      "location": "Remote (U.S.)",
-      "postedAt": "2026-11-13",
-      "fitScore": 9,
-      "fitTier": "Strong Fit",
-      "fitExplanation": "Michael's 10+ years of experience, including leading product design for complex B2B SaaS and marketplace infrastructure, aligns strongly with this role. His expertise in complex data systems, 0-to-1 discovery, the full design lifecycle, and design systems is highly relevant to designing for developer tools and intricate workflows. Michael's background in visual craft is also a good match for bringing clarity to technical products, and his focus on trustworthiness in high-stakes problem spaces is directly applicable to designing for technical users and data integrity. The remote U.S. location is a preferred work arrangement.",
-      "source": "Dynamite Jobs",
-      "applyUrl": "N/A",
-      "isOffLinkedIn": false,
-      "jobDescription": "Apollo GraphQL is seeking a Senior Product Designer to enhance their platform, which enables engineering teams to build and deploy products using GraphQL APIs more efficiently. This role involves designing for complex developer tools, covering the entire process from initial discovery to product launch. Key areas of focus include core product interfaces, developer onboarding, maintaining the design system, and developing new AI-powered agentic products.\n\nCore Responsibilities:\n*   Lead the design of specific workflows within developer tools, overseeing the full design process from research and discovery through to shipment.\n*   Collaborate closely with Product Managers and Engineers on a daily basis to define product scope and make critical trade-offs.\n*   Develop and iterate on V1 solutions to deliver value rapidly, refining designs based on usage data and feedback.\n*   Focus on the intricate details of technical products, including various states, edge cases, error handling, and permissions, to build user trust.\n*   Contribute to and facilitate the migration of product surfaces onto the existing design system.\n\nRequirements:\n*   A minimum of 5 years of experience in software design, with a focus on product or UX design.\n*   A portfolio demonstrating a track record of shipped products.\n*   Experience in designing complex products, particularly for technical users in domains such as developer tools, infrastructure, data, security, identity, or APIs.\n*   Proven ability to own features or workflows from end-to-end, from discovery to launch.\n*   Strong skills in visual design, interaction design, and overall craft.\n*   Comfort working effectively through ambiguity within a defined problem area.",
-      "specialty": "",
-      "salary": "$150k - $180k",
-      "keywords": [
-        {
-          "keyword": "Product Design",
-          "inProfile": true,
-          "relevance": "required",
-          "note": "10+ years experience, Lead Product Designer"
-        },
-        {
-          "keyword": "B2B SaaS",
-          "inProfile": true,
-          "relevance": "required",
-          "note": "Specializes in complex B2B SaaS products"
-        },
-        {
-          "keyword": "Developer Tools",
-          "inProfile": true,
-          "relevance": "required",
-          "note": "Industry expertise and experience in complex systems"
-        },
-        {
-          "keyword": "Complex Products",
-          "inProfile": true,
-          "relevance": "required",
-          "note": "Specializes in making complex systems delightful and tactile"
-        },
-        {
-          "keyword": "0-to-1",
-          "inProfile": true,
-          "relevance": "required",
-          "note": "Operates effectively from ambiguous 0-to-1 discovery"
-        },
-        {
-          "keyword": "Design Systems",
-          "inProfile": true,
-          "relevance": "required",
-          "note": "Experience in shaping and establishing scalable design systems"
-        },
-        {
-          "keyword": "Visual Design",
-          "inProfile": true,
-          "relevance": "required",
-          "note": "Strong visual eye, trained in graphic design, brings clarity and polish"
-        },
-        {
-          "keyword": "Interaction Design",
-          "inProfile": true,
-          "relevance": "required",
-          "note": "Tactile interaction design, high-fidelity interactive prototyping"
-        },
-        {
-          "keyword": "User Research",
-          "inProfile": true,
-          "relevance": "required",
-          "note": "Conducts user research, affinity mapping, stakeholder workshops"
-        },
-        {
-          "keyword": "Figma",
-          "inProfile": true,
-          "relevance": "required",
-          "note": "Proficient in Figma, Figma Make"
-        }
-      ],
-      "status": "New",
-      "scannedAt": "2026-11-14T17:09:10.315Z",
-      "isNew": false
-    },
-    {
       "id": "job-hkox0d",
       "title": "Senior Product Designer",
       "company": "Grafana Labs",
@@ -417,95 +334,6 @@
       ],
       "status": "New",
       "scannedAt": "2026-11-18T19:24:54.065Z",
-      "isNew": false
-    },
-    {
-      "id": "job-dq6kpj",
-      "title": "Senior Product Designer",
-      "company": "Félix",
-      "companyDomain": "felixpago.com",
-      "industry": "Fintech, B2B SaaS",
-      "location": "Remote",
-      "postedAt": "2026-11-13",
-      "fitScore": 8,
-      "fitTier": "Good Fit",
-      "fitExplanation": "Michael's extensive experience in FinTech (payment reconciliation, transactional flows, contract management) and complex B2B SaaS environments makes this a strong industry and domain match. His deep background in visual systems and design systems, coupled with his ability to make complex financial systems trustworthy and clear, aligns well with the role's focus on standardizing money presentation and integrating compliance into design. Michael's use of AI tools also resonates with the job's mention of an AI-native workflow. While the role is currently remote, the possibility of a future hybrid transition without specified eligible locations for Michael slightly reduces the overall fit score.",
-      "source": "Google Search",
-      "applyUrl": "N/A",
-      "isOffLinkedIn": false,
-      "jobDescription": "Félix, a Series C fintech company backed by over $300 million, is actively seeking a Senior Product Designer specializing in Design Systems. The role's core mission is to build an essential financial companion for Latinos in the U.S., focusing on cross-border money movement and expanding into broader financial services. This position involves owning the end-to-end design system, defining the company's visual language, and shaping the architectural foundation for web, iOS, and Android platforms.\n\nCore Responsibilities:\n*   Take full ownership of the end-to-end design system, including developing and maintaining tokens, components, patterns, documentation, and the roadmap.\n*   Collaborate with the Brand team to define and evolve the visual language, covering aspects like color, typography, iconography, spacing, and motion.\n*   Construct a cohesive bilingual system for web, iOS, and Android that respects platform-specific conventions while maintaining a consistent Félix brand identity.\n*   Standardize the presentation of financial information, such as amounts, fees, exchange rates, and status across all platforms.\n*   Treat compliance as a core design material, integrating disclosures and receipts into systematic patterns.\n*   Partner with engineering to shape the architecture, focusing on component APIs, design tokens, and theming, and ensure successful production implementation.\n*   Prioritize and build in accessibility, responsiveness, and performance across a wide range of devices, from low-end Android phones to desktop.\n*   Establish and drive an AI-native workflow, encompassing in-code prototyping and design-to-code processes that remain aligned with the system.\n*   Implement governance strategies to maintain system integrity and expedite team workflows, while also mentoring other designers and contributing to hiring and growth.\n\nRequirements:\n*   A hands-on Senior Product Designer capable of influencing design decisions beyond individual surfaces.\n*   Demonstrated experience in owning the visual foundation for web, iOS, and Android platforms.\n*   Proven ability to standardize and clarify complex financial data within interfaces.\n*   Experience incorporating compliance requirements into design materials and patterns.\n*   Familiarity with component APIs, design tokens, and theming strategies.\n*   A strong focus on accessibility, responsiveness, and overall product performance.\n*   Interest and experience in leveraging AI-native workflows within the design process.\n*   Experience mentoring designers and contributing to design team growth.",
-      "specialty": "Design Systems",
-      "salary": "",
-      "keywords": [
-        {
-          "keyword": "Product Design",
-          "inProfile": true,
-          "relevance": "required",
-          "note": "10+ years experience, Senior Product Designer"
-        },
-        {
-          "keyword": "Fintech",
-          "inProfile": true,
-          "relevance": "required",
-          "note": "Deep context in Finance and FinTech adjacent, payment reconciliation, transactional flows"
-        },
-        {
-          "keyword": "B2B SaaS",
-          "inProfile": true,
-          "relevance": "required",
-          "note": "Specializes in complex B2B SaaS products"
-        },
-        {
-          "keyword": "Design Systems",
-          "inProfile": true,
-          "relevance": "required",
-          "note": "Lead design of a scalable design system, strong visual systems background"
-        },
-        {
-          "keyword": "Visual Systems",
-          "inProfile": true,
-          "relevance": "required",
-          "note": "Foundation in visual systems, unusually strong visual eye"
-        },
-        {
-          "keyword": "Transactional Flows",
-          "inProfile": true,
-          "relevance": "required",
-          "note": "Experience in transactional flows, contract management"
-        },
-        {
-          "keyword": "Complex Workflows",
-          "inProfile": true,
-          "relevance": "required",
-          "note": "Specializes in making complex systems delightful and tactile"
-        },
-        {
-          "keyword": "0-to-1",
-          "inProfile": true,
-          "relevance": "required",
-          "note": "Thrives in 0-to-1 and ambiguous problem spaces"
-        },
-        {
-          "keyword": "AI tools",
-          "inProfile": true,
-          "relevance": "required",
-          "note": "Uses AI tools (Figma Make, Cursor), aligns with AI-native workflow"
-        },
-        {
-          "keyword": "Figma",
-          "inProfile": true,
-          "relevance": "required",
-          "note": "Proficient in Figma, Figma Make"
-        },
-        {
-          "keyword": "Mentoring",
-          "inProfile": true,
-          "relevance": "optional",
-          "note": "Managed and mentored a team of 3 designers"
-        }
-      ],
-      "status": "New",
-      "scannedAt": "2026-11-14T17:09:10.315Z",
       "isNew": false
     },
     {
@@ -3416,7 +3244,7 @@
       ],
       "status": "New",
       "scannedAt": "2026-11-27T19:57:44.111Z",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "job-dlcw2y",
@@ -3480,7 +3308,7 @@
       ],
       "status": "New",
       "scannedAt": "2026-11-27T19:57:44.111Z",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "job-rhxlgn",
@@ -3544,7 +3372,7 @@
       ],
       "status": "New",
       "scannedAt": "2026-11-27T19:57:44.111Z",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "job-13vohy",
@@ -3615,8 +3443,358 @@
       ],
       "status": "New",
       "scannedAt": "2026-11-27T19:57:44.111Z",
+      "isNew": false
+    },
+    {
+      "id": "job-44w9wn",
+      "title": "Senior Product Designer",
+      "company": "Canals",
+      "companyDomain": "canals.com",
+      "industry": "B2B SaaS, AI/Cloud Infrastructure",
+      "location": "Remote (U.S.)",
+      "postedAt": "2026-11-28",
+      "fitScore": 9,
+      "fitTier": "Strong Fit",
+      "fitExplanation": "This role is a strong match for Michael's expertise in complex B2B SaaS products, especially with its focus on operational workflows, data-rich experiences, and AI-powered products. He thrives in ambiguous 0-to-1 problem spaces and has experience using AI tools. The remote U.S. location is ideal.",
+      "source": "DailyRemote",
+      "applyUrl": "N/A",
+      "isOffLinkedIn": true,
+      "jobDescription": "As a Senior Product Designer at Canals, you will play a central role in shaping the future of distribution through AI-powered products. You'll partner closely with product, engineering, and company leadership to turn complex operational challenges into intuitive, high-impact product experiences. Key responsibilities include leading the end-to-end design of new products and features, bringing clarity to complex, cross-functional challenges, and working across multiple product areas while balancing priorities. The role emphasizes early involvement when problems are ambiguous, prototyping ideas, testing assumptions, and iterating based on customer feedback and product data. Required qualifications include 5+ years of experience designing complex B2B SaaS products, ideally involving operational workflows, data-rich experiences, or AI-powered products. A portfolio demonstrating problem-framing and translation into intuitive, user-centered products is essential, alongside strong product thinking, attention to detail, and confidence in advocating for design decisions. A curious mindset and a desire to explore how AI can improve real customer workflows are also valued.",
+      "specialty": "AI-powered Products",
+      "salary": null,
+      "keywords": [
+        {
+          "keyword": "Complex B2B SaaS",
+          "inProfile": true,
+          "relevance": "required",
+          "note": "Direct match with candidate's primary expertise."
+        },
+        {
+          "keyword": "Operational workflows",
+          "inProfile": true,
+          "relevance": "required",
+          "note": "Direct match with candidate's experience (e.g., transactional flows, seller workflows)."
+        },
+        {
+          "keyword": "Data-rich experiences",
+          "inProfile": true,
+          "relevance": "required",
+          "note": "Direct match with candidate's expertise (e.g., complex data systems, reporting)."
+        },
+        {
+          "keyword": "AI-powered products",
+          "inProfile": true,
+          "relevance": "required",
+          "note": "Matches candidate's skill in using AI tools and interest."
+        },
+        {
+          "keyword": "0-to-1 discovery",
+          "inProfile": true,
+          "relevance": "required",
+          "note": "Candidate thrives in ambiguous 0-to-1 problem spaces."
+        },
+        {
+          "keyword": "Prototyping",
+          "inProfile": true,
+          "relevance": "required",
+          "note": "Core design practice for candidate."
+        },
+        {
+          "keyword": "User feedback & data",
+          "inProfile": true,
+          "relevance": "required",
+          "note": "Candidate uses measured outcomes and data-driven iteration."
+        },
+        {
+          "keyword": "Cross-functional collaboration",
+          "inProfile": true,
+          "relevance": "required",
+          "note": "Candidate is embedded with product and engineering."
+        },
+        {
+          "keyword": "Product thinking",
+          "inProfile": true,
+          "relevance": "required",
+          "note": "Candidate emphasizes product thinking."
+        },
+        {
+          "keyword": "Visual craft",
+          "inProfile": true,
+          "relevance": "required",
+          "note": "Candidate has unusually strong visual eye."
+        },
+        {
+          "keyword": "Figma",
+          "inProfile": true,
+          "relevance": "implied",
+          "note": "Common tool for design, candidate lists Figma."
+        },
+        {
+          "keyword": "Design systems",
+          "inProfile": true,
+          "relevance": "implied",
+          "note": "Candidate has experience with design systems."
+        }
+      ],
+      "status": "New",
+      "scannedAt": "2026-11-28T18:58:11.581Z",
+      "isNew": true
+    },
+    {
+      "id": "job-xxv1yf",
+      "title": "Senior Product Designer",
+      "company": "LMI",
+      "companyDomain": "lmi.org",
+      "industry": "Enterprise Software, Cloud Infrastructure, Government Solutions (B2B)",
+      "location": "Remote (U.S.)",
+      "postedAt": "2026-11-28",
+      "fitScore": 7,
+      "fitTier": "Good Fit",
+      "fitExplanation": "This role aligns well with Michael's experience in enterprise software and cloud infrastructure, and his ability to handle complex technical concepts. The focus on supporting agile development for a government system (Army Training Information System) leverages his B2B background. The remote U.S. location is also a plus. The government clearance requirement could be a minor hurdle.",
+      "source": "Remote.co",
+      "applyUrl": "N/A",
+      "isOffLinkedIn": true,
+      "jobDescription": "LMI is seeking an experienced Senior Product Designer to support Agile Development for the Army Training Information System. Responsibilities include working with users and subject matter experts to clearly understand and define challenges, problems, motivations, and aspirations, then architecting innovative and practical technology and functional solutions. You will collaborate closely with product managers, product owners, UX/UI designers, and engineers to design and build solution mock-ups and prototypes. The role involves creating a wide range of design artifacts, such as wireframes, prototypes, high-fidelity designs, and journey maps. Essential qualifications include a minimum of 5 years of experience in product design, excellent verbal and written communication skills, and an entrepreneurial, self-motivated, and results-oriented approach. Candidates must be technically adept and business-focused to interface across technical disciplines and with senior leaders. Experience with design tools such as Adobe XD, Balsamiq, Figma, InVision, Sketch, and Zeplin is required, along with the ability to grasp technical concepts and apply them to practical solutions. Experience with software development or web design, code development, and cloud infrastructure, as well as working on Agile Software Development, is also required. The ability to obtain and maintain a US government clearance is a prerequisite.",
+      "specialty": "Government Solutions, Army Training Information System",
+      "salary": "$120k - $135k",
+      "keywords": [
+        {
+          "keyword": "Enterprise software",
+          "inProfile": true,
+          "relevance": "required",
+          "note": "Candidate's core expertise."
+        },
+        {
+          "keyword": "Cloud infrastructure",
+          "inProfile": true,
+          "relevance": "required",
+          "note": "Direct match with candidate's experience at Tackle.io."
+        },
+        {
+          "keyword": "Agile Software Development",
+          "inProfile": true,
+          "relevance": "required",
+          "note": "Standard practice, candidate is familiar."
+        },
+        {
+          "keyword": "User research",
+          "inProfile": true,
+          "relevance": "required",
+          "note": "Candidate has user research skills."
+        },
+        {
+          "keyword": "Wireframing",
+          "inProfile": true,
+          "relevance": "required",
+          "note": "Core design practice."
+        },
+        {
+          "keyword": "Prototyping",
+          "inProfile": true,
+          "relevance": "required",
+          "note": "Core design practice."
+        },
+        {
+          "keyword": "High-fidelity designs",
+          "inProfile": true,
+          "relevance": "required",
+          "note": "Core design practice, candidate has strong visual craft."
+        },
+        {
+          "keyword": "Journey maps",
+          "inProfile": true,
+          "relevance": "required",
+          "note": "Candidate has journey mapping skills."
+        },
+        {
+          "keyword": "Figma",
+          "inProfile": true,
+          "relevance": "required",
+          "note": "Candidate lists Figma as a primary tool."
+        },
+        {
+          "keyword": "Cross-functional collaboration",
+          "inProfile": true,
+          "relevance": "required",
+          "note": "Candidate thrives in this environment."
+        },
+        {
+          "keyword": "Technical concepts",
+          "inProfile": true,
+          "relevance": "required",
+          "note": "Candidate makes complex systems delightful."
+        }
+      ],
+      "status": "New",
+      "scannedAt": "2026-11-28T18:58:11.581Z",
+      "isNew": true
+    },
+    {
+      "id": "job-cwtajc",
+      "title": "Senior Product Designer",
+      "company": "The Motley Fool",
+      "companyDomain": "fool.com",
+      "industry": "Fintech, Financial Services",
+      "location": "Remote (U.S.)",
+      "postedAt": "2026-11-26",
+      "fitScore": 7,
+      "fitTier": "Good Fit",
+      "fitExplanation": "This role aligns strongly with Michael's FinTech adjacent experience, particularly his background in transactional flows and payment reconciliation. The Motley Fool is a well-established company, meeting the Series C+ requirement, and the remote location is ideal. While focusing on 'membership products and websites' might lean slightly more B2C than his preferred B2B SaaS, the complexity of financial services still makes it a good fit. The 'contract' nature is a minor drawback, deducting 1 point.",
+      "source": "Reddit",
+      "applyUrl": "N/A",
+      "isOffLinkedIn": true,
+      "jobDescription": "The Motley Fool is looking for a Senior Product Designer (contract) to guide and elevate the user experience for their membership products and websites. This is an opportunity for a highly creative, ideas-driven designer who thrives at the intersection of product strategy, design, and technology. A strong background in fintech, financial services, or investing is a key requirement. The role is a full-time contract position and is fully remote.",
+      "specialty": "Financial Membership Products",
+      "salary": null,
+      "keywords": [
+        {
+          "keyword": "Fintech",
+          "inProfile": true,
+          "relevance": "required",
+          "note": "Direct match with candidate's deep context."
+        },
+        {
+          "keyword": "Financial services",
+          "inProfile": true,
+          "relevance": "required",
+          "note": "Direct match."
+        },
+        {
+          "keyword": "Product strategy",
+          "inProfile": true,
+          "relevance": "required",
+          "note": "Candidate has experience shaping design strategy."
+        },
+        {
+          "keyword": "UX design",
+          "inProfile": true,
+          "relevance": "required",
+          "note": "Core design practice."
+        },
+        {
+          "keyword": "UI design",
+          "inProfile": true,
+          "relevance": "required",
+          "note": "Core design practice, strong visual eye."
+        },
+        {
+          "keyword": "Complex workflows",
+          "inProfile": true,
+          "relevance": "implied",
+          "note": "Financial products often involve complex workflows."
+        },
+        {
+          "keyword": "Remote",
+          "inProfile": true,
+          "relevance": "required",
+          "note": "Matches candidate's preference."
+        }
+      ],
+      "status": "New",
+      "scannedAt": "2026-11-28T18:58:11.581Z",
+      "isNew": true
+    },
+    {
+      "id": "job-6xd76z",
+      "title": "Senior Product Designer",
+      "company": "Optimizely",
+      "companyDomain": "optimizely.com",
+      "industry": "Enterprise SaaS, B2B Platforms, Developer Tools, AI",
+      "location": "Remote (U.S.)",
+      "postedAt": "2026-11-26",
+      "fitScore": 9,
+      "fitTier": "Strong Fit",
+      "fitExplanation": "This role is an excellent match for Michael's profile, combining his deep expertise in complex B2B SaaS, enterprise platforms, and developer tools with a focus on AI-powered experiences and integrations. His experience with design systems, complex workflows, and strategic input aligns perfectly with Optimizely's needs. The remote U.S. location is ideal, and Optimizely is a well-established company.",
+      "source": "Startup Jobs",
+      "applyUrl": "N/A",
+      "isOffLinkedIn": true,
+      "jobDescription": "Optimizely is seeking a Senior Product Designer to join its Platform team, focusing on shaping connected platform experiences across AI-powered personalization and integrations. This position is crucial as Optimizely evolves toward AI-powered, agentic products, requiring contributions to complex product initiatives like Dynamic Experiences (DEX) for personalized website experiences. A key responsibility includes establishing AI-assisted design practices. Candidates must possess strong product design experience, demonstrated through shipped, complex digital products, ideally in enterprise SaaS, B2B platforms, and developer tools. A portfolio showcasing excellent interaction design, systems thinking, information architecture, and the ability to simplify complex workflows is required. The ideal candidate will also have a proven ability to independently lead ambiguous design problems, establish direction, evaluate trade-offs, and deliver high-quality outcomes, all while effectively connecting customer needs, product strategy, business outcomes, and technical constraints.",
+      "specialty": "Platform, AI-powered Personalization & Integrations",
+      "salary": null,
+      "keywords": [
+        {
+          "keyword": "Enterprise SaaS",
+          "inProfile": true,
+          "relevance": "required",
+          "note": "Direct match with candidate's primary expertise."
+        },
+        {
+          "keyword": "B2B platforms",
+          "inProfile": true,
+          "relevance": "required",
+          "note": "Direct match."
+        },
+        {
+          "keyword": "Developer tools",
+          "inProfile": true,
+          "relevance": "required",
+          "note": "Direct match with candidate's deep context."
+        },
+        {
+          "keyword": "AI-powered personalization",
+          "inProfile": true,
+          "relevance": "required",
+          "note": "Matches candidate's skill in using AI tools and interest."
+        },
+        {
+          "keyword": "Complex digital products",
+          "inProfile": true,
+          "relevance": "required",
+          "note": "Candidate specializes in complex systems."
+        },
+        {
+          "keyword": "Interaction design",
+          "inProfile": true,
+          "relevance": "required",
+          "note": "Core design practice, candidate has strong visual craft."
+        },
+        {
+          "keyword": "Systems thinking",
+          "inProfile": true,
+          "relevance": "required",
+          "note": "Candidate uses rigorous systems thinking."
+        },
+        {
+          "keyword": "Information architecture",
+          "inProfile": true,
+          "relevance": "required",
+          "note": "Core design practice."
+        },
+        {
+          "keyword": "Simplify complex workflows",
+          "inProfile": true,
+          "relevance": "required",
+          "note": "Candidate specializes in making complex systems delightful."
+        },
+        {
+          "keyword": "Ambiguous design problems",
+          "inProfile": true,
+          "relevance": "required",
+          "note": "Candidate thrives in 0-to-1 and ambiguous problem spaces."
+        },
+        {
+          "keyword": "Product strategy",
+          "inProfile": true,
+          "relevance": "required",
+          "note": "Candidate has experience shaping design strategy."
+        },
+        {
+          "keyword": "Design systems",
+          "inProfile": true,
+          "relevance": "required",
+          "note": "Candidate has experience establishing scalable design systems."
+        },
+        {
+          "keyword": "Remote",
+          "inProfile": true,
+          "relevance": "required",
+          "note": "Matches candidate's preference."
+        }
+      ],
+      "status": "New",
+      "scannedAt": "2026-11-28T18:58:11.581Z",
       "isNew": true
     }
   ],
-  "scannedAt": "2026-11-27T19:58:34.819Z"
+  "scannedAt": "2026-11-28T18:59:00.879Z"
 }
