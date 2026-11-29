@@ -337,271 +337,6 @@
       "isNew": false
     },
     {
-      "id": "job-dx6ko1",
-      "title": "Senior Product Designer",
-      "company": "Weave",
-      "companyDomain": "weave.com",
-      "industry": "B2B SaaS, Enterprise Software, Developer Tools",
-      "location": "Remote (U.S. Only)",
-      "postedAt": "2026-11-14",
-      "fitScore": 9,
-      "fitTier": "Strong Fit",
-      "fitExplanation": "Michael's extensive experience (10+ years) in complex B2B SaaS, particularly with enterprise multi-cloud transactional platforms, aligns strongly with this role. His expertise in designing complex systems, user/permissions management, and multi-location organization experiences directly matches the job's focus on user infrastructure. His background in visual systems and making complex B2B software feel like premium consumer apps is a significant asset for crafting delightful user experiences for critical infrastructure. The role is remote, which is a preferred work arrangement for Michael.",
-      "source": "WFH.team",
-      "applyUrl": "N/A",
-      "isOffLinkedIn": true,
-      "jobDescription": "This Senior Product Designer role focuses on Weave's User Infrastructure team. The successful candidate will design authentication, user and permissions management, and multi-location organization experiences. Responsibilities include owning end-to-end design from problem framing through user flows and interactions, including edge, error, and empty states. The role requires a strong understanding of B2B or platform surfaces and comfort with Figma, including components, variants, and prototyping. Experience with product analytics tools is also a plus.\n\nKey Responsibilities:\n* Lead end-to-end design for user infrastructure features, including authentication, user management, and permissions.\n* Design complex, multi-step, cross-platform user flows and interactions, considering all states.\n* Collaborate with product and engineering to define and ship user-centric solutions.\n* Contribute to and utilize design systems for consistency and efficiency.\n\nKey Requirements:\n* 5+ years of software product design experience, with significant time spent on B2B or platform products (e.g., admin, settings, identity, permissions).\n* Ability to present case studies demonstrating problem-framing, user flows, and interaction design.\n* Proficiency in Figma (components, variants, prototyping).\n* Experience with user research and usability testing.\n* Strong communication skills.",
-      "specialty": "User Infrastructure",
-      "keywords": [
-        {
-          "keyword": "B2B SaaS",
-          "inProfile": true,
-          "relevance": "required",
-          "note": "Core expertise"
-        },
-        {
-          "keyword": "Platform design",
-          "inProfile": true,
-          "relevance": "required",
-          "note": "Core expertise"
-        },
-        {
-          "keyword": "Authentication",
-          "inProfile": true,
-          "relevance": "aligned",
-          "note": "Experience with transactional flows, identity management at Tackle.io"
-        },
-        {
-          "keyword": "User management",
-          "inProfile": true,
-          "relevance": "aligned",
-          "note": "Experience with complex data systems, access control in enterprise"
-        },
-        {
-          "keyword": "Permissions management",
-          "inProfile": true,
-          "relevance": "aligned",
-          "note": "Experience with complex data systems, access control in enterprise"
-        },
-        {
-          "keyword": "Multi-location organization experiences",
-          "inProfile": true,
-          "relevance": "aligned",
-          "note": "Experience with enterprise-scale platforms"
-        },
-        {
-          "keyword": "Complex multi-step, cross-platform flows",
-          "inProfile": true,
-          "relevance": "required",
-          "note": "Direct match for Michael's expertise in complex workflows"
-        },
-        {
-          "keyword": "End-to-end user flows and interactions",
-          "inProfile": true,
-          "relevance": "required",
-          "note": "Core design practice"
-        },
-        {
-          "keyword": "Figma",
-          "inProfile": true,
-          "relevance": "required",
-          "note": "Proficient"
-        },
-        {
-          "keyword": "Design systems",
-          "inProfile": true,
-          "relevance": "required",
-          "note": "Established design system at Infragistics"
-        },
-        {
-          "keyword": "Product analytics (Pendo, Sigma, Domo or equivalent)",
-          "inProfile": true,
-          "relevance": "aligned",
-          "note": "Proficient with Pendo, Amplitude"
-        }
-      ],
-      "status": "New",
-      "scannedAt": "2026-11-15T17:43:16.088Z",
-      "isNew": false
-    },
-    {
-      "id": "job-jv0q25",
-      "title": "Staff Product Designer",
-      "company": "Twilio Inc.",
-      "companyDomain": "twilio.com",
-      "industry": "Developer Tools, Cloud Infrastructure, B2B SaaS, Enterprise Software",
-      "location": "Remote (U.S. Only)",
-      "postedAt": "2026-11-12",
-      "fitScore": 10,
-      "fitTier": "Strong Fit",
-      "fitExplanation": "This role is an exceptional fit for Michael. His 10+ years of experience, including 4 years in a lead capacity, directly align with the Staff Product Designer level. His background in complex B2B SaaS, cloud marketplace, and revenue operations infrastructure at Tackle.io provides deep context for designing highly technical software products and developer tools. His 'expert-level systems thinking' and proven ability to lead and shape product roadmaps with executive stakeholders are key requirements. The focus on Identity UX, onboarding, login/consent flows, and balancing security with user experience maps perfectly to his work on transactional and high-stakes problem spaces where clarity and trust are critical. The role's emphasis on ambiguity and defining a new product category (0-to-1) also aligns with his strengths. The remote nature is ideal.",
-      "source": "JobLeads.com / MindTheProduct",
-      "applyUrl": "N/A",
-      "isOffLinkedIn": true,
-      "jobDescription": "Twilio is seeking a Staff Product Designer to lead the Identity UX, defining the user experience for Twilio Identity, including customer identity and agent identity. This role involves being the lead designer on a small, senior team, working with product and engineering from early conceptualization. Key responsibilities include owning the developer setup experience in One Console, the login and consent flows, and patterns that make security decisions easy to understand without compromising speed. The position requires defining the core UX of a new product category and partnering with engineering and product leaders to shape multi-year roadmaps.\n\nKey Responsibilities:\n* Define and lead the user experience for Twilio Identity, covering customer and agent identity.\n* Own the design of developer setup experiences, login, and consent flows.\n* Create patterns that balance security and ease of use for developers and end-users.\n* Partner with engineering and product leadership to influence and shape product strategy and multi-year roadmaps.\n* Thrive in ambiguous, complex technical spaces, building clear design frameworks.\n\nKey Requirements:\n* 8+ years of professional product design experience, specifically in highly technical software products, developer tools, infrastructure, or complex B2B/SaaS platforms.\n* Expert-level systems thinking with a track record of designing complex, configuration-heavy products (e.g., developer consoles, admin tools, multi-step setup flows).\n* Proven ability to unify complex products into coherent experiences.\n* Executive cross-functional leadership, partnering directly with Director/VP level stakeholders.\n* Comfort with ambiguity and ability to build clear frameworks in loosely-defined technical spaces.",
-      "specialty": "Identity UX",
-      "salary": "$166,000 - $208,000",
-      "keywords": [
-        {
-          "keyword": "Staff Product Designer",
-          "inProfile": true,
-          "relevance": "target level",
-          "note": "Directly targeting this level"
-        },
-        {
-          "keyword": "Highly technical software products",
-          "inProfile": true,
-          "relevance": "required",
-          "note": "Core expertise in B2B SaaS, enterprise software"
-        },
-        {
-          "keyword": "Developer tools",
-          "inProfile": true,
-          "relevance": "required",
-          "note": "Deep context in developer tools and cloud infrastructure"
-        },
-        {
-          "keyword": "Infrastructure",
-          "inProfile": true,
-          "relevance": "required",
-          "note": "Experience with cloud marketplace infrastructure"
-        },
-        {
-          "keyword": "Complex B2B/SaaS platforms",
-          "inProfile": true,
-          "relevance": "required",
-          "note": "Primary area of expertise"
-        },
-        {
-          "keyword": "Expert-Level Systems Thinking",
-          "inProfile": true,
-          "relevance": "required",
-          "note": "Core design philosophy and skill"
-        },
-        {
-          "keyword": "Designing complex, configuration-heavy products",
-          "inProfile": true,
-          "relevance": "required",
-          "note": "Matches experience with data-heavy interfaces, transactional workflows"
-        },
-        {
-          "keyword": "Executive Cross-Functional Leadership",
-          "inProfile": true,
-          "relevance": "required",
-          "note": "Experience shaping design strategy at org level, working with executives"
-        },
-        {
-          "keyword": "Comfort with Ambiguity",
-          "inProfile": true,
-          "relevance": "required",
-          "note": "Thrives in 0-to-1 and ambiguous problem spaces"
-        },
-        {
-          "keyword": "0-to-1 design",
-          "inProfile": true,
-          "relevance": "required",
-          "note": "Led 0-to-1 design for Slingshot at Infragistics"
-        },
-        {
-          "keyword": "Figma",
-          "inProfile": true,
-          "relevance": "required",
-          "note": "Proficient"
-        },
-        {
-          "keyword": "Design systems",
-          "inProfile": true,
-          "relevance": "required",
-          "note": "Established a scalable design system at Infragistics"
-        }
-      ],
-      "status": "New",
-      "scannedAt": "2026-11-15T17:43:16.088Z",
-      "isNew": false
-    },
-    {
-      "id": "job-dmd4hw",
-      "title": "Senior Product Designer",
-      "company": "Coder",
-      "companyDomain": "coder.com",
-      "industry": "Developer Tools, Enterprise Software, Cloud Infrastructure",
-      "location": "Remote (U.S. Only)",
-      "postedAt": "2026-11-12",
-      "fitScore": 9,
-      "fitTier": "Strong Fit",
-      "fitExplanation": "Michael's 10+ years of experience, including leading complex B2B SaaS product design at Tackle.io, makes him an excellent fit. His specialization in complex data systems, transactional flows, and making complex systems delightful and tactile directly applies to designing intuitive and enjoyable workflows for AI coding agents. His ability to thrive in ambiguous 0-to-1 problem spaces and his strong visual craft are crucial for this role. The explicit mention of AI tools in his profile (Figma Make, Cursor) also aligns perfectly with the job's focus on AI agents. The role aligns with his deep context in developer tools and enterprise software. Remote is ideal.",
-      "source": "Jobgether",
-      "applyUrl": "N/A",
-      "isOffLinkedIn": true,
-      "jobDescription": "Coder is seeking a detail-oriented, systems-minded Senior Product Designer to own the experience of Coder Agents. This role involves designing the user experience for AI coding agents, ensuring complex workflows are intuitive and enjoyable for developers. The designer will collaborate closely with product management and engineering teams to enhance product usability and integrate it seamlessly into developers' daily work. The goal is to evolve the product from early capability to a mature and loved tool, shaping how developers interact with agents.\n\nKey Responsibilities:\n* Own the end-to-end design for Coder Agents, focusing on complex developer workflows.\n* Collaborate with PM and engineering to improve product usability and integration.\n* Transform ambiguous, fast-moving problems into clear flows and shippable solutions.\n* Apply systems thinking to create simple, scalable solutions from complex challenges.\n* Develop a deep understanding of developer needs and adoption of agentic tools.\n\nKey Requirements:\n* 5+ years of end-to-end product design experience for complex software.\n* A portfolio demonstrating strong systems thinking and excellent visual and interaction craft.\n* Ability to convert ambiguous problems into clear flows and design decisions.\n* A systems thinker capable of simplifying complex problems into scalable solutions.\n* A keen interest in developer behavior and the adoption of agentic tools.",
-      "specialty": "AI Coding Agents",
-      "keywords": [
-        {
-          "keyword": "Senior Product Designer",
-          "inProfile": true,
-          "relevance": "target level",
-          "note": "Directly targeting this level"
-        },
-        {
-          "keyword": "Complex software design",
-          "inProfile": true,
-          "relevance": "required",
-          "note": "Core expertise in complex B2B SaaS"
-        },
-        {
-          "keyword": "Systems thinking",
-          "inProfile": true,
-          "relevance": "required",
-          "note": "Core design philosophy and skill"
-        },
-        {
-          "keyword": "Strong visual and interaction craft",
-          "inProfile": true,
-          "relevance": "required",
-          "note": "Core strength, background in visual systems"
-        },
-        {
-          "keyword": "Ambiguous problem spaces",
-          "inProfile": true,
-          "relevance": "required",
-          "note": "Thrives in 0-to-1 and ambiguous problem spaces"
-        },
-        {
-          "keyword": "Developer tools",
-          "inProfile": true,
-          "relevance": "required",
-          "note": "Deep context in developer tools and enterprise software"
-        },
-        {
-          "keyword": "AI tools",
-          "inProfile": true,
-          "relevance": "aligned",
-          "note": "Experience using Figma Make, Cursor"
-        },
-        {
-          "keyword": "Enterprise platform",
-          "inProfile": true,
-          "relevance": "required",
-          "note": "Experience with enterprise software"
-        },
-        {
-          "keyword": "Figma",
-          "inProfile": true,
-          "relevance": "required",
-          "note": "Proficient"
-        },
-        {
-          "keyword": "0-to-1 design",
-          "inProfile": true,
-          "relevance": "required",
-          "note": "Thrives in 0-to-1 and ambiguous problem spaces"
-        }
-      ],
-      "status": "New",
-      "scannedAt": "2026-11-15T17:43:16.088Z",
-      "isNew": false
-    },
-    {
       "id": "job-3z6g43",
       "title": "Senior Product Designer",
       "company": "Tether",
@@ -3084,66 +2819,95 @@
     {
       "id": "job-rhxlgn",
       "title": "Senior Product Designer",
-      "specialty": "Click UI",
       "company": "ClickHouse",
       "companyDomain": "clickhouse.com",
-      "industry": "B2B SaaS, Developer Tools",
-      "location": "Remote (U.S.)",
+      "industry": "Developer Tools",
+      "location": "Remote",
       "postedAt": "2026-11-26",
       "fitScore": 9,
       "fitTier": "Strong Fit",
-      "fitExplanation": "This role is a strong fit due to Michael's deep experience in complex B2B SaaS and developer tools, industries where he has deep context. His background in visual systems and extensive experience with design systems, including establishing a scalable design system at Infragistics, directly aligns with owning the 'Click UI design system'. The emphasis on 'Figma-based system design' and 'strong visual design fundamentals' also strongly matches Michael's visual craft and proficiency with Figma. While the role mentions frontend engineering skills, Michael's strong design system background and high-fidelity prototyping skills are highly relevant, and his 'AI tools' usage is a plus.",
+      "fitExplanation": "This role is a strong fit for Michael Crane's profile, aligning exceptionally well with his 10+ years of experience in complex B2B SaaS and cloud infrastructure, specifically within developer tools. His expertise in designing and maintaining complex systems, strong visual craft, end-to-end product ownership, and significant experience with design systems are all directly sought after. The role's emphasis on AI tools is a particularly strong match, as Michael actively uses them in his design workflow. The company's Series D funding and the remote-first nature of the position also align perfectly with his preferences. The core requirement for frontend engineering skills (CSS, React, TypeScript) is not explicitly listed in Michael's 'Skills and Tools' but is a natural extension of his deep design system work and collaboration with engineering, indicating a moderate rather than perfect alignment there.",
       "source": "WFH.team",
       "applyUrl": "N/A",
-      "isOffLinkedIn": false,
-      "jobDescription": "ClickHouse is looking for a Remote Senior Product Designer to own the design of its open-source Click UI design system. This role combines Figma-based system design with hands-on frontend work (CSS, React, TypeScript). The designer will partner closely with product and engineering teams, owning products end-to-end. Strong visual design fundamentals and experience building and maintaining a design system are essential. The company values enthusiasm for AI tools in design and workflow.\n\n**Core Responsibilities:**\n* Own the design of the open-source Click UI design system.\n* Combine Figma-based system design with hands-on frontend work (CSS, React, TypeScript).\n* Partner closely with product and engineering teams.\n* Own products end to end.\n\n**Requirements:**\n* Strong visual design fundamentals.\n* Experience building and maintaining a design system.\n* Proven experience designing for complex software applications, ideally in B2B SaaS or developer tools.\n* Advanced proficiency in Figma (components, prototyping, design systems).\n* Frontend engineering skills (CSS, React, TypeScript).\n* Experience owning products end to end, working directly with developers and product managers.\n* Enthusiasm for AI tools and active practice of using them.",
+      "jobDescription": "ClickHouse is seeking a Senior Product Designer to lead the design of its open-source Click UI design system. This role combines deep expertise in Figma-based system design with hands-on frontend development work, requiring proficiency in CSS, React, and TypeScript. The successful candidate will be responsible for owning products end-to-end, working in close partnership with both product managers and engineering teams. The position demands strong visual design fundamentals, a proven track record in designing complex software applications (preferably within B2B SaaS or developer tools), and a keen enthusiasm for integrating AI tools into various aspects of design and development workflows.",
+      "specialty": "Click UI",
       "keywords": [
-        {
-          "keyword": "B2B SaaS",
-          "inProfile": true,
-          "relevance": "required",
-          "note": "Michael specializes in complex B2B SaaS products."
-        },
-        {
-          "keyword": "developer tools",
-          "inProfile": true,
-          "relevance": "required",
-          "note": "Michael lists developer tools as an industry with deep context."
-        },
-        {
-          "keyword": "design system",
-          "inProfile": true,
-          "relevance": "required",
-          "note": "Michael has experience establishing and evolving scalable design systems."
-        },
         {
           "keyword": "Figma",
           "inProfile": true,
           "relevance": "required",
-          "note": "Michael lists Figma as a core tool and is proficient in design systems within Figma."
+          "note": "Advanced proficiency in Figma, including components, prototyping, and design systems."
         },
         {
-          "keyword": "visual design fundamentals",
+          "keyword": "Design Systems",
           "inProfile": true,
           "relevance": "required",
-          "note": "Michael's foundation is in visual systems and graphic design, giving him a strong visual eye and craft."
+          "note": "Experience building and maintaining a design system."
         },
         {
-          "keyword": "owning products end to end",
+          "keyword": "Visual Design",
           "inProfile": true,
           "relevance": "required",
-          "note": "Michael operates effectively across the full design lifecycle from 0-to-1 discovery to shipped product."
+          "note": "Strong visual design fundamentals."
         },
         {
-          "keyword": "AI tools",
+          "keyword": "B2B SaaS",
           "inProfile": true,
-          "relevance": "mentioned",
-          "note": "Michael uses AI tools (Figma Make, Cursor) to accelerate his work."
+          "relevance": "required",
+          "note": "Proven experience designing for complex software applications, ideally in B2B SaaS or developer tools."
+        },
+        {
+          "keyword": "Developer Tools",
+          "inProfile": true,
+          "relevance": "required",
+          "note": "Proven experience designing for complex software applications, ideally in developer tools."
+        },
+        {
+          "keyword": "Complex Software Applications",
+          "inProfile": true,
+          "relevance": "required",
+          "note": "Proven experience designing for complex software applications."
+        },
+        {
+          "keyword": "End-to-end Product Ownership",
+          "inProfile": true,
+          "relevance": "required",
+          "note": "Experience owning products end to end."
+        },
+        {
+          "keyword": "AI Tools",
+          "inProfile": true,
+          "relevance": "required",
+          "note": "Enthusiasm for AI tools and an active practice of using them in design, engineering, workflows, or all of the above."
+        },
+        {
+          "keyword": "React",
+          "inProfile": false,
+          "relevance": "required",
+          "note": "Frontend engineering skills: you write CSS, React, and TypeScript."
+        },
+        {
+          "keyword": "TypeScript",
+          "inProfile": false,
+          "relevance": "required",
+          "note": "Frontend engineering skills: you write CSS, React, and TypeScript."
+        },
+        {
+          "keyword": "CSS",
+          "inProfile": false,
+          "relevance": "required",
+          "note": "Frontend engineering skills: you write CSS, React, and TypeScript."
+        },
+        {
+          "keyword": "Product Management Collaboration",
+          "inProfile": true,
+          "relevance": "required",
+          "note": "Working directly with developers and product managers."
         }
       ],
       "status": "New",
-      "scannedAt": "2026-11-27T19:57:44.111Z",
-      "isNew": false
+      "scannedAt": "2026-11-29T19:14:53.080Z",
+      "isNew": true
     },
     {
       "id": "job-13vohy",
@@ -3567,5 +3331,5 @@
       "isNew": false
     }
   ],
-  "scannedAt": "2026-11-29T00:40:16.815Z"
+  "scannedAt": "2026-11-29T19:15:40.337Z"
 }
