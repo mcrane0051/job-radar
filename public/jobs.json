@@ -337,235 +337,6 @@
       "isNew": false
     },
     {
-      "id": "job-4alsht",
-      "title": "Senior Product Designer",
-      "company": "HighLevel",
-      "companyDomain": "gohighlevel.com",
-      "industry": "B2B SaaS",
-      "location": "Remote",
-      "postedAt": "2026-11-14",
-      "fitScore": 8,
-      "fitTier": "Good Fit",
-      "fitExplanation": "This role is a very strong match for Michael's expertise in complex B2B SaaS, platform, and workflow-heavy products. His 10+ years of experience across the full design lifecycle, including research, information architecture, and visual/interaction design, directly aligns with the job's requirements for exceptional craft and execution. The emphasis on systems thinking and experience with AI-powered tools also perfectly matches Michael's profile. The remote location is ideal. The only minor deduction is due to the company stage not being explicitly confirmed as Series C or later from the provided snippet.",
-      "source": "CoreHRx",
-      "applyUrl": "N/A",
-      "jobDescription": "HighLevel is seeking a Senior Product Designer to elevate its product experiences through high craft, strong product judgment, and execution. The role requires 5+ years of experience designing complex digital products and involves owning meaningful work from early ambiguity through shipped outcomes. The designer will collaborate closely with product managers, engineers, researchers, and data partners in cross-functional teams. Core responsibilities include connecting customer needs, business goals, and technical constraints to produce clear, useful, and polished product designs. Candidates must demonstrate exceptional visual and interaction design judgment, practical systems thinking, and proficiency across the entire design lifecycle, including research, information architecture, and usability testing. Experience with AI-powered tools for exploration and workflow acceleration is expected.",
-      "specialty": "",
-      "keywords": [
-        {
-          "keyword": "B2B SaaS, platform, CRM, workflow-heavy",
-          "inProfile": true,
-          "relevance": "required",
-          "note": "Matches Michael's primary industry and experience."
-        },
-        {
-          "keyword": "complex digital product environments",
-          "inProfile": true,
-          "relevance": "required",
-          "note": "Directly aligns with Michael's specialization."
-        },
-        {
-          "keyword": "product judgment, systems thinking, customer empathy, high-quality execution and measurable product impact",
-          "inProfile": true,
-          "relevance": "required",
-          "note": "All core aspects of Michael's design approach and experience."
-        },
-        {
-          "keyword": "design lifecycle, including research, information architecture, interaction design, visual design, prototyping, content design and usability testing",
-          "inProfile": true,
-          "relevance": "required",
-          "note": "Michael operates effectively across the full design lifecycle."
-        },
-        {
-          "keyword": "exceptional visual and interaction design judgment",
-          "inProfile": true,
-          "relevance": "required",
-          "note": "Highlights Michael's strong visual craft and interaction design expertise."
-        },
-        {
-          "keyword": "AI-powered tools for exploration, prototyping, critique, synthesis or workflow acceleration",
-          "inProfile": true,
-          "relevance": "required",
-          "note": "Michael actively uses AI tools like Figma Make and Cursor."
-        }
-      ],
-      "status": "New",
-      "scannedAt": "2026-11-14T22:59:36.275Z",
-      "isNew": false
-    },
-    {
-      "id": "job-tj4e53",
-      "title": "Senior Product Designer",
-      "company": "Spark Advisors",
-      "companyDomain": "sparkadvisors.com",
-      "industry": "B2B SaaS",
-      "location": "Remote (US)",
-      "postedAt": "2026-11-14",
-      "fitScore": 9,
-      "fitTier": "Strong Fit",
-      "fitExplanation": "This position is an excellent fit for Michael, aligning with his expertise in complex B2B SaaS, data-heavy interfaces, and workflow design. His experience in 0-to-1 and ambiguous problem spaces is well-suited for a role focused on turning complex data into actionable user experiences. The emphasis on AI-assisted design workflows and contributions to a design system directly matches Michael's skills and recent experience. The company's stage (backed by ventures, fastest-growing) indicates the stability he seeks, and the remote (US) location is a key preference.",
-      "source": "Greenhouse.io",
-      "applyUrl": "https://boards.greenhouse.io/sparkadvisors/jobs/5645028003",
-      "jobDescription": "Spark Advisors is seeking a Senior Product Designer to convert complex data into meaningful user actions, specifically for internal tooling and agency leader experiences within their Medicare platform. The role involves designing interaction flows and UI components to support brokers and agency leaders, translating complex datasets into clear workflows and visualizations, and conducting user research (discovery interviews, usability tests). The designer will partner cross-functionally across the full product lifecycle. Key requirements include 4-6+ years of experience designing web-based B2B SaaS or internal tools with complex workflows and data-rich interfaces, a strong portfolio, Figma fluency, experience with AI-assisted design workflows, and contributing to a design system.",
-      "specialty": "",
-      "keywords": [
-        {
-          "keyword": "web-based B2B SaaS or internal tools",
-          "inProfile": true,
-          "relevance": "required",
-          "note": "Matches Michael's core B2B SaaS experience."
-        },
-        {
-          "keyword": "complex workflows and data-rich interfaces",
-          "inProfile": true,
-          "relevance": "required",
-          "note": "Aligns with Michael's specialization in complex data systems and workflows."
-        },
-        {
-          "keyword": "Figma and eagerness to work with and help evolve AI-assisted design workflows",
-          "inProfile": true,
-          "relevance": "required",
-          "note": "Michael is a Figma power user and uses AI tools."
-        },
-        {
-          "keyword": "Experience contributing to a design system",
-          "inProfile": true,
-          "relevance": "required",
-          "note": "Michael has experience establishing and scaling design systems."
-        },
-        {
-          "keyword": "Solid understanding of information architecture",
-          "inProfile": true,
-          "relevance": "required",
-          "note": "Core design practice skill for Michael."
-        },
-        {
-          "keyword": "Translate complex datasets and reporting into clear, intuitive workflows, visualizations, and controls",
-          "inProfile": true,
-          "relevance": "required",
-          "note": "Matches Michael's ability to make complex systems clear and tactile."
-        },
-        {
-          "keyword": "Conduct user research (discovery interviews, usability tests)",
-          "inProfile": true,
-          "relevance": "required",
-          "note": "Michael performs user research as part of his design lifecycle."
-        },
-        {
-          "keyword": "healthcare tech for a system that desperately needs it / Medicare platform",
-          "inProfile": true,
-          "relevance": "good",
-          "note": "Complex domain where Michael's B2B SaaS expertise is transferable."
-        }
-      ],
-      "status": "New",
-      "scannedAt": "2026-11-14T22:59:36.275Z",
-      "isNew": false
-    },
-    {
-      "id": "job-7i3hlq",
-      "title": "Lead Product Designer",
-      "company": "Datasite",
-      "companyDomain": "datasite.com",
-      "industry": "Enterprise Software",
-      "location": "Hybrid NYC",
-      "postedAt": "2026-11-11",
-      "fitScore": 8,
-      "fitTier": "Good Fit",
-      "fitExplanation": "This role is a strong fit for Michael's Lead Product Designer target and his extensive experience in enterprise software and B2B SaaS. The focus on AI-powered workflows and translating proprietary data into actionable insights aligns well with his background in complex data systems and his use of AI tools. His experience in defining design strategy, mentoring, and evolving design systems are highly relevant. While hybrid in NYC is an acceptable location, Michael generally prefers remote, leading to a slight score adjustment.",
-      "source": "Zippia",
-      "applyUrl": "N/A",
-      "jobDescription": "Datasite is seeking a Lead Product Designer for its Grata-based product initiatives in New York City. The role focuses on shaping AI-powered workflows and transforming proprietary data into accessible, actionable insights within an enterprise SaaS environment. As the most senior individual contributor on the design team, the designer will own the design process from discovery through launch. Key responsibilities include mentoring other designers, evolving the existing design system, and partnering closely with Product and Engineering teams to define and deliver user experiences in an AI-driven context.",
-      "specialty": "AI-Driven SaaS",
-      "salary": "$90k - $108k",
-      "keywords": [
-        {
-          "keyword": "AI-Driven SaaS",
-          "inProfile": true,
-          "relevance": "required",
-          "note": "Matches Michael's experience with AI tools and B2B SaaS."
-        },
-        {
-          "keyword": "shaping AI-powered workflows",
-          "inProfile": true,
-          "relevance": "required",
-          "note": "Directly aligns with Michael's expertise in complex workflows."
-        },
-        {
-          "keyword": "turning proprietary data into accessible, actionable insights",
-          "inProfile": true,
-          "relevance": "required",
-          "note": "Matches Michael's work with complex data systems."
-        },
-        {
-          "keyword": "most senior IC on the design team",
-          "inProfile": true,
-          "relevance": "required",
-          "note": "Aligns with Michael's Staff/Lead level experience."
-        },
-        {
-          "keyword": "mentor others",
-          "inProfile": true,
-          "relevance": "required",
-          "note": "Michael has experience mentoring designers."
-        },
-        {
-          "keyword": "evolve our design system",
-          "inProfile": true,
-          "relevance": "required",
-          "note": "Michael has experience with design systems and consistency at scale."
-        },
-        {
-          "keyword": "partner with Product and Engineering",
-          "inProfile": true,
-          "relevance": "required",
-          "note": "Matches Michael's cross-functional collaboration experience."
-        }
-      ],
-      "status": "New",
-      "scannedAt": "2026-11-14T22:59:36.275Z",
-      "isNew": false
-    },
-    {
-      "id": "job-n75q62",
-      "title": "Senior Product Designer",
-      "company": "Flatiron Health",
-      "companyDomain": "flatiron.com",
-      "industry": "Healthtech",
-      "location": "Hybrid NYC",
-      "postedAt": "2026-11-12",
-      "fitScore": 6,
-      "fitTier": "Possible",
-      "fitExplanation": "While the Senior Product Designer title is a perfect match and the company is well-established, the industry (Healthtech) is a moderate alignment for Michael, as his direct experience is not in this domain. His B2B SaaS and complex workflow expertise are transferable, but it's not a primary area. The location, assumed to be Hybrid NYC, is acceptable but not his preference, resulting in a score deduction. Without a detailed job description, it's difficult to confirm a stronger alignment with his specific skills and types of work he does best.",
-      "source": "Built In NYC",
-      "applyUrl": "N/A",
-      "jobDescription": "Flatiron Health is seeking a Senior Product Designer for their Global Evidence specialization. This role is within a healthtech and software company. Specific responsibilities and requirements are not detailed in the provided snippet beyond the title, company, and posting date, but generally involve product design for complex digital experiences within the healthcare technology sector.",
-      "specialty": "Global Evidence",
-      "keywords": [
-        {
-          "keyword": "Senior Product Designer",
-          "inProfile": true,
-          "relevance": "required",
-          "note": "Direct title match."
-        },
-        {
-          "keyword": "Healthtech • Software",
-          "inProfile": true,
-          "relevance": "good",
-          "note": "B2B SaaS expertise is transferable to complex healthtech software, but not a primary industry for Michael."
-        },
-        {
-          "keyword": "NYC",
-          "inProfile": true,
-          "relevance": "location",
-          "note": "Acceptable hybrid location, but remote preferred."
-        }
-      ],
-      "status": "New",
-      "scannedAt": "2026-11-14T22:59:36.275Z",
-      "isNew": false
-    },
-    {
       "id": "job-dx6ko1",
       "title": "Senior Product Designer",
       "company": "Weave",
@@ -3538,7 +3309,7 @@
       ],
       "status": "New",
       "scannedAt": "2026-11-28T18:58:11.581Z",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "job-xxv1yf",
@@ -3627,7 +3398,7 @@
       ],
       "status": "New",
       "scannedAt": "2026-11-28T18:58:11.581Z",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "job-cwtajc",
@@ -3692,7 +3463,7 @@
       ],
       "status": "New",
       "scannedAt": "2026-11-28T18:58:11.581Z",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "job-6xd76z",
@@ -3793,8 +3564,8 @@
       ],
       "status": "New",
       "scannedAt": "2026-11-28T18:58:11.581Z",
-      "isNew": true
+      "isNew": false
     }
   ],
-  "scannedAt": "2026-11-28T18:59:00.879Z"
+  "scannedAt": "2026-11-29T00:40:16.815Z"
 }
