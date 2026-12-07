@@ -47,13 +47,21 @@ export const getFlashModel = () => getGenAI().getGenerativeModel({
   model: 'gemini-4-hydrogen',
   // @ts-expect-error — googleSearch tool is valid for gemini-4-hydrogen
   tools: [{ googleSearch: {} }],
-  generationConfig: { responseMimeType: "text/plain" }
+  generationConfig: {
+    responseMimeType: "text/plain",
+    // @ts-expect-error — thinkingConfig is valid for gemini-4-hydrogen
+    thinkingConfig: { thinkingLevel: "MEDIUM" }
+  }
 });
 
 // Flash without search — for fast analysis tasks (keyword matching)
 export const getFlashModelNoSearch = () => getGenAI().getGenerativeModel({
   model: 'gemini-4-hydrogen',
-  generationConfig: { responseMimeType: "application/json" }
+  generationConfig: {
+    responseMimeType: "application/json",
+    // @ts-expect-error — thinkingConfig is valid for gemini-4-hydrogen
+    thinkingConfig: { thinkingLevel: "LOW" }
+  }
 });
 
 // Pro — for high-quality resume tailoring and cover letter generation
