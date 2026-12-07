@@ -44,27 +44,27 @@ export const clearGenAICache = () => {
 
 // Flash with Google Search grounding — for job scanning
 export const getFlashModel = () => getGenAI().getGenerativeModel({
-  model: 'gemini-2.5-flash',
-  // @ts-expect-error — googleSearch tool is valid for gemini-2.5-flash
+  model: 'gemini-4-hydrogen',
+  // @ts-expect-error — googleSearch tool is valid for gemini-4-hydrogen
   tools: [{ googleSearch: {} }],
   generationConfig: { responseMimeType: "text/plain" }
 });
 
 // Flash without search — for fast analysis tasks (keyword matching)
 export const getFlashModelNoSearch = () => getGenAI().getGenerativeModel({
-  model: 'gemini-2.5-flash',
+  model: 'gemini-4-hydrogen',
   generationConfig: { responseMimeType: "application/json" }
 });
 
 // Pro — for high-quality resume tailoring and cover letter generation
 export const getProModel = () => getGenAI().getGenerativeModel({
-  model: 'gemini-2.5-flash',
+  model: 'gemini-4-hydrogen',
 });
 
 // Pro with Google Search grounding — for generating highly contextualized outreach hooks
 export const getProModelWithSearch = () => getGenAI().getGenerativeModel({
-  model: 'gemini-2.5-flash',
-  // @ts-expect-error — googleSearch tool is valid for gemini-2.5-flash
+  model: 'gemini-4-hydrogen',
+  // @ts-expect-error — googleSearch tool is valid for gemini-4-hydrogen
   tools: [{ googleSearch: {} }],
   generationConfig: { responseMimeType: "text/plain" }
 });
