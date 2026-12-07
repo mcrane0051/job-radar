@@ -766,51 +766,51 @@
       "specialty": "Growth & Activation",
       "company": "Engine",
       "companyDomain": "engine.com",
-      "industry": "B2B SaaS / Travel & FinTech",
-      "location": "Remote (U.S.)",
+      "industry": "B2B SaaS / Travel / Fintech",
+      "location": "Remote (U.S. Only)",
       "postedAt": "2026-12-04",
-      "fitScore": 8,
-      "fitTier": "Good Fit",
-      "fitExplanation": "Strong match for a Series C ($221M funded) AI-native B2B business travel and fintech platform in a fully remote U.S. role. Aligns closely with Michael's self-serve onboarding and activation outcomes (16% to 71% sign-up conversion at Infragistics, 500+ enterprise sellers onboarded at Tackle.io), visual craft, and AI-native prototyping habits (Cursor, Figma Make). Scored 8 rather than 9-10 because the role concentrates on top-of-funnel PLG and growth experimentation rather than deep transaction and reconciliation workflows.",
+      "fitScore": 9,
+      "fitTier": "Strong Fit",
+      "fitExplanation": "Excellent Staff-level remote fit at a Series C ($2.1B valuation) B2B platform. Directly leverages Michael's proven onboarding and self-serve activation impact (16% to 71% conversion; 500+ self-serve sellers) and AI-native prototyping habits.",
       "source": "Greenhouse",
       "applyUrl": "N/A",
       "isOffLinkedIn": true,
-      "jobDescription": "Role Summary:\nEngine is seeking a Staff Product Designer to lead growth and activation across its AI-native business travel and fintech platform, owning the front-door customer experience from landing pages and dashboards through sign-up and initial usage.\n\nCore Responsibilities:\n- Own end-to-end growth and activation experiences across sign-up, onboarding, and first-use journeys for Engine Travel and EngineX.\n- Partner with Product and Product Marketing to design, launch, and analyze rapid product-led growth experiments.\n- Proactively identify PLG opportunities and drive strategic initiatives from problem framing through launch.\n- Participate in design office hours, critiquing and remixing prototypes from PMs and peers to elevate craft across Travel, Fintech, and Growth teams.\n\nRequirements:\n- 8+ years of product design experience focused on growth, product-led growth (PLG), or consumer-grade products.\n- Proven track record designing and running experiments that measurably improved conversion and activation metrics.\n- Exceptional visual and interaction craft, including typography, motion, and interface polish.\n- AI-native workflow fluency, including prototyping in code and leveraging AI tools and agents.\n- Strong product thinking, customer insight synthesis, and ability to champion direction with leadership.\n- Bonus: experience shipping production code, 3D/brand/illustration skills, gamification, or fintech/travel domain expertise.",
-      "salary": "$182,800 - $215,000",
+      "jobDescription": "Engine (formerly Hotel Engine) is an AI-native business travel and fintech platform serving 40,000+ companies. As Staff Product Designer for Growth & Activation, you will own the front door and activation journey across Engine Travel and EngineX.\n\nCore Responsibilities:\n- Own growth and activation across sign-up, onboarding, and first-use experiences.\n- Partner with Product and Product Marketing to design, launch, and learn from continuous experimentation.\n- Proactively lead product-led growth (PLG) initiatives from opportunity identification through launch.\n- Participate in design office hours, critiquing and remixing prototypes from PMs and designers to elevate quality.\n- Collaborate across Travel, Fintech, and Growth design areas to strengthen growth motion and craft.\n\nRequirements:\n- 8+ years of product design experience focused on growth, PLG, or consumer-grade products.\n- Track record of designing and running experiments that moved key metrics.\n- Exceptional visual and interaction craft, including typography and motion.\n- AI-native working habits, including prototyping in code and using AI tools and agents.\n- Strong product thinking and ability to champion direction with leadership.",
+      "salary": "$182.8k - $215k",
       "keywords": [
         {
-          "keyword": "Product-Led Growth & Onboarding",
+          "keyword": "Onboarding & Activation",
           "inProfile": true,
           "relevance": "required",
-          "note": "Drove 16% to 71% sign-up conversion at Infragistics and self-serve seller onboarding at Tackle.io"
+          "note": "Increased sign-up conversion from 16% to 71% at Infragistics; onboarded 500+ self-serve sellers"
         },
         {
-          "keyword": "AI-Native Prototyping in Code",
+          "keyword": "AI Prototyping",
           "inProfile": true,
           "relevance": "required",
-          "note": "Uses Cursor and Figma Make for rapid prototyping and discovery"
+          "note": "Uses Figma Make and Cursor to accelerate discovery and prototyping"
         },
         {
           "keyword": "Visual & Interaction Craft",
           "inProfile": true,
           "relevance": "required",
-          "note": "Strong graphic design and visual systems foundation applied to B2B SaaS"
+          "note": "Core design philosophy centered on consumer-grade polish in enterprise software"
         },
         {
-          "keyword": "Experimentation & Metrics",
+          "keyword": "Product-Led Growth",
           "inProfile": true,
           "relevance": "required",
-          "note": "Measured product outcomes across Tackle.io and Infragistics"
+          "note": "Experience scaling self-serve and PLG workflows"
         },
         {
-          "keyword": "FinTech & Travel Domain",
+          "keyword": "Design Critique & Mentorship",
           "inProfile": true,
           "relevance": "preferred",
-          "note": "Deep transactional and marketplace payments experience at Tackle.io"
+          "note": "Managed and mentored designers at Infragistics and led critiques"
         }
       ],
       "status": "New",
-      "scannedAt": "2026-12-07T15:28:47.765Z",
+      "scannedAt": "2026-12-07T16:11:38.484Z",
       "isNew": true
     },
     {
@@ -863,7 +863,7 @@
       ],
       "status": "New",
       "scannedAt": "2026-12-07T15:28:47.765Z",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "job-8yqogi",
@@ -916,8 +916,166 @@
       ],
       "status": "New",
       "scannedAt": "2026-12-07T15:28:47.765Z",
+      "isNew": false
+    },
+    {
+      "id": "job-kilfsi",
+      "title": "Senior Product Designer",
+      "specialty": "Cards & Credit",
+      "company": "Mercury",
+      "companyDomain": "mercury.com",
+      "industry": "Fintech / B2B SaaS",
+      "location": "Remote (U.S. Only)",
+      "postedAt": "2026-12-04",
+      "fitScore": 9,
+      "fitTier": "Strong Fit",
+      "fitExplanation": "Strong alignment with Michael's B2B SaaS, fintech, and complex transactional workflow background. Mercury is Series D ($5.2B valuation), Remote US, and values high visual craft and systems thinking.",
+      "source": "Greenhouse",
+      "applyUrl": "N/A",
+      "isOffLinkedIn": false,
+      "jobDescription": "Mercury is seeking a Senior Product Designer to join its Cards & Credit team, shaping modern financial products that help startups and businesses spend less time banking and more time building.\n\nCore Responsibilities:\n- Own end-to-end Cards & Credit product problems from initial framing through launch in close partnership with Product and Engineering.\n- Translate complex financial systems, requirements, and edge cases into simple, intuitive workflows.\n- Work across the full design stack: problem framing, concept exploration, user flows, interaction design, visual craft, prototyping, and implementation.\n- Design from first principles and question inherited banking conventions.\n- Collaborate with the Brand team on physical cards and related product experiences.\n\nRequirements:\n- Strong portfolio demonstrating product thinking, interaction design, and visual craft.\n- Proven ability to simplify complicated systems into thoughtful product experiences.\n- Comfort navigating ambiguity, framing problems independently, and iterating through prototypes.\n- Strong cross-functional communication and collaboration skills.",
+      "salary": "$189k - $236k",
+      "keywords": [
+        {
+          "keyword": "Complex Systems",
+          "inProfile": true,
+          "relevance": "required",
+          "note": "10+ years simplifying complex B2B SaaS and multi-cloud transactional workflows"
+        },
+        {
+          "keyword": "Visual Craft",
+          "inProfile": true,
+          "relevance": "required",
+          "note": "Trained in graphic design with strong hierarchy and polish"
+        },
+        {
+          "keyword": "Prototyping",
+          "inProfile": true,
+          "relevance": "required",
+          "note": "Rapid interactive prototyping in Figma, Figma Make, and Cursor"
+        },
+        {
+          "keyword": "Fintech",
+          "inProfile": true,
+          "relevance": "preferred",
+          "note": "Experience with payment reconciliation and transactional flows at Tackle.io"
+        },
+        {
+          "keyword": "0-to-1 Discovery",
+          "inProfile": true,
+          "relevance": "required",
+          "note": "Led ambiguous 0-to-1 initiatives at Tackle.io and Infragistics"
+        }
+      ],
+      "status": "New",
+      "scannedAt": "2026-12-07T16:11:38.484Z",
+      "isNew": true
+    },
+    {
+      "id": "job-sv1hkv",
+      "title": "Lead Product Designer",
+      "specialty": "AI",
+      "company": "Atlassian",
+      "companyDomain": "atlassian.com",
+      "industry": "B2B SaaS / Enterprise Software / Developer Tools",
+      "location": "Remote (U.S. Only)",
+      "postedAt": "2026-12-06",
+      "fitScore": 9,
+      "fitTier": "Strong Fit",
+      "fitExplanation": "Strong Lead IC match at a public enterprise SaaS and developer tools leader. Aligns directly with Michael's work management background (Slingshot), enterprise systems thinking, cross-functional leadership, and AI tool fluency.",
+      "source": "Himalayas",
+      "applyUrl": "N/A",
+      "isOffLinkedIn": false,
+      "jobDescription": "Atlassian is seeking a Lead Product Designer to join its AI Design team, shaping flagship AI experiences including Rovo and applied AI across Jira, Confluence, and Loom.\n\nCore Responsibilities:\n- Craft applied AI product experiences for Rovo and across the Atlassian app portfolio.\n- Partner with leadership and cross-functional stakeholders to establish a unified view of AI capabilities.\n- Lead by example in designing AI with AI, helping the broader design organization harness AI workflows.\n- Collaborate closely with Engineering, Product Management, Content Design, Research, and Analytics to ship high-quality enterprise UX.\n\nRequirements:\n- 7+ years of product design experience on complex or enterprise-level software.\n- Experience in applied AI experiences such as Search, AI Chat, and Agents.\n- Strong systems thinking and ability to integrate work across multiple teams.\n- Proven ability to balance customer needs, business goals, and technical feasibility.\n- Experience improving design processes and methodology to accelerate product value and adoption.",
+      "keywords": [
+        {
+          "keyword": "Enterprise Software",
+          "inProfile": true,
+          "relevance": "required",
+          "note": "10+ years designing complex enterprise B2B SaaS platforms"
+        },
+        {
+          "keyword": "Systems Thinking",
+          "inProfile": true,
+          "relevance": "required",
+          "note": "Built scalable design systems and multi-cloud platform architecture"
+        },
+        {
+          "keyword": "Work Management",
+          "inProfile": true,
+          "relevance": "preferred",
+          "note": "Led 0-to-1 design of Slingshot work management platform at Infragistics"
+        },
+        {
+          "keyword": "Applied AI",
+          "inProfile": true,
+          "relevance": "required",
+          "note": "Uses AI tools (Figma Make, Cursor) in product design workflows"
+        },
+        {
+          "keyword": "Cross-Functional Leadership",
+          "inProfile": true,
+          "relevance": "required",
+          "note": "Partnered with executives, PMs, and engineering leads at Tackle.io and Infragistics"
+        }
+      ],
+      "status": "New",
+      "scannedAt": "2026-12-07T16:11:38.484Z",
+      "isNew": true
+    },
+    {
+      "id": "job-w69y0o",
+      "title": "Staff Product Designer",
+      "specialty": "Member Experience",
+      "company": "Garner Health",
+      "companyDomain": "getgarner.com",
+      "industry": "HealthTech / Enterprise SaaS",
+      "location": "Hybrid in New York, NY",
+      "postedAt": "2026-12-04",
+      "fitScore": 7,
+      "fitTier": "Good Fit",
+      "fitExplanation": "Strong Staff-level IC scope at a Series E ($2.74B valuation) company with high visual craft and design system expectations matching Michael's philosophy. Score reduced by 2 points due to 3-day/week NYC hybrid requirement versus Remote preference.",
+      "source": "Greenhouse",
+      "applyUrl": "N/A",
+      "isOffLinkedIn": false,
+      "jobDescription": "Garner Health is seeking a Staff Product Designer to lead design for its member area—including the Garner app, onboarding, assistant, and notifications—in its NYC Financial District office (3 days/week).\n\nCore Responsibilities:\n- Set design direction, priorities, and the quality bar for the member app experience.\n- Lead major projects hands-on from ambiguous problem framing through polished, shipped UI.\n- Mentor and level up area designers through regular feedback, critique, and pairing.\n- Evolve the visual language and shared design system alongside the design system lead and engineers.\n- Partner with Product and Engineering leads on strategy, scope, and tradeoffs backed by user and metrics evidence.\n\nRequirements:\n- 7+ years designing and shipping products with exceptional visual, typography, hierarchy, and motion craft.\n- Strong systems thinking and experience evolving shared design systems.\n- Experience leading design for a product area and mentoring designers.\n- Fluency with AI design and prototyping tools.\n- Ability to work in the NYC office Tuesday through Thursday.",
+      "salary": "$261k - $300k",
+      "keywords": [
+        {
+          "keyword": "Design Systems",
+          "inProfile": true,
+          "relevance": "required",
+          "note": "Established scalable Figma component library at Infragistics"
+        },
+        {
+          "keyword": "Visual & Motion Craft",
+          "inProfile": true,
+          "relevance": "required",
+          "note": "Core strength in bringing consumer-grade visual polish to complex products"
+        },
+        {
+          "keyword": "Mentorship",
+          "inProfile": true,
+          "relevance": "required",
+          "note": "Managed and mentored team of 3 designers through 1:1s and critiques"
+        },
+        {
+          "keyword": "AI Prototyping",
+          "inProfile": true,
+          "relevance": "required",
+          "note": "Experienced with Figma Make and Cursor"
+        },
+        {
+          "keyword": "Onboarding",
+          "inProfile": true,
+          "relevance": "preferred",
+          "note": "Proven track record improving onboarding conversion and self-serve adoption"
+        }
+      ],
+      "status": "New",
+      "scannedAt": "2026-12-07T16:11:38.484Z",
       "isNew": true
     }
   ],
-  "scannedAt": "2026-12-07T15:31:45.679Z"
+  "scannedAt": "2026-12-07T16:12:59.078Z"
 }
