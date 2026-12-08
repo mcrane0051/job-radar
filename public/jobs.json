@@ -1,118 +1,6 @@
 {
   "jobs": [
     {
-      "id": "job-vwumu1",
-      "title": "Senior Product Designer",
-      "company": "Clipboard Health",
-      "companyDomain": "clipboardhealth.com",
-      "industry": "Healthcare Marketplace, B2B SaaS",
-      "location": "Remote (United States)",
-      "postedAt": "2026-11-23",
-      "fitScore": 9,
-      "fitTier": "Strong Fit",
-      "fitExplanation": "This Senior Product Designer role at Clipboard Health, a Series C-funded company valued at $1.3 billion, aligns exceptionally well with Michael's profile and preferences. The company operates a two-sided healthcare staffing marketplace, directly matching Michael's deep expertise in 'marketplace infrastructure' and complex B2B SaaS products. The role emphasizes end-to-end design, 0-to-1 problem-solving, contributing to design systems, and leveraging AI tools, all of which are key strengths and preferred types of work for Michael. His background in designing complex data systems and transactional flows is highly relevant, especially in making operations-heavy products intuitive and trustworthy. The remote U.S. location is also a perfect fit.",
-      "source": "WorkinVirtual.com",
-      "applyUrl": "N/A",
-      "isOffLinkedIn": false,
-      "jobDescription": "Clipboard Health is seeking a Senior Product Designer to lead end-to-end product design for its two-sided healthcare staffing marketplace, encompassing both worker and facility applications. This role requires a designer who can navigate ambiguous problems, transforming them into clear, actionable design directions through customer interviews, problem framing, and iterative refinement. The ideal candidate will be deeply embedded within cross-functional teams, collaborating closely with product managers and engineers to set priorities and ensure successful implementation from concept to launch. Key responsibilities include designing interaction flows, creating high-fidelity prototypes, and conducting user testing. The role also involves significant contributions to the existing design system by developing reusable patterns and components. A forward-thinking approach to design is crucial, with an expectation to integrate AI tools for various stages of the design process, including research synthesis, concept generation, copywriting, and prototyping. Experience in two-sided marketplaces, healthcare, or operations-heavy products is a plus.\n\n**Core Responsibilities:**\n*   Lead the end-to-end design of major features within both the worker and facility applications, from initial customer interviews and problem definition through to launch and post-launch iteration.\n*   Collaborate closely with product managers and engineers to define project priorities, explore design alternatives, and translate ambiguous problems into clear, actionable product directions.\n*   Design detailed interaction flows and high-fidelity prototypes, utilizing customer testing, research insights, and product data to refine and validate design solutions.\n*   Contribute to the ongoing development and maintenance of the design system, creating reusable patterns and components and partnering with engineering for implementation.\n*   Proactively use AI tools to enhance various aspects of the design workflow, including research synthesis, concept development, copy generation, and prototyping.\n\n**Key Requirements:**\n*   Minimum of five years of product design experience, demonstrated through a portfolio showcasing strong visual craft, interaction design, and full ownership from discovery to delivery.\n*   Exceptional proficiency with Figma and experience with AI prototyping tools.\n*   Proven ability to design for multiple platforms, including iOS, Android, and web.\n*   Experience working with interconnected systems and contributing to or leveraging existing design libraries.\n*   Demonstrated ability to conduct direct customer research and effectively communicate design decisions and rationale to product and engineering stakeholders.\n*   Prior experience in two-sided marketplaces, healthcare, or operations-heavy product environments is highly beneficial.",
-      "specialty": "Healthcare Staffing Marketplace",
-      "keywords": [
-        {
-          "keyword": "Senior Product Designer",
-          "inProfile": true,
-          "relevance": "required",
-          "note": "Exact title match for a target role."
-        },
-        {
-          "keyword": "marketplace",
-          "inProfile": true,
-          "relevance": "required",
-          "note": "Direct match with candidate's deep context in marketplace infrastructure and B2B SaaS marketplaces."
-        },
-        {
-          "keyword": "B2B SaaS",
-          "inProfile": true,
-          "relevance": "required",
-          "note": "The healthcare staffing marketplace functions as a B2B SaaS platform for healthcare facilities."
-        },
-        {
-          "keyword": "end-to-end design",
-          "inProfile": true,
-          "relevance": "required",
-          "note": "Candidate excels across the full design lifecycle, from 0-to-1 discovery to shipped product."
-        },
-        {
-          "keyword": "0-to-1",
-          "inProfile": true,
-          "relevance": "required",
-          "note": "Role involves translating ambiguous problems into clear directions, aligning with candidate's 0-to-1 experience."
-        },
-        {
-          "keyword": "Figma",
-          "inProfile": true,
-          "relevance": "required",
-          "note": "Explicitly required by the job, and a core tool for the candidate."
-        },
-        {
-          "keyword": "AI tools",
-          "inProfile": true,
-          "relevance": "required",
-          "note": "Required for research, concepts, copy, and prototyping, directly matching candidate's experience with Figma Make and Cursor."
-        },
-        {
-          "keyword": "design systems",
-          "inProfile": true,
-          "relevance": "required",
-          "note": "Candidate has extensive experience building and scaling design systems and contributing to component libraries."
-        },
-        {
-          "keyword": "user research",
-          "inProfile": true,
-          "relevance": "required",
-          "note": "Candidate has strong user research, discovery, and testing skills."
-        },
-        {
-          "keyword": "cross-functional collaboration",
-          "inProfile": true,
-          "relevance": "required",
-          "note": "Emphasized in both the job description and the candidate's preferred working style."
-        },
-        {
-          "keyword": "complex workflows",
-          "inProfile": true,
-          "relevance": "required",
-          "note": "Operations-heavy products and marketplace dynamics imply complex workflows, aligning with candidate's expertise in complex systems."
-        },
-        {
-          "keyword": "visual craft",
-          "inProfile": true,
-          "relevance": "required",
-          "note": "Required by the job and a foundational strength of the candidate's background and design philosophy."
-        },
-        {
-          "keyword": "interaction design",
-          "inProfile": true,
-          "relevance": "required",
-          "note": "Required by the job and a core strength of the candidate's design approach."
-        },
-        {
-          "keyword": "mobile design",
-          "inProfile": true,
-          "relevance": "preferred",
-          "note": "Experience with iOS/Android/web is required; candidate has a strong background in digital and web platforms, with a focus on enterprise UX rather than purely mobile consumer apps."
-        },
-        {
-          "keyword": "healthcare",
-          "inProfile": false,
-          "relevance": "preferred",
-          "note": "While not a primary industry, the candidate's experience with complex operations-heavy products and marketplace infrastructure is highly relevant and transferable."
-        }
-      ],
-      "status": "New",
-      "scannedAt": "2026-11-23T22:39:35.943Z",
-      "isNew": false
-    },
-    {
       "id": "job-9la9tn",
       "title": "Senior Product Designer",
       "company": "Databento",
@@ -766,51 +654,45 @@
       "specialty": "Growth & Activation",
       "company": "Engine",
       "companyDomain": "engine.com",
-      "industry": "B2B SaaS / Travel / Fintech",
+      "industry": "B2B SaaS / TravelTech / Fintech",
       "location": "Remote (U.S. Only)",
-      "postedAt": "2026-12-04",
+      "postedAt": "2026-12-05",
       "fitScore": 9,
       "fitTier": "Strong Fit",
-      "fitExplanation": "Excellent Staff-level remote fit at a Series C ($2.1B valuation) B2B platform. Directly leverages Michael's proven onboarding and self-serve activation impact (16% to 71% conversion; 500+ self-serve sellers) and AI-native prototyping habits.",
+      "fitExplanation": "Strong alignment with Michael's 10+ years of B2B SaaS experience, self-serve onboarding wins (16% to 71% conversion at Infragistics), and AI-native prototyping workflow (Figma Make, Cursor). Engine is a Series C ($2.1B valuation) B2B travel and fintech platform, and the role is fully remote in the US.",
       "source": "Greenhouse",
       "applyUrl": "N/A",
       "isOffLinkedIn": true,
-      "jobDescription": "Engine (formerly Hotel Engine) is an AI-native business travel and fintech platform serving 40,000+ companies. As Staff Product Designer for Growth & Activation, you will own the front door and activation journey across Engine Travel and EngineX.\n\nCore Responsibilities:\n- Own growth and activation across sign-up, onboarding, and first-use experiences.\n- Partner with Product and Product Marketing to design, launch, and learn from continuous experimentation.\n- Proactively lead product-led growth (PLG) initiatives from opportunity identification through launch.\n- Participate in design office hours, critiquing and remixing prototypes from PMs and designers to elevate quality.\n- Collaborate across Travel, Fintech, and Growth design areas to strengthen growth motion and craft.\n\nRequirements:\n- 8+ years of product design experience focused on growth, PLG, or consumer-grade products.\n- Track record of designing and running experiments that moved key metrics.\n- Exceptional visual and interaction craft, including typography and motion.\n- AI-native working habits, including prototyping in code and using AI tools and agents.\n- Strong product thinking and ability to champion direction with leadership.",
+      "jobDescription": "Staff Product Designer owning growth, onboarding, and activation across Engine's AI-native business travel and fintech platform.\n\nResponsibilities:\n- Own the end-to-end front-door experience, including sign-up, onboarding, and first-use flows for Engine Travel and EngineX.\n- Partner with Product and Product Marketing to design, launch, and iterate on product-led growth experiments.\n- Lead PLG initiatives proactively and participate in design office hours to critique and remix prototypes.\n- Collaborate across Travel, Fintech, and Growth product areas to elevate craft and consistency.\n\nRequirements:\n- 8+ years of product design experience with a focus on PLG, growth, or complex digital products.\n- Proven track record of running experiments that measurably improved key activation metrics.\n- High visual and interaction design craft, including typography and motion.\n- AI-native working habits, including prototyping in code and leveraging AI tools.",
       "salary": "$182.8k - $215k",
       "keywords": [
         {
-          "keyword": "Onboarding & Activation",
+          "keyword": "Product-Led Growth & Onboarding",
           "inProfile": true,
           "relevance": "required",
-          "note": "Increased sign-up conversion from 16% to 71% at Infragistics; onboarded 500+ self-serve sellers"
+          "note": "Increased sign-up conversion from 16% to 71% and enabled 500+ enterprise sellers to onboard self-serve"
         },
         {
-          "keyword": "AI Prototyping",
-          "inProfile": true,
-          "relevance": "required",
-          "note": "Uses Figma Make and Cursor to accelerate discovery and prototyping"
-        },
-        {
-          "keyword": "Visual & Interaction Craft",
-          "inProfile": true,
-          "relevance": "required",
-          "note": "Core design philosophy centered on consumer-grade polish in enterprise software"
-        },
-        {
-          "keyword": "Product-Led Growth",
-          "inProfile": true,
-          "relevance": "required",
-          "note": "Experience scaling self-serve and PLG workflows"
-        },
-        {
-          "keyword": "Design Critique & Mentorship",
+          "keyword": "B2B SaaS & Fintech",
           "inProfile": true,
           "relevance": "preferred",
-          "note": "Managed and mentored designers at Infragistics and led critiques"
+          "note": "Deep background in B2B SaaS transactional and payment reconciliation platforms at Tackle.io"
+        },
+        {
+          "keyword": "AI Prototyping Tools",
+          "inProfile": true,
+          "relevance": "required",
+          "note": "Uses Figma Make and Cursor for rapid discovery and prototyping"
+        },
+        {
+          "keyword": "8+ Years Experience",
+          "inProfile": true,
+          "relevance": "required",
+          "note": "10+ years of product design experience"
         }
       ],
       "status": "New",
-      "scannedAt": "2026-12-07T16:11:38.484Z",
+      "scannedAt": "2026-12-08T00:32:01.190Z",
       "isNew": true
     },
     {
@@ -818,52 +700,40 @@
       "title": "Senior Product Designer",
       "company": "Adonis",
       "companyDomain": "adonis.io",
-      "industry": "B2B SaaS / Healthcare FinTech",
-      "location": "Hybrid - New York, NY",
-      "postedAt": "2026-12-04",
+      "industry": "B2B SaaS / Healthcare Fintech",
+      "location": "Hybrid in NYC",
+      "postedAt": "2026-12-05",
       "fitScore": 8,
       "fitTier": "Good Fit",
-      "fitExplanation": "Exceptional domain and craft alignment: Adonis is a Series C ($95M+ funded) B2B SaaS platform automating healthcare revenue cycle operations, financial recovery, complex configurable workflows, alerting/monitoring dashboards, and AI-assisted decision-making. Matches Michael's exact strengths in high-complexity transactional/financial systems, data visualization, and design systems. Deducted 1-2 points per ranking preferences because the role is Hybrid in NYC rather than Remote.",
-      "source": "Ashby",
+      "fitExplanation": "Near-perfect domain and craft fit: Adonis is a Series C ($95M+ raised) B2B SaaS revenue cycle management platform requiring data-heavy dashboards, operational configuration, alerting/monitoring, and AI workflow design. Scored 8 (Good Fit) due to the Hybrid NYC requirement (-1 point vs. Remote).",
+      "source": "Built In",
       "applyUrl": "N/A",
       "isOffLinkedIn": true,
-      "jobDescription": "Role Summary:\nAdonis is hiring a Senior Product Designer in New York City (hybrid) to report to the Product Design Director and own end-to-end product design across major areas of its AI-driven healthcare revenue cycle management platform.\n\nCore Responsibilities:\n- Own product design end-to-end from problem framing and discovery through prototyping, testing, and production launch.\n- Design data-dense dashboards and reporting tools that surface actionable operational and financial insights.\n- Craft scalable workflows for configuring, monitoring, and managing complex operations, including system alerting and monitoring interfaces.\n- Establish interaction patterns that help users understand, verify, trust, and act on AI-driven recommendations and automation.\n- Prototype rapidly in AI-first tools using real data, and evolve the design system so components, tokens, and patterns support AI-assisted workflows.\n- Conduct qualitative and quantitative research to inform product strategy and trade-offs with Product, Engineering, and Customer Success.\n\nRequirements:\n- 5+ years of product design experience with a portfolio showcasing complex products, data visualization, and workflow design.\n- Ability to navigate ambiguity independently from early discovery to shipped product with a strong systems mindset.\n- Comfort working with AI tools (e.g., Claude Code), basic terminal/Git workflows, and discussing technical constraints with engineers.\n- Bonus: B2B SaaS experience in healthcare or data-heavy domains and experience shipping front-end code.",
-      "salary": "$180,000 - $200,000",
+      "jobDescription": "Senior Product Designer owning end-to-end design across Adonis's AI-powered healthcare revenue cycle management (RCM) platform.\n\nResponsibilities:\n- Own discovery, problem framing, prototyping, testing, and launch for major B2B platform areas.\n- Design data visualizations, operational configuration workflows, and Datadog-style alerting and monitoring interfaces.\n- Create transparent, trustworthy UX patterns for AI-driven recommendations and autonomous claim resolution.\n- Evolve the design system and component documentation so AI tools can generate on-system prototypes.\n- Conduct qualitative and quantitative research in partnership with Product, Engineering, and Customer Success.\n\nRequirements:\n- 5+ years of product design experience with a portfolio showcasing complex, data-heavy workflows and B2B SaaS products.\n- Comfort prototyping rapidly with AI-first tools and basic code/terminal workflows.\n- Strong systems mindset for configurable, scalable enterprise software.",
+      "salary": "$180k - $200k",
       "keywords": [
         {
-          "keyword": "Complex B2B SaaS Workflows",
+          "keyword": "B2B SaaS & Revenue Operations",
           "inProfile": true,
-          "relevance": "required",
-          "note": "10+ years specializing in complex enterprise SaaS and multi-cloud revenue workflows at Tackle.io"
+          "relevance": "preferred",
+          "note": "Deep domain expertise in revenue ops, billing, and financial reconciliation at Tackle.io"
         },
         {
-          "keyword": "Data Visualization & Dashboards",
+          "keyword": "Data Visualization & Operational Workflows",
           "inProfile": true,
           "relevance": "required",
-          "note": "Designed revenue tracking, reporting, and field-mapping interfaces at Tackle.io"
+          "note": "Designed revenue tracking, reporting, and Salesforce field-mapping interfaces"
         },
         {
           "keyword": "AI Prototyping & Design Systems",
           "inProfile": true,
           "relevance": "required",
-          "note": "Uses Figma Make and Cursor; built scalable Figma design systems at Infragistics"
-        },
-        {
-          "keyword": "User Research",
-          "inProfile": true,
-          "relevance": "required",
-          "note": "Led qualitative research and stakeholder workshops across 10+ enterprise companies"
-        },
-        {
-          "keyword": "Healthcare RCM / FinTech",
-          "inProfile": true,
-          "relevance": "preferred",
-          "note": "Deep financial reconciliation and payment workflow expertise at Tackle.io"
+          "note": "Experienced with Figma, Cursor, Figma Make, and scalable design systems"
         }
       ],
       "status": "New",
-      "scannedAt": "2026-12-07T15:28:47.765Z",
-      "isNew": false
+      "scannedAt": "2026-12-08T00:32:01.190Z",
+      "isNew": true
     },
     {
       "id": "job-8yqogi",
@@ -969,7 +839,7 @@
       ],
       "status": "New",
       "scannedAt": "2026-12-07T16:11:38.484Z",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "job-sv1hkv",
@@ -1021,7 +891,7 @@
       ],
       "status": "New",
       "scannedAt": "2026-12-07T16:11:38.484Z",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "job-w69y0o",
@@ -1074,8 +944,170 @@
       ],
       "status": "New",
       "scannedAt": "2026-12-07T16:11:38.484Z",
+      "isNew": false
+    },
+    {
+      "id": "job-xwoiac",
+      "title": "Staff Product Designer",
+      "specialty": "Loyalty Buyer Protection",
+      "company": "Affirm",
+      "companyDomain": "affirm.com",
+      "industry": "Fintech / Payments",
+      "location": "Remote (U.S. Only)",
+      "postedAt": "2026-12-07",
+      "fitScore": 9,
+      "fitTier": "Strong Fit",
+      "fitExplanation": "Excellent match for Michael's fintech-adjacent background in payment reconciliation, contracts, and high-trust transactional systems, as well as his 0-to-1 product leadership and design systems expertise. Affirm is a public, remote-first fintech company.",
+      "source": "Greenhouse",
+      "applyUrl": "N/A",
+      "isOffLinkedIn": true,
+      "jobDescription": "Staff Product Designer leading 0-to-1 design for Affirm's Buyer Protection and Loyalty programs, reaching over 30 million customers.\n\nResponsibilities:\n- Lead end-to-end design from discovery through launch for Buyer Protection and Loyalty initiatives.\n- Define product design strategy, establish UX and visual standards, and extend the core design system.\n- Simplify complex eligibility rules, benefits, and trust-building workflows into clear user experiences.\n- Partner with Product, Engineering, Marketing, Analytics, Research, and Content leaders while coaching senior designers.\n\nRequirements:\n- 5–10+ years of product design experience shipping complex, high-trust financial or transactional products.\n- Strong systems thinking and experience extending scalable design systems in Figma.\n- Proven ability to align senior cross-functional stakeholders and drive measurable outcomes using research and data.",
+      "salary": "$173k - $255k",
+      "keywords": [
+        {
+          "keyword": "Fintech & Trust Systems",
+          "inProfile": true,
+          "relevance": "required",
+          "note": "Led transactional, payment reconciliation, and contract workflows at Tackle.io"
+        },
+        {
+          "keyword": "0-to-1 Product Design",
+          "inProfile": true,
+          "relevance": "required",
+          "note": "Led 0-to-1 design of Slingshot and Tackle Contracts & Payments MVPs"
+        },
+        {
+          "keyword": "Design Systems & Figma",
+          "inProfile": true,
+          "relevance": "required",
+          "note": "Built and scaled Figma design system at Infragistics"
+        },
+        {
+          "keyword": "Mentorship & Leadership",
+          "inProfile": true,
+          "relevance": "preferred",
+          "note": "Managed and mentored designers through critiques and 1:1s"
+        }
+      ],
+      "status": "New",
+      "scannedAt": "2026-12-08T00:32:01.190Z",
+      "isNew": true
+    },
+    {
+      "id": "job-zhwis5",
+      "title": "Staff Product Designer",
+      "specialty": "Portfolio Design",
+      "company": "Dropbox",
+      "companyDomain": "dropbox.com",
+      "industry": "B2B SaaS / Cloud Infrastructure",
+      "location": "Remote (U.S. Only)",
+      "postedAt": "2026-12-07",
+      "fitScore": 9,
+      "fitTier": "Strong Fit",
+      "fitExplanation": "Strong Staff-level IC match aligned with Michael's 10+ years of experience, systems-level thinking, and enterprise cloud SaaS background. The horizontal Portfolio Design scope directly leverages his strength in simplifying complex multi-product workflows. Remote-US (Select Locations Zones 2 & 3).",
+      "source": "Greenhouse",
+      "applyUrl": "N/A",
+      "isOffLinkedIn": true,
+      "jobDescription": "Staff Product Designer on the Portfolio Design team working horizontally across Dropbox's suite of products to drive strategic, cohesive design initiatives.\n\nResponsibilities:\n- Define high-level problem spaces and lead strategic, design-led initiatives from concept to delivery.\n- Build cohesion across Dropbox's product portfolio in close partnership with design systems and cross-functional teams.\n- Simplify complex enterprise and multi-product workflows to improve usability and customer outcomes.\n- Influence broader product and design strategy alongside Design, Product, and Engineering leadership.\n\nRequirements:\n- 10–15+ years in a senior Individual Contributor product design role.\n- Track record of leading complex, cross-product design initiatives with elegant, durable solutions.\n- Mastery of interaction design, visual craft, prototyping, and strategic storytelling.",
+      "keywords": [
+        {
+          "keyword": "10+ Years Senior IC Experience",
+          "inProfile": true,
+          "relevance": "required",
+          "note": "10+ years of product design experience, currently Lead Product Designer at Tackle.io"
+        },
+        {
+          "keyword": "Systems Thinking & Cohesion",
+          "inProfile": true,
+          "relevance": "required",
+          "note": "Extensive experience aligning multi-cloud platform workflows and design systems"
+        },
+        {
+          "keyword": "Complex Workflow Simplification",
+          "inProfile": true,
+          "relevance": "required",
+          "note": "Simplified deal-booking and private offer flows, increasing accepted offer value by 77%"
+        }
+      ],
+      "status": "New",
+      "scannedAt": "2026-12-08T00:32:01.190Z",
+      "isNew": true
+    },
+    {
+      "id": "job-7x9kjz",
+      "title": "Staff Product Designer",
+      "specialty": "Dasher Growth",
+      "company": "DoorDash",
+      "companyDomain": "doordash.com",
+      "industry": "Marketplace / Fintech",
+      "location": "Hybrid in NYC",
+      "postedAt": "2026-12-07",
+      "fitScore": 7,
+      "fitTier": "Good Fit",
+      "fitExplanation": "Good fit for Michael's 0-to-1 product leadership, financial product experience, and marketplace systems thinking. Scored 7 due to Hybrid NYC location (-1 point) and heavier emphasis on gig-worker/consumer growth rather than B2B SaaS.",
+      "source": "Greenhouse",
+      "applyUrl": "N/A",
+      "isOffLinkedIn": true,
+      "jobDescription": "Staff Product Designer on the Core Dasher team driving 0-to-1 growth and financial product initiatives to attract and retain Dasher supply.\n\nResponsibilities:\n- Lead 0-to-1 product opportunities across Growth and Financial Products (including Crimson and financial wellness offerings).\n- Define roadmap milestones through clear product briefs, balancing user needs, business goals, and technical feasibility.\n- Partner across Product, Engineering, Data Science, Marketing, and Finance to ship scalable experiences.\n\nRequirements:\n- Senior/Staff-level portfolio showing craft excellence, systems thinking, and leadership through influence.\n- Background in complex marketplace products or high-growth tech.\n- Comfort prototyping in code and using LLM-powered tools alongside Figma.",
+      "keywords": [
+        {
+          "keyword": "0-to-1 Financial Products",
+          "inProfile": true,
+          "relevance": "preferred",
+          "note": "Launched Tackle Contracts & Payments MVP and Slingshot 0-to-1"
+        },
+        {
+          "keyword": "Marketplace Systems Thinking",
+          "inProfile": true,
+          "relevance": "required",
+          "note": "Led core transaction workflows driving $8.8B GMV at Tackle.io"
+        },
+        {
+          "keyword": "AI & Code Prototyping",
+          "inProfile": true,
+          "relevance": "required",
+          "note": "Uses Cursor and Figma Make for rapid prototyping"
+        }
+      ],
+      "status": "New",
+      "scannedAt": "2026-12-08T00:32:01.190Z",
+      "isNew": true
+    },
+    {
+      "id": "job-yhive9",
+      "title": "Lead Product Designer",
+      "specialty": "Growth (Mobile)",
+      "company": "Perplexity",
+      "companyDomain": "perplexity.ai",
+      "industry": "Enterprise Software / AI",
+      "location": "Hybrid in NYC",
+      "postedAt": "2026-12-05",
+      "fitScore": 6,
+      "fitTier": "Possible",
+      "fitExplanation": "Possible fit: offers Lead-level scope, strong compensation, and onboarding/activation challenges at a late-stage AI company, but Hybrid in NYC (-1 point) and its mobile consumer acquisition/paywall focus are less aligned with Michael's B2B SaaS enterprise specialization.",
+      "source": "Ashby",
+      "applyUrl": "N/A",
+      "isOffLinkedIn": true,
+      "jobDescription": "Lead Product Designer owning mobile growth, onboarding, and activation for Perplexity's consumer mobile experiences.\n\nResponsibilities:\n- Own highest-leverage mobile journey moments including first-run onboarding, activation, conversion flows, paywalls, and pricing.\n- Drive mobile design strategy and execution to scale user adoption globally.\n- Partner with Product and Engineering to run rapid growth experiments and refine mobile craft.\n\nRequirements:\n- Proven Lead-level experience in mobile product design and growth/activation.\n- Strong visual and interaction craft with a track record of moving conversion and retention metrics.",
+      "salary": "$220k - $300k",
+      "keywords": [
+        {
+          "keyword": "Onboarding & Activation",
+          "inProfile": true,
+          "relevance": "required",
+          "note": "Redesigned onboarding at Infragistics, lifting sign-up conversion from 16% to 71%"
+        },
+        {
+          "keyword": "Mobile Consumer Growth",
+          "inProfile": false,
+          "relevance": "required",
+          "note": "Background is primarily B2B SaaS web/enterprise rather than mobile consumer paywalls"
+        }
+      ],
+      "status": "New",
+      "scannedAt": "2026-12-08T00:32:01.190Z",
       "isNew": true
     }
   ],
-  "scannedAt": "2026-12-07T16:12:59.078Z"
+  "scannedAt": "2026-12-08T00:32:49.749Z"
 }
