@@ -278,7 +278,7 @@
       ],
       "status": "New",
       "scannedAt": "2026-12-08T22:25:28.230Z",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "job-44w9wn",
@@ -773,55 +773,55 @@
     {
       "id": "job-kilfsi",
       "title": "Senior Product Designer",
-      "specialty": "Cards & Credit",
+      "specialty": "Invoicing",
       "company": "Mercury",
       "companyDomain": "mercury.com",
       "industry": "Fintech / B2B SaaS",
-      "location": "Remote (U.S. Only)",
-      "postedAt": "2026-12-04",
-      "fitScore": 9,
+      "location": "Remote (U.S. or Canada)",
+      "postedAt": "2026-12-08",
+      "fitScore": 10,
       "fitTier": "Strong Fit",
-      "fitExplanation": "Strong alignment with Michael's B2B SaaS, fintech, and complex transactional workflow background. Mercury is Series D ($5.2B valuation), Remote US, and values high visual craft and systems thinking.",
+      "fitExplanation": "Exceptional alignment with Michael's background in complex B2B transactional workflows, payment reconciliation, and consumer-grade visual craft. Owning Mercury Invoicing across dashboards, invoice creation, payer experiences, and accounting integrations directly mirrors his work on Tackle Contracts & Payments.",
       "source": "Greenhouse",
       "applyUrl": "N/A",
-      "isOffLinkedIn": false,
-      "jobDescription": "Mercury is seeking a Senior Product Designer to join its Cards & Credit team, shaping modern financial products that help startups and businesses spend less time banking and more time building.\n\nCore Responsibilities:\n- Own end-to-end Cards & Credit product problems from initial framing through launch in close partnership with Product and Engineering.\n- Translate complex financial systems, requirements, and edge cases into simple, intuitive workflows.\n- Work across the full design stack: problem framing, concept exploration, user flows, interaction design, visual craft, prototyping, and implementation.\n- Design from first principles and question inherited banking conventions.\n- Collaborate with the Brand team on physical cards and related product experiences.\n\nRequirements:\n- Strong portfolio demonstrating product thinking, interaction design, and visual craft.\n- Proven ability to simplify complicated systems into thoughtful product experiences.\n- Comfort navigating ambiguity, framing problems independently, and iterating through prototypes.\n- Strong cross-functional communication and collaboration skills.",
-      "salary": "$189k - $236k",
+      "isOffLinkedIn": true,
+      "jobDescription": "Mercury is hiring a Senior Product Designer to own the full Mercury Invoicing experience across the dashboard, invoice builder, and payer-facing flows.\n\nCore Responsibilities:\n• Own end-to-end design for Mercury Invoicing from early product strategy through shipped experience.\n• Define how Invoicing scales for technology and professional services businesses while preserving simplicity.\n• Connect Invoicing with Mercury Books and accounting integrations so invoices, payments, and the ledger remain in sync.\n• Identify meaningful AI opportunities to improve payment and reconciliation workflows.\n• Partner with Product, Engineering, and Data Science to frame problems and raise the design quality bar.\n\nRequirements:\n• 5+ years of experience leading complex, end-to-end product design initiatives.\n• Experience taking 0-to-1 features to market in payments, billing, invoicing, accounts receivable, or workflow-heavy B2B products.\n• Ability to simplify complicated systems into intuitive, high-craft user experiences.",
+      "salary": "$189k - $236.2k",
       "keywords": [
         {
-          "keyword": "Complex Systems",
+          "keyword": "B2B Payments & Invoicing",
           "inProfile": true,
           "relevance": "required",
-          "note": "10+ years simplifying complex B2B SaaS and multi-cloud transactional workflows"
+          "note": "Directly matches Tackle Contracts & Payments"
         },
         {
-          "keyword": "Visual Craft",
+          "keyword": "0-to-1 Product Design",
           "inProfile": true,
           "relevance": "required",
-          "note": "Trained in graphic design with strong hierarchy and polish"
+          "note": "Led 0-to-1 initiatives at Tackle and Infragistics"
         },
         {
-          "keyword": "Prototyping",
-          "inProfile": true,
-          "relevance": "required",
-          "note": "Rapid interactive prototyping in Figma, Figma Make, and Cursor"
-        },
-        {
-          "keyword": "Fintech",
+          "keyword": "Accounting Integrations",
           "inProfile": true,
           "relevance": "preferred",
-          "note": "Experience with payment reconciliation and transactional flows at Tackle.io"
+          "note": "Experience with Salesforce and financial reconciliation"
         },
         {
-          "keyword": "0-to-1 Discovery",
+          "keyword": "Visual & Interaction Craft",
           "inProfile": true,
           "relevance": "required",
-          "note": "Led ambiguous 0-to-1 initiatives at Tackle.io and Infragistics"
+          "note": "Core strength and design philosophy"
+        },
+        {
+          "keyword": "AI Product Workflows",
+          "inProfile": true,
+          "relevance": "preferred",
+          "note": "Uses Figma Make and Cursor in daily workflow"
         }
       ],
       "status": "New",
-      "scannedAt": "2026-12-07T16:11:38.484Z",
-      "isNew": false
+      "scannedAt": "2026-12-10T01:30:53.553Z",
+      "isNew": true
     },
     {
       "id": "job-sv1hkv",
@@ -979,7 +979,7 @@
       ],
       "status": "New",
       "scannedAt": "2026-12-08T22:25:28.230Z",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "job-zhwis5",
@@ -988,38 +988,50 @@
       "company": "Dropbox",
       "companyDomain": "dropbox.com",
       "industry": "B2B SaaS / Cloud Infrastructure",
-      "location": "Remote (U.S. Only)",
-      "postedAt": "2026-12-07",
+      "location": "Remote (U.S. - Select Locations)",
+      "postedAt": "2026-12-09",
       "fitScore": 9,
       "fitTier": "Strong Fit",
-      "fitExplanation": "Strong Staff-level IC match aligned with Michael's 10+ years of experience, systems-level thinking, and enterprise cloud SaaS background. The horizontal Portfolio Design scope directly leverages his strength in simplifying complex multi-product workflows. Remote-US (Select Locations Zones 2 & 3).",
-      "source": "Greenhouse",
+      "fitExplanation": "Strong Staff-level match targeting horizontal systems thinking across a multi-product B2B SaaS portfolio. Requires 10-15+ years of senior IC experience, design systems alignment, prototyping, and mentoring—matching Michael's exact career trajectory and leadership goals.",
+      "source": "Dropbox Careers",
       "applyUrl": "N/A",
-      "isOffLinkedIn": true,
-      "jobDescription": "Staff Product Designer on the Portfolio Design team working horizontally across Dropbox's suite of products to drive strategic, cohesive design initiatives.\n\nResponsibilities:\n- Define high-level problem spaces and lead strategic, design-led initiatives from concept to delivery.\n- Build cohesion across Dropbox's product portfolio in close partnership with design systems and cross-functional teams.\n- Simplify complex enterprise and multi-product workflows to improve usability and customer outcomes.\n- Influence broader product and design strategy alongside Design, Product, and Engineering leadership.\n\nRequirements:\n- 10–15+ years in a senior Individual Contributor product design role.\n- Track record of leading complex, cross-product design initiatives with elegant, durable solutions.\n- Mastery of interaction design, visual craft, prototyping, and strategic storytelling.",
+      "isOffLinkedIn": false,
+      "jobDescription": "Dropbox is seeking a Staff Product Designer on the Portfolio Design team to lead horizontal, high-visibility design initiatives across Dropbox's product portfolio.\n\nCore Responsibilities:\n• Define high-level opportunities that transform user experience and business outcomes across the product portfolio.\n• Lead strategic initiatives from concept through delivery, ensuring durable and scalable solutions.\n• Partner closely with systems teams, engineering, product management, and leadership to build cohesion across products.\n• Role-model excellence in strategy, interaction and visual design, prototyping, and storytelling.\n• Drive company-wide quality initiatives, such as teaching prototyping and mentoring other designers.\n\nRequirements:\n• 10–15+ years in a senior individual contributor role leading complex design initiatives.\n• Portfolio demonstrating shipped customer experiences with measurable business and customer impact.\n• Proven ability to lead design in remote/distributed environments and influence cross-functional stakeholders.\n• AI fluency in using modern tools to amplify human judgment.",
       "keywords": [
         {
-          "keyword": "10+ Years Senior IC Experience",
+          "keyword": "10+ Years Experience",
           "inProfile": true,
           "relevance": "required",
-          "note": "10+ years of product design experience, currently Lead Product Designer at Tackle.io"
+          "note": "10+ years of product design experience"
         },
         {
-          "keyword": "Systems Thinking & Cohesion",
+          "keyword": "Design Systems",
           "inProfile": true,
           "relevance": "required",
-          "note": "Extensive experience aligning multi-cloud platform workflows and design systems"
+          "note": "Built scalable Figma component library at Infragistics"
         },
         {
-          "keyword": "Complex Workflow Simplification",
+          "keyword": "Cross-Product Strategy",
           "inProfile": true,
           "relevance": "required",
-          "note": "Simplified deal-booking and private offer flows, increasing accepted offer value by 77%"
+          "note": "Multi-cloud platform leadership at Tackle.io"
+        },
+        {
+          "keyword": "Prototyping & Mentorship",
+          "inProfile": true,
+          "relevance": "required",
+          "note": "Managed 3 designers and teaches/mentors craft"
+        },
+        {
+          "keyword": "Remote Leadership",
+          "inProfile": true,
+          "relevance": "required",
+          "note": "Experienced in distributed B2B SaaS teams"
         }
       ],
       "status": "New",
-      "scannedAt": "2026-12-08T00:32:01.190Z",
-      "isNew": false
+      "scannedAt": "2026-12-10T01:30:53.553Z",
+      "isNew": true
     },
     {
       "id": "job-7x9kjz",
@@ -1100,53 +1112,245 @@
       "id": "job-xs5q7y",
       "title": "Senior Product Designer",
       "company": "Quantum Health",
-      "companyDomain": "quantumhealth.com",
-      "industry": "Enterprise SaaS",
-      "location": "Remote (U.S. Only)",
+      "companyDomain": "quantum-health.com",
+      "industry": "Healthcare / Enterprise / AI",
+      "location": "Remote (U.S.)",
       "postedAt": "2026-12-08",
       "fitScore": 7,
       "fitTier": "Good Fit",
-      "fitExplanation": "Established, private-equity-backed healthcare navigation platform (1,000+ employees) offering a US Remote Senior Product Designer role focused on complex workflows, design systems, accessibility, and AI-assisted prototyping (Cursor). Slightly lower fit due to healthcare domain and front-end coding expectations.",
+      "fitExplanation": "Moderate-to-good fit at a large, late-stage enterprise healthcare navigation platform. Matches Michael's strengths in accessibility, cross-platform web/mobile UX, and building interactive prototypes, though healthcare navigation is outside his primary B2B fintech/SaaS domain.",
       "source": "Remote Rocketship",
       "applyUrl": "N/A",
       "isOffLinkedIn": true,
-      "jobDescription": "Quantum Health is seeking a US Remote Senior Product Designer to own end-to-end UX and interaction design for complex healthcare navigation and benefits workflows.\n\nCore Responsibilities:\n- Own end-to-end product design including user research, information architecture, interaction design, visual design, prototyping, and usability testing.\n- Translate complex healthcare, benefits, and technical workflows into clear, accessible digital experiences.\n- Contribute to and work within a scalable Figma design system using variables, components, and Auto Layout.\n- Write clear requirements, acceptance criteria, and success measures, and present design rationale to cross-functional and client stakeholders.\n- Collaborate with engineering using modern workflows, including AI development tools and front-end code.\n\nRequirements:\n- 5+ years of product, UX, or interaction design experience on complex workflow or healthcare products.\n- Portfolio with at least three detailed case studies demonstrating end-to-end ownership.\n- Proficiency in Figma (Auto Layout, variables, components, variants) and design systems.\n- Knowledge of WCAG 2.2 AA accessibility standards and testing with keyboard and screen readers.\n- Hands-on experience with AI development tools (such as Cursor or Claude Code) and working familiarity with HTML, CSS, JavaScript, TypeScript, React, and Git.",
+      "jobDescription": "Quantum Health is seeking a Senior Product Designer to build accessible web, mobile, and AI assistant experiences for its healthcare navigation platform.\n\nCore Responsibilities:\n• Design accessible, user-centered workflows across web, mobile, and AI assistant interfaces.\n• Create interactive prototypes (including React prototypes) to validate solutions and support client demonstrations.\n• Partner closely with product management, engineering, clinical, navigation, and commercial teams.\n\nRequirements:\n• Senior product design experience across web and mobile applications.\n• Strong focus on accessibility standards and complex service journeys.\n• Experience building high-fidelity or coded prototypes and collaborating with cross-functional teams.",
+      "salary": "$134k - $173k",
       "keywords": [
         {
-          "keyword": "Complex Workflows",
+          "keyword": "Accessibility",
           "inProfile": true,
           "relevance": "required",
-          "note": "Specialized in complex B2B transactional and operational workflows at Tackle.io"
+          "note": "Listed in core design practice skills"
         },
         {
-          "keyword": "Figma",
+          "keyword": "AI Assistant Experiences",
+          "inProfile": true,
+          "relevance": "preferred",
+          "note": "Familiar with AI-assisted workflows and prototyping"
+        },
+        {
+          "keyword": "Coded Prototyping",
+          "inProfile": true,
+          "relevance": "preferred",
+          "note": "Uses Cursor for interactive prototyping"
+        },
+        {
+          "keyword": "Cross-Functional Collaboration",
           "inProfile": true,
           "relevance": "required",
-          "note": "Expert in Figma component libraries and design systems"
-        },
-        {
-          "keyword": "AI Development Tools (Cursor)",
-          "inProfile": true,
-          "relevance": "required",
-          "note": "Uses Cursor and Figma Make in design and prototyping workflows"
-        },
-        {
-          "keyword": "Accessibility (WCAG)",
-          "inProfile": true,
-          "relevance": "required",
-          "note": "Accessibility listed in core design practice"
-        },
-        {
-          "keyword": "HTML/CSS/React/Git",
-          "inProfile": false,
-          "relevance": "required",
-          "note": "Profile lists Cursor prototyping rather than production React/TypeScript/Git PRs"
+          "note": "Experienced partnering with PM, eng, and commercial teams"
         }
       ],
       "status": "New",
-      "scannedAt": "2026-12-08T22:25:28.230Z",
+      "scannedAt": "2026-12-10T01:30:53.553Z",
+      "isNew": true
+    },
+    {
+      "id": "job-4ctfml",
+      "title": "Senior Product Designer",
+      "company": "Branch",
+      "companyDomain": "branchapp.com",
+      "industry": "Fintech / HR Tech / B2B SaaS",
+      "location": "Remote (U.S. Only)",
+      "postedAt": "2026-12-09",
+      "fitScore": 9,
+      "fitTier": "Strong Fit",
+      "fitExplanation": "Strong fit combining B2B workforce payments, embedded finance, and complex web/mobile workflows. Branch's emphasis on accelerating payments, rapid prototyping, design systems, and AI-accelerated workflows aligns closely with Michael's recent work at Tackle.io.",
+      "source": "Greenhouse",
+      "applyUrl": "N/A",
+      "isOffLinkedIn": true,
+      "jobDescription": "Branch is looking for a Senior Product Designer to shape the user experience across its workforce payments and financial services platform.\n\nCore Responsibilities:\n• Lead end-to-end design efforts on key projects from concept through execution.\n• Rapidly produce multiple concepts and prototypes, communicating rationale and iterating with stakeholders.\n• Translate complex financial and operational requirements into scalable, intuitive web and mobile solutions.\n• Incorporate user insights, technical constraints, and business needs into data-informed designs.\n\nRequirements:\n• 5+ years of experience designing web and mobile interfaces with strong visual design and detail orientation.\n• User-centered approach with a track record of finding clarity in ambiguous problem spaces.\n• Proficiency in Figma and modern prototyping tools, plus experience using AI tools to accelerate design workflows.\n• Experience contributing to design systems and designing for fintech or consumer-focused tech (preferred).",
+      "salary": "$150k - $160k",
+      "keywords": [
+        {
+          "keyword": "Fintech / Payments",
+          "inProfile": true,
+          "relevance": "preferred",
+          "note": "Payment reconciliation and transactional flows at Tackle"
+        },
+        {
+          "keyword": "Figma & Prototyping",
+          "inProfile": true,
+          "relevance": "required",
+          "note": "Expert in Figma, Figma Make, and rapid prototyping"
+        },
+        {
+          "keyword": "Design Systems",
+          "inProfile": true,
+          "relevance": "preferred",
+          "note": "Built and maintained design systems at scale"
+        },
+        {
+          "keyword": "AI Design Tools",
+          "inProfile": true,
+          "relevance": "required",
+          "note": "Uses Figma Make and Cursor"
+        },
+        {
+          "keyword": "Web & Mobile UX",
+          "inProfile": true,
+          "relevance": "required",
+          "note": "Shipped Slingshot across web, macOS, iOS, and Android"
+        }
+      ],
+      "status": "New",
+      "scannedAt": "2026-12-10T01:30:53.553Z",
+      "isNew": true
+    },
+    {
+      "id": "job-9d40i3",
+      "title": "Staff Product Designer",
+      "specialty": "Product Creative",
+      "company": "Owner.com",
+      "companyDomain": "owner.com",
+      "industry": "B2B SaaS / Marketplace",
+      "location": "Remote (U.S. or Canada)",
+      "postedAt": "2026-12-08",
+      "fitScore": 8,
+      "fitTier": "Good Fit",
+      "fitExplanation": "Strong Staff-level remote role at a well-funded Series D B2B SaaS/marketplace platform ($2.3B valuation). Michael's unique foundation in graphic/brand systems combined with 10+ years of product design and prototyping in code makes him a compelling fit, though the role leans more heavily toward brand-in-product and motion craft than complex B2B data workflows.",
+      "source": "Ashby",
+      "applyUrl": "N/A",
+      "isOffLinkedIn": true,
+      "jobDescription": "Owner.com is hiring a Staff Product Designer for its Product Creative group to bring Owner's brand and visual craft into its AI-native platform for local business owners.\n\nCore Responsibilities:\n• Partner with Brand, Design, Product, and Marketing to carry brand identity into product experiences.\n• Design brand-defining product moments across onboarding, launches, and motion.\n• Design and build work from interactive prototypes through front-end production.\n• Art direct contractors and specialists to uphold a high visual quality bar.\n\nRequirements:\n• 7+ years of design experience with a portfolio spanning both brand and product design.\n• High bar for visual craft and proven experience art directing other designers or specialists.\n• Comfort building prototypes to front-end code and using AI tools to produce work at scale.",
+      "salary": "$190k - $270k",
+      "keywords": [
+        {
+          "keyword": "Brand & Product Design",
+          "inProfile": true,
+          "relevance": "required",
+          "note": "Foundation in visual/brand systems plus 10+ yrs product design"
+        },
+        {
+          "keyword": "Onboarding Experiences",
+          "inProfile": true,
+          "relevance": "required",
+          "note": "Increased sign-up conversion 16% to 71% at Infragistics"
+        },
+        {
+          "keyword": "Prototyping to Code",
+          "inProfile": true,
+          "relevance": "required",
+          "note": "Uses Cursor and Figma Make"
+        },
+        {
+          "keyword": "AI Tools at Scale",
+          "inProfile": true,
+          "relevance": "required",
+          "note": "Actively uses AI tools for discovery and prototyping"
+        },
+        {
+          "keyword": "B2B SaaS / Marketplace",
+          "inProfile": true,
+          "relevance": "preferred",
+          "note": "Deep context in B2B SaaS and marketplace platforms"
+        }
+      ],
+      "status": "New",
+      "scannedAt": "2026-12-10T01:30:53.553Z",
+      "isNew": true
+    },
+    {
+      "id": "job-3w9l99",
+      "title": "Senior Product Designer",
+      "company": "Buildertrend",
+      "companyDomain": "buildertrend.com",
+      "industry": "B2B SaaS / Enterprise Software",
+      "location": "Remote (U.S.)",
+      "postedAt": "2026-12-09",
+      "fitScore": 8,
+      "fitTier": "Good Fit",
+      "fitExplanation": "Solid B2B vertical SaaS fit involving complex, connected operational workflows, field-to-office handoffs, and AI-enabled features at a mature, PE-backed software company. Aligns well with Michael's experience simplifying messy, multi-stakeholder enterprise workflows.",
+      "source": "Buildertrend Careers",
+      "applyUrl": "N/A",
+      "isOffLinkedIn": false,
+      "jobDescription": "Buildertrend is seeking a Senior Product Designer to design day-to-day workflows for residential construction teams, connecting field crews and office operations.\n\nCore Responsibilities:\n• Own complex, connected product problems from discovery through delivery.\n• Turn real-world operational and builder challenges into clear, usable web and mobile experiences.\n• Partner with Product and Engineering to balance business goals with builder and homeowner needs.\n• Apply strong product judgment on when and how to integrate AI into daily workflows.\n\nRequirements:\n• Proven senior-level product design experience owning complex B2B SaaS workflows.\n• Strong user research, systems thinking, and cross-functional collaboration skills.\n• Experience designing AI-enabled workflows and mentoring peers.",
+      "salary": "$135k - $165k",
+      "keywords": [
+        {
+          "keyword": "Complex B2B Workflows",
+          "inProfile": true,
+          "relevance": "required",
+          "note": "Redesigned multi-cloud deal and transaction flows at Tackle"
+        },
+        {
+          "keyword": "Discovery to Delivery",
+          "inProfile": true,
+          "relevance": "required",
+          "note": "Full lifecycle ownership across 0-to-1 and scaling products"
+        },
+        {
+          "keyword": "AI-Enabled Workflows",
+          "inProfile": true,
+          "relevance": "preferred",
+          "note": "Experienced with AI-assisted discovery and prototyping"
+        },
+        {
+          "keyword": "Cross-Functional Partnership",
+          "inProfile": true,
+          "relevance": "required",
+          "note": "Embedded with PM and engineering leadership"
+        }
+      ],
+      "status": "New",
+      "scannedAt": "2026-12-10T01:30:53.553Z",
+      "isNew": true
+    },
+    {
+      "id": "job-5whseb",
+      "title": "Senior Product Designer",
+      "company": "OpenSesame",
+      "companyDomain": "opensesame.com",
+      "industry": "B2B SaaS / Marketplace / Enterprise",
+      "location": "Remote (U.S.)",
+      "postedAt": "2026-12-09",
+      "fitScore": 8,
+      "fitTier": "Good Fit",
+      "fitExplanation": "Good fit at a Series D B2B enterprise marketplace and workforce learning platform. The role emphasizes product discovery, design systems, AI-powered workflows, and rapid AI prototyping (Claude), matching Michael's skills in B2B SaaS and AI-accelerated design.",
+      "source": "Remote Rocketship",
+      "applyUrl": "N/A",
+      "isOffLinkedIn": true,
+      "jobDescription": "OpenSesame is hiring a Senior Product Designer to shape AI-powered workforce learning products and enterprise marketplace experiences.\n\nCore Responsibilities:\n• Lead product discovery and define user-centered solutions for enterprise learning workflows.\n• Build interactive prototypes (including AI-assisted prototyping) and validate concepts with users.\n• Contribute to and evolve the design system across enterprise web surfaces.\n• Collaborate closely with engineering and product management to deliver high-quality features.\n\nRequirements:\n• Senior-level product design experience in B2B SaaS or enterprise marketplace software.\n• Strong skills in discovery, design systems, and rapid prototyping with AI tools.\n• Ability to partner effectively with engineering from ideation through launch.",
+      "salary": "$130k - $170k",
+      "keywords": [
+        {
+          "keyword": "Enterprise Marketplace",
+          "inProfile": true,
+          "relevance": "required",
+          "note": "Deep marketplace UX background at Tackle.io"
+        },
+        {
+          "keyword": "Design Systems",
+          "inProfile": true,
+          "relevance": "required",
+          "note": "Established Figma design system at Infragistics"
+        },
+        {
+          "keyword": "AI Prototyping",
+          "inProfile": true,
+          "relevance": "required",
+          "note": "Uses Cursor and Figma Make for rapid prototyping"
+        },
+        {
+          "keyword": "Product Discovery",
+          "inProfile": true,
+          "relevance": "required",
+          "note": "Led user research and stakeholder workshops"
+        }
+      ],
+      "status": "New",
+      "scannedAt": "2026-12-10T01:30:53.553Z",
       "isNew": true
     }
   ],
-  "scannedAt": "2026-12-08T22:27:04.665Z"
+  "scannedAt": "2026-12-10T01:31:49.193Z"
 }
