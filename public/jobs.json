@@ -238,7 +238,7 @@
       ],
       "status": "New",
       "scannedAt": "2026-12-14T02:29:19.271Z",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "job-sv1hkv",
@@ -905,7 +905,7 @@
       ],
       "status": "New",
       "scannedAt": "2026-12-14T02:29:19.271Z",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "job-dvpkp2",
@@ -913,51 +913,57 @@
       "specialty": "Kitchen Operations",
       "company": "Toast",
       "companyDomain": "toasttab.com",
-      "industry": "B2B SaaS / Enterprise Software",
-      "location": "Remote (U.S. Only)",
-      "postedAt": "2026-12-11",
+      "industry": "B2B SaaS / Enterprise / Fintech",
+      "location": "Remote (US)",
+      "postedAt": "2026-12-14",
       "fitScore": 9,
       "fitTier": "Strong Fit",
-      "fitExplanation": "Strong match: US Remote (EST preferred, ideal for NJ-based candidate) at a public, market-leading B2B SaaS and payments platform. Focuses on high-stakes, time-sensitive operational workflows (Kitchen Display System, order routing, prep-to-handoff coordination) where scannable dense information and error recovery are paramount—aligning closely with Michael's expertise in complex B2B systems, design systems, and mentoring.",
-      "source": "Greenhouse",
+      "fitExplanation": "Excellent match for Michael's expertise in designing dense, high-stakes B2B operational workflows, error recovery, and multi-touchpoint systems. Publicly traded (post-Series C), Remote US with EST preference (aligns with Michael's NJ location), and values AI prototyping fluency and mentoring.",
+      "source": "Toast Careers",
       "applyUrl": "N/A",
       "isOffLinkedIn": true,
-      "jobDescription": "Summary: Toast is seeking a Senior Product Designer to lead design for its Kitchen Display System (KDS) and Kitchen Operations workflows, helping restaurant cooks, expediters, and managers coordinate orders from prep to handoff.\n\nCore Responsibilities:\n- Own design from discovery through launch and iteration, framing ambiguous problems, prototyping, testing options, and partnering with engineers through implementation.\n- Study real-world kitchen operations to understand ticket routing, prep station coordination, and handoffs.\n- Design scannable, resilient interfaces and interactions that hold up under high-pressure service rushes across varying screen sizes and layouts.\n- Collaborate with Product, Engineering, and adjacent teams to balance tradeoffs and align kitchen and front-of-house experiences.\n- Define success metrics using customer feedback and product data (e.g., ticket fulfillment time, order accuracy).\n- Contribute reusable patterns to the Toast design system and mentor other designers through critiques.\n\nRequirements:\n- 5+ years of product design experience with a portfolio demonstrating end-to-end ownership of shipped work, decisions made, and measurable outcomes.\n- Strong interaction and visual design skills, with expertise making dense information easy to scan while accounting for accessibility, edge cases, and error recovery.\n- Preferred: Experience with point-of-sale, hardware-connected products, time-sensitive frontline workflows, or complex enterprise customers.",
-      "salary": "$159k - $254k",
+      "jobDescription": "Toast is seeking a Senior Product Designer for Kitchen Operations to lead design for its Kitchen Display System (KDS) and order coordination workflows across prep, expediting, and handoff.\n\nCore Responsibilities:\n- Own end-to-end design from ambiguous problem framing and field discovery through prototyping, testing, launch, and post-launch iteration.\n- Design scannable, resilient interfaces and interactions for high-pressure environments across multiple screen sizes, station layouts, and service models.\n- Partner with Product, Engineering, and Research to shape priorities, clarify tradeoffs, and align kitchen and front-of-house workflows.\n- Define success metrics using customer feedback and product data, contribute reusable patterns to the Toast design system, and mentor other designers through critique.\n\nRequirements:\n- 5+ years of product design experience with a portfolio showing end-to-end ownership, decision-making, and measurable outcomes.\n- Strong visual and interaction design skills, especially making dense information scannable while accounting for accessibility, edge cases, and error recovery.\n- Experience simplifying complex workflows across multiple roles or devices using customer research and product data.\n- Fluency in Figma and comfort using AI tools to rapidly explore and prototype concepts.",
+      "salary": "$125k - $254k",
       "keywords": [
         {
-          "keyword": "End-to-End Product Design",
+          "keyword": "Complex B2B Workflows",
           "inProfile": true,
           "relevance": "required",
-          "note": "Full lifecycle ownership from discovery to launch at Tackle.io and Infragistics"
+          "note": "10+ years simplifying complex enterprise and transactional workflows"
         },
         {
-          "keyword": "Dense Information & Visual Craft",
+          "keyword": "Information-Dense UI",
           "inProfile": true,
           "relevance": "required",
-          "note": "Specializes in bringing clarity and visual hierarchy to information-dense enterprise UI"
+          "note": "Specializes in bringing clarity and hierarchy to data-heavy enterprise interfaces"
         },
         {
           "keyword": "Design Systems",
           "inProfile": true,
           "relevance": "required",
-          "note": "Built and scaled Figma design systems at Infragistics and Tackle.io"
+          "note": "Established scalable Figma component libraries at Infragistics"
         },
         {
-          "keyword": "Mentorship & Critique",
+          "keyword": "User Research & Product Data",
           "inProfile": true,
           "relevance": "required",
-          "note": "Managed and mentored 3 designers at Infragistics"
+          "note": "Conducted user research, affinity mapping, and data-driven onboarding redesigns"
         },
         {
-          "keyword": "Edge Cases & Error Recovery",
+          "keyword": "Figma & AI Prototyping",
           "inProfile": true,
           "relevance": "required",
-          "note": "Deep experience with high-stakes transactional workflows"
+          "note": "Fluent in Figma, Figma Make, and Cursor for rapid prototyping"
+        },
+        {
+          "keyword": "Mentoring",
+          "inProfile": true,
+          "relevance": "preferred",
+          "note": "Managed and mentored a team of 3 designers"
         }
       ],
       "status": "New",
-      "scannedAt": "2026-12-14T02:29:19.271Z",
+      "scannedAt": "2026-12-16T05:02:33.854Z",
       "isNew": true
     },
     {
@@ -1308,8 +1314,120 @@
       ],
       "status": "New",
       "scannedAt": "2026-12-14T02:29:19.271Z",
+      "isNew": false
+    },
+    {
+      "id": "job-jged8i",
+      "title": "Staff Product Designer",
+      "specialty": "Personal Banking",
+      "company": "Mercury",
+      "companyDomain": "mercury.com",
+      "industry": "Fintech / Banking / B2B SaaS",
+      "location": "Remote (US)",
+      "postedAt": "2026-12-15",
+      "fitScore": 9,
+      "fitTier": "Strong Fit",
+      "fitExplanation": "Strong alignment with Michael's 10+ years of experience in high-stakes transactional and financial workflows, 0-to-1 discovery, systems thinking, and consumer-grade visual craft applied to complex fintech products. Meets the 8+ YOE Staff-level bar and Series C+ (Series D) Remote US criteria.",
+      "source": "Greenhouse",
+      "applyUrl": "N/A",
+      "isOffLinkedIn": true,
+      "jobDescription": "Mercury is hiring a Staff Product Designer to lead end-to-end design for its Personal Banking product line, shaping agentic banking features and modern consumer-grade financial tools for ambitious builders and founders.\n\nCore Responsibilities:\n- Own design across Personal Banking's core experiences, agentic banking capabilities, and new product initiatives from early discovery through launch.\n- Proactively identify ambiguous, high-leverage opportunities across the personal finance space.\n- Partner closely with product, engineering, platform, and partner teams to drive product strategy and win executive buy-in with data-backed conviction.\n- Elevate design quality and standards across teams by contributing to shared foundations and mentoring peers.\n\nRequirements:\n- 8+ years of product design experience owning ambiguous, high-stakes problems with department- or business-line-level impact.\n- Exceptional interaction and visual design craft demonstrated through shipped, brand-defining solutions.\n- Track record of shipping high-grade, customer-facing products at scale and driving cross-functional alignment without requiring prior banking experience.",
+      "salary": "$228.7k - $285.9k",
+      "keywords": [
+        {
+          "keyword": "Fintech / Financial Workflows",
+          "inProfile": true,
+          "relevance": "required",
+          "note": "Led Tackle Contracts & Payments reconciliation and $8.8B GMV transactional platform"
+        },
+        {
+          "keyword": "0-to-1 Discovery",
+          "inProfile": true,
+          "relevance": "required",
+          "note": "Led 0-to-1 design of Slingshot and Tackle Contracts & Payments MVP"
+        },
+        {
+          "keyword": "Visual & Interaction Craft",
+          "inProfile": true,
+          "relevance": "required",
+          "note": "Trained in visual systems; specializes in consumer-grade craft for complex software"
+        },
+        {
+          "keyword": "Systems Thinking",
+          "inProfile": true,
+          "relevance": "required",
+          "note": "Built scalable Figma design systems and multi-cloud enterprise workflows"
+        },
+        {
+          "keyword": "Executive Stakeholder Alignment",
+          "inProfile": true,
+          "relevance": "required",
+          "note": "Drove UX strategy with CEO and engineering leadership"
+        },
+        {
+          "keyword": "Agentic / AI UX",
+          "inProfile": true,
+          "relevance": "preferred",
+          "note": "Uses AI tools (Figma Make, Cursor) for prototyping and discovery"
+        }
+      ],
+      "status": "New",
+      "scannedAt": "2026-12-16T05:02:33.854Z",
+      "isNew": true
+    },
+    {
+      "id": "job-ebvz6e",
+      "title": "Senior Staff Product Designer",
+      "specialty": "Applied AI",
+      "company": "Housecall Pro",
+      "companyDomain": "housecallpro.com",
+      "industry": "B2B SaaS / Enterprise",
+      "location": "Remote (US)",
+      "postedAt": "2026-12-15",
+      "fitScore": 9,
+      "fitTier": "Strong Fit",
+      "fitExplanation": "Strong fit for Michael's 10+ years of B2B SaaS experience spanning invoicing, payments, integrations (Salesforce/QuickBooks-style), and platform-level systems thinking. Matches the late-stage (1,000+ employees, $500M+ backed) Remote US preference and Staff/Lead-level scope.",
+      "source": "RemoteRocketship",
+      "applyUrl": "N/A",
+      "isOffLinkedIn": true,
+      "jobDescription": "Housecall Pro is looking for a Senior Staff Product Designer (Applied AI) to serve as a strategic design leader owning the vision, quality, and execution of AI-native and agentic user experiences across its B2B SaaS platform for home service professionals.\n\nCore Responsibilities:\n- Own the vision and execution of AI-native and agentic workflows across scheduling, dispatching, invoicing, payments, and business management tools.\n- Drive complex, cross-product initiatives that solve experience gaps, evolve the design system, and influence product strategy and company direction.\n- Partner closely with Product, Engineering, Research, Data, and cross-functional leaders to deliver scalable, high-performing solutions.\n- Mentor designers across teams and champion design craft and standards throughout the organization.\n\nRequirements:\n- 10+ years of product design experience leading complex, high-impact platform initiatives.\n- Strong background in product strategy, visual design, UX architecture, and evolving design systems.\n- Experience mentoring and coaching designers while partnering effectively with cross-functional leadership.",
+      "salary": "$165k - $242k",
+      "keywords": [
+        {
+          "keyword": "B2B SaaS Platform Design",
+          "inProfile": true,
+          "relevance": "required",
+          "note": "10+ years leading B2B SaaS product design at Tackle.io and Infragistics"
+        },
+        {
+          "keyword": "Invoicing & Payment Workflows",
+          "inProfile": true,
+          "relevance": "preferred",
+          "note": "Designed Tackle Contracts & Payments reconciliation and billing flows"
+        },
+        {
+          "keyword": "Design Systems",
+          "inProfile": true,
+          "relevance": "required",
+          "note": "Built and scaled Figma component libraries reducing dev cycles"
+        },
+        {
+          "keyword": "Product Strategy & Leadership",
+          "inProfile": true,
+          "relevance": "required",
+          "note": "Shaped UX strategy with executives and mentored design teams"
+        },
+        {
+          "keyword": "Applied AI / Agentic UX",
+          "inProfile": true,
+          "relevance": "required",
+          "note": "Uses AI tools (Figma Make, Cursor) to accelerate discovery and prototyping"
+        }
+      ],
+      "status": "New",
+      "scannedAt": "2026-12-16T05:02:33.854Z",
       "isNew": true
     }
   ],
-  "scannedAt": "2026-12-14T02:30:27.613Z"
+  "scannedAt": "2026-12-16T05:03:40.523Z"
 }
