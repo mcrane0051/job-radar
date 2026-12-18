@@ -1348,7 +1348,7 @@
       ],
       "status": "New",
       "scannedAt": "2026-12-18T16:47:04.527Z",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "job-ebvz6e",
@@ -1395,7 +1395,7 @@
       ],
       "status": "New",
       "scannedAt": "2026-12-18T16:47:04.527Z",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "job-1rl6ku",
@@ -1454,45 +1454,45 @@
       "title": "Senior Product Designer",
       "company": "American Express",
       "companyDomain": "americanexpress.com",
-      "industry": "Fintech",
-      "location": "Hybrid in NYC",
-      "postedAt": "2026-12-15",
+      "industry": "Fintech / Financial Services",
+      "location": "Hybrid - New York, NY",
+      "postedAt": "2026-12-16",
       "fitScore": 7,
       "fitTier": "Good Fit",
-      "fitExplanation": "Solid enterprise fintech alignment with strong emphasis on visual craft, typography, hierarchy, and design systems; scored 7 after deducting 1-2 points for Hybrid NYC vs Remote preference.",
-      "source": "Company Career Page",
-      "applyUrl": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHMhIhVVSboS5nXLP1PpencGmw1mki941HokodxRftLA6vcjJ4L80b7JIduGGCrwyF_oy1ttKZV_ErLtYH1ccGI6scBYf-gAp1LwybLjvAqz6G4cvRKmx46Pl047vIXiF97g-e-dpN-HoKGbXGzF3W1egeMp-nRHvT9hsimQOrB7BCpXytG0qEK36-YybrmqGJaiz4mMceI1bUvXWK_tIWLVZxEBNgscXoqAe-5E2KKz1E6wMgymTHM0zVN7HTwGV_9CifQGajvO0KuEWcKncn8mQ1glmcyX3COC4OPdPZLz6ZLYo87CpH-4KBxEHsFA8quPEBh0UiOov4h341GFzfVTvVQfF4nikMsPZ1aUgIcEqcNZmXTX798Ow==",
+      "fitExplanation": "Strong alignment with Michael's visual craft background and fintech/transactional domain expertise. Score reflects a deduction for the Hybrid NYC arrangement compared to Remote US roles.",
+      "source": "Built In / The Design Project",
+      "applyUrl": "N/A",
       "isOffLinkedIn": true,
-      "jobDescription": "Summary: American Express Enterprise Design and Research (EDR) is hiring a Senior Product Designer in New York to create polished digital experiences across mobile app and web channels with a strong emphasis on visual design craft.\n\nCore Responsibilities:\n- Translate product strategy, user needs, and creative direction into high-fidelity product experiences and prototypes.\n- Work within established design systems and UX patterns while elevating visual quality, consistency, and expression.\n- Translate successful visual explorations into reusable patterns, components, and standards that scale.\n- Balance usability, accessibility, business goals, and technical constraints across servicing and engagement channels.\n\nRequirements:\n- 5-10 years of product design experience with exceptional visual craft across typography, composition, hierarchy, and color.\n- Strong product-design fundamentals, accessibility knowledge, and experience working with scalable design systems.\n- Ability to create high-fidelity prototypes demonstrating end-to-end digital experiences.",
-      "salary": "$123k - $215k",
+      "jobDescription": "Summary: American Express is seeking a Senior Product Designer (Hybrid in New York, NY) to create user-centered digital product experiences with exceptional visual craft.\n\nCore Responsibilities:\n- Translate product strategy, user needs, and creative direction into polished, high-fidelity digital designs and prototypes.\n- Explore visual directions, contribute to and enhance design systems, and deliver scalable product solutions.\n- Collaborate with cross-functional product and engineering partners to ship high-trust financial experiences.\n\nRequirements:\n- 5–10 years of product design experience with a strong emphasis on visual design craft and expression.\n- Expertise in high-fidelity prototyping, interaction design, and design systems.",
+      "salary": "$123,000 - $215,250",
       "keywords": [
         {
-          "keyword": "Visual Systems",
+          "keyword": "Visual Craft",
           "inProfile": true,
           "relevance": "required",
-          "note": "Graphic design and visual systems background"
+          "note": "Trained in visual systems and graphic design; emphasizes consumer-grade polish"
         },
         {
           "keyword": "Design Systems",
           "inProfile": true,
           "relevance": "required",
-          "note": "Built and scaled Figma component libraries"
-        },
-        {
-          "keyword": "Accessibility",
-          "inProfile": true,
-          "relevance": "required",
-          "note": "Core accessibility practice in profile"
+          "note": "Built and scaled enterprise design systems"
         },
         {
           "keyword": "Fintech",
           "inProfile": true,
           "relevance": "preferred",
-          "note": "Enterprise payments and transaction workflows at Tackle.io"
+          "note": "Experience with payment reconciliation and transactional flows at Tackle.io"
+        },
+        {
+          "keyword": "High-Fidelity Prototyping",
+          "inProfile": true,
+          "relevance": "required",
+          "note": "Expert in Figma and interactive prototyping"
         }
       ],
       "status": "New",
-      "scannedAt": "2026-12-18T16:47:04.527Z",
+      "scannedAt": "2026-12-18T22:48:41.459Z",
       "isNew": true
     },
     {
@@ -1538,7 +1538,7 @@
       ],
       "status": "New",
       "scannedAt": "2026-12-18T16:47:04.527Z",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "job-q2z3ah",
@@ -1585,7 +1585,7 @@
       ],
       "status": "New",
       "scannedAt": "2026-12-18T16:47:04.527Z",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "job-op5wkr",
@@ -1631,8 +1631,147 @@
       ],
       "status": "New",
       "scannedAt": "2026-12-18T16:47:04.527Z",
+      "isNew": false
+    },
+    {
+      "id": "job-nxe48h",
+      "title": "Staff Product Designer",
+      "company": "Webflow",
+      "companyDomain": "webflow.com",
+      "industry": "B2B SaaS / Enterprise Software",
+      "location": "Remote (United States)",
+      "postedAt": "2026-12-15",
+      "fitScore": 9,
+      "fitTier": "Strong Fit",
+      "fitExplanation": "Strong alignment with Michael's Staff-level systems thinking, complex B2B SaaS workflow design, and AI tooling fluency. Owning the Agentic CMS end-to-end—defining governance, API affordances, content models, and trust signals for both enterprise teams and AI agents—directly mirrors his work on complex multi-system enterprise platforms at Tackle.io.",
+      "source": "Webflow Careers / Jobs.ca",
+      "applyUrl": "N/A",
+      "isOffLinkedIn": true,
+      "jobDescription": "Summary: Webflow is hiring a remote Staff Product Designer to own the Agentic CMS experience end-to-end for enterprise teams and AI agents.\n\nCore Responsibilities:\n- Own UX strategy, discovery, prototyping, and detailed execution for the Agentic CMS.\n- Define how enterprise marketing teams author, organize, govern, and publish content across multiple sites and channels.\n- Design coherent interfaces that serve both human operators and AI agents with clear controls, transparency, and trust signals.\n- Partner upstream with PMs, engineers, and researchers to align on content models, API affordances, and product strategy.\n\nRequirements:\n- Proven experience leading Staff-level systems and platform design in complex B2B SaaS.\n- Strong systems thinking across interconnected enterprise surfaces.\n- Fluency using AI tools to accelerate design workflows without sacrificing visual or interaction craft.",
+      "specialty": "Agentic CMS",
+      "salary": "$168,300 - $230,000",
+      "keywords": [
+        {
+          "keyword": "Systems Thinking",
+          "inProfile": true,
+          "relevance": "required",
+          "note": "Core to Tackle.io and Infragistics design system leadership"
+        },
+        {
+          "keyword": "Enterprise SaaS",
+          "inProfile": true,
+          "relevance": "required",
+          "note": "10+ years in complex B2B SaaS"
+        },
+        {
+          "keyword": "AI Prototyping",
+          "inProfile": true,
+          "relevance": "preferred",
+          "note": "Uses Figma Make and Cursor for rapid prototyping"
+        },
+        {
+          "keyword": "API & Content Models",
+          "inProfile": true,
+          "relevance": "preferred",
+          "note": "Experience with Salesforce field mapping and multi-cloud integrations"
+        }
+      ],
+      "status": "New",
+      "scannedAt": "2026-12-18T22:48:41.459Z",
+      "isNew": true
+    },
+    {
+      "id": "job-rv694z",
+      "title": "Staff Product Designer",
+      "company": "Twilio",
+      "companyDomain": "twilio.com",
+      "industry": "Cloud Infrastructure / Developer Tools / B2B SaaS",
+      "location": "Remote (United States)",
+      "postedAt": "2026-12-17",
+      "fitScore": 9,
+      "fitTier": "Strong Fit",
+      "fitExplanation": "Remote-first US role at a public cloud infrastructure and developer tools leader. Matches Michael's Staff-level scope, B2B SaaS background, and experience simplifying complex technical and enterprise workflows.",
+      "source": "Twilio Careers / Remote Rocketship",
+      "applyUrl": "N/A",
+      "isOffLinkedIn": true,
+      "jobDescription": "Summary: Twilio is seeking a remote Staff Product Designer in the United States to join its UX/Design organization, shaping enterprise communications and developer-facing platform experiences.\n\nCore Responsibilities:\n- Lead end-to-end product design across complex, high-scale B2B and developer-focused workflows.\n- Partner closely with Product Management and Engineering to translate back-end platform complexity into intuitive user experiences.\n- Establish scalable UX patterns and raise design craft across the organization.\n\nRequirements:\n- Extensive experience as a Senior or Staff Product Designer in B2B SaaS, cloud infrastructure, or developer tools.\n- Strong systems thinking, interaction design, and cross-functional leadership.",
+      "salary": "$144,800 - $212,900",
+      "keywords": [
+        {
+          "keyword": "B2B SaaS",
+          "inProfile": true,
+          "relevance": "required",
+          "note": "10+ years specializing in B2B SaaS"
+        },
+        {
+          "keyword": "Cloud Infrastructure",
+          "inProfile": true,
+          "relevance": "required",
+          "note": "Deep multi-cloud experience at Tackle.io"
+        },
+        {
+          "keyword": "Developer Tools",
+          "inProfile": true,
+          "relevance": "preferred",
+          "note": "Experience collaborating closely with engineering on technical platforms"
+        },
+        {
+          "keyword": "Design Systems",
+          "inProfile": true,
+          "relevance": "required",
+          "note": "Built and scaled Figma component libraries"
+        }
+      ],
+      "status": "New",
+      "scannedAt": "2026-12-18T22:48:41.459Z",
+      "isNew": true
+    },
+    {
+      "id": "job-zal3j4",
+      "title": "Senior Product Designer",
+      "company": "Nextiva",
+      "companyDomain": "nextiva.com",
+      "industry": "B2B SaaS / Enterprise Software",
+      "location": "Remote (United States)",
+      "postedAt": "2026-12-17",
+      "fitScore": 7,
+      "fitTier": "Good Fit",
+      "fitExplanation": "Fully remote US role (for candidates outside the Scottsdale, AZ radius) at an established B2B SaaS enterprise communications company. Strong match for Michael's 0-to-1 discovery, design systems, and AI-assisted prototyping skills, though the compensation range is lower than target.",
+      "source": "Nextiva Careers / Drivetube",
+      "applyUrl": "N/A",
+      "isOffLinkedIn": true,
+      "jobDescription": "Summary: Nextiva is hiring a Senior Product Designer to shape experiences across its AI-native Unified Customer Experience platform (NEXT).\n\nCore Responsibilities:\n- Lead end-to-end product design from discovery through delivery across desktop, mobile, and responsive web.\n- Partner with PMs and Engineers as a strategic thought partner, challenging assumptions and defining product direction.\n- Engage directly with customers to gather feedback and translate insights into product improvements.\n- Create user flows, wireframes, interactive prototypes, and evolve scalable design systems.\n\nRequirements:\n- Proven experience leading complex B2B product initiatives from discovery through implementation.\n- Experience building and maintaining scalable design systems and reusable component libraries.\n- Strong grounding in user-centered design, information architecture, usability testing, and data-informed iteration.",
+      "salary": "$90,000 - $160,000",
+      "keywords": [
+        {
+          "keyword": "0-to-1 Discovery",
+          "inProfile": true,
+          "relevance": "required",
+          "note": "Led 0-to-1 design of Slingshot and Tackle MVPs"
+        },
+        {
+          "keyword": "Design Systems",
+          "inProfile": true,
+          "relevance": "required",
+          "note": "Established scalable Figma design systems"
+        },
+        {
+          "keyword": "Rapid Prototyping",
+          "inProfile": true,
+          "relevance": "required",
+          "note": "Proficient in Figma, Figma Make, and Cursor"
+        },
+        {
+          "keyword": "B2B SaaS",
+          "inProfile": true,
+          "relevance": "required",
+          "note": "10+ years of B2B SaaS product design"
+        }
+      ],
+      "status": "New",
+      "scannedAt": "2026-12-18T22:48:41.459Z",
       "isNew": true
     }
   ],
-  "scannedAt": "2026-12-18T16:48:15.629Z"
+  "scannedAt": "2026-12-18T22:49:35.162Z"
 }
