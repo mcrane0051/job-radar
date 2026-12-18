@@ -899,7 +899,7 @@
       ],
       "status": "New",
       "scannedAt": "2026-12-17T22:49:17.927Z",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "job-dvpkp2",
@@ -1309,51 +1309,45 @@
       "company": "Mercury",
       "companyDomain": "mercury.com",
       "industry": "Fintech",
-      "location": "Remote (U.S.)",
+      "location": "Remote (U.S. Only)",
       "postedAt": "2026-12-15",
       "fitScore": 9,
       "fitTier": "Strong Fit",
-      "fitExplanation": "Strong alignment with Michael's 10+ years of experience leading complex, high-stakes product design in fintech and SaaS. The role demands end-to-end ownership of ambiguous problems, agentic banking workflows, and exceptional visual and interaction craft in a fully remote U.S. environment at a Series C+ company.",
+      "fitExplanation": "Strong alignment with Michael's 10+ years in complex fintech and B2B SaaS workflows, end-to-end 0-to-1 ownership, high visual/interaction craft, and executive stakeholder alignment at a Series C company.",
       "source": "Greenhouse",
-      "applyUrl": "https://job-boards.greenhouse.io/mercury/jobs/6291979004",
+      "applyUrl": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEf5n6rF5jHc1DSzUYMaCZ3-tc8g0rL0Z3S9ZSXBbY2GKMEoWsn9f3LqX1zWdBWq8qnCGKXpWkgUjYSWBKZnyLXlqAMXWZ-nl6lBm0sJ94cvV68vbgXb5XmJiBOh3jMRvnWuVDV-anYav9KKUJa",
       "isOffLinkedIn": true,
-      "jobDescription": "Mercury is seeking a Staff Product Designer for its Personal Banking product area to reimagine personal finance for ambitious builders and founders. Core responsibilities and requirements include:\n- Own end-to-end design across Personal Banking's core experiences, agentic banking features, and new value creation.\n- Proactively identify and frame ambiguous, high-leverage opportunities across the product area.\n- Collaborate with platform, growth, and partner teams to elevate design quality and contribute to shared foundations.\n- Drive product direction from early discovery and strategy through launch and measurable outcomes, securing executive buy-in with data-backed conviction.\n- Requires 8+ years of product design experience with exceptional visual and interaction craft and a track record of shipping customer-facing products at business-wide scale.",
+      "jobDescription": "Summary: Mercury is seeking a Staff Product Designer to own core experiences and drive product direction for Personal Banking, including agentic banking features and new value creation.\n\nCore Responsibilities:\n- Own end-to-end design across Personal Banking's core experiences and agentic banking capabilities.\n- Proactively surface ambiguous, high-leverage product opportunities from early discovery through strategy and shipping.\n- Partner closely with platform, growth, and partner teams to resolve differing leadership opinions with data-backed conviction.\n- Raise the bar for visual and interaction craft across the organization.\n\nRequirements:\n- 8+ years of product design experience owning ambiguous, high-stakes problems with department- or business-line-level impact.\n- Portfolio demonstrating exceptional interaction and visual design craft alongside clarity of thinking.\n- Track record shipping high-grade, customer-facing products at scale.",
       "specialty": "Personal Banking",
-      "salary": "$228.7k - $285.9k",
+      "salary": "$229k - $286k",
       "keywords": [
-        {
-          "keyword": "End-to-End Product Design",
-          "inProfile": true,
-          "relevance": "required",
-          "note": "10+ years leading 0-to-1 and scaled workflows"
-        },
         {
           "keyword": "Fintech",
           "inProfile": true,
           "relevance": "required",
-          "note": "Deep transactional and payment reconciliation background at Tackle.io"
+          "note": "Extensive transactional and payment reconciliation experience at Tackle.io"
         },
         {
-          "keyword": "Visual & Interaction Craft",
+          "keyword": "0-to-1 Discovery",
           "inProfile": true,
           "relevance": "required",
-          "note": "Graphic design foundation applied to information-dense software"
+          "note": "Led 0-to-1 design for Slingshot and Tackle Contracts & Payments"
         },
         {
-          "keyword": "Agentic Workflows / AI",
+          "keyword": "Visual Craft",
           "inProfile": true,
-          "relevance": "preferred",
-          "note": "Uses Figma Make and Cursor in daily workflow"
+          "relevance": "required",
+          "note": "Foundation in visual systems and graphic design"
         },
         {
-          "keyword": "Design Systems",
+          "keyword": "Executive Alignment",
           "inProfile": true,
           "relevance": "preferred",
-          "note": "Built and scaled Figma component libraries"
+          "note": "Drove UX strategy with CEO and engineering leadership"
         }
       ],
       "status": "New",
-      "scannedAt": "2026-12-17T22:49:17.927Z",
+      "scannedAt": "2026-12-18T16:47:04.527Z",
       "isNew": true
     },
     {
@@ -1363,22 +1357,22 @@
       "companyDomain": "housecallpro.com",
       "industry": "B2B SaaS",
       "location": "Remote (U.S. Only)",
-      "postedAt": "2026-12-15",
+      "postedAt": "2026-12-16",
       "fitScore": 9,
       "fitTier": "Strong Fit",
-      "fitExplanation": "Near-perfect match for Michael's B2B SaaS expertise (scheduling, invoicing, payments, QuickBooks integrations), 10+ years of experience, design systems leadership, and hands-on prototyping with Figma and Cursor. Remote U.S. position.",
-      "source": "RemoteRocketship",
+      "fitExplanation": "Excellent match for Michael's B2B SaaS platform expertise, design systems leadership, AI-assisted workflows, and mentoring experience at a mature, late-stage SaaS company.",
+      "source": "General Catalyst Job Board",
       "applyUrl": "N/A",
       "isOffLinkedIn": true,
-      "jobDescription": "Housecall Pro is hiring a Senior Staff Product Designer to own the vision, quality, and execution of AI-native and agentic user experiences across its B2B SaaS platform for home service professionals.\n\nCore Responsibilities:\n- Lead AI design strategy for high-impact, cross-functional initiatives across scheduling, dispatching, invoicing, and payment workflows.\n- Define agentic product vision and craft AI-native experiences, including agent behaviors, conversational UI, and human-in-the-loop workflows.\n- Own and evolve design-system components, patterns, and principles across products and teams.\n- Conduct generative and evaluative research and present design strategy to executive stakeholders.\n- Mentor and coach designers while using modern AI design and coding tools to prototype and collaborate with engineers.\n\nRequirements:\n- 10+ years of experience in product design or UX/UI with a portfolio showcasing platform-wide design leadership.\n- Bachelor's degree in design, HCI, or related field, or equivalent work experience.\n- Mastery of modern design and AI prototyping tools (Figma, Claude, Cursor, Lovable) and comfort working closely with code.\n- Experience defining and standardizing new design-system patterns and strong visual design skills.",
+      "jobDescription": "Summary: Housecall Pro is hiring a Senior Staff Product Designer (Applied AI) to own the vision, quality, and execution of AI-native and agentic user experiences across its B2B SaaS platform for home service professionals.\n\nCore Responsibilities:\n- Lead complex, high-impact AI-native and agentic design initiatives across the platform.\n- Define agentic and AI-first patterns that evolve the existing design system and solve cross-product experience gaps.\n- Partner closely with product, engineering, research, data, and cross-functional leaders to influence product strategy.\n- Mentor designers across teams and elevate design craft standards.\n\nRequirements:\n- Senior Staff-level product design experience driving strategy and execution on complex B2B SaaS platforms.\n- Experience evolving scalable design systems and leading cross-product UX initiatives.\n- Strong track record mentoring designers and partnering with cross-functional leadership.",
       "specialty": "Applied AI",
-      "salary": "$165,000 - $242,000",
+      "salary": "$165k - $242k",
       "keywords": [
         {
           "keyword": "B2B SaaS",
           "inProfile": true,
           "relevance": "required",
-          "note": "10+ years specializing in B2B SaaS"
+          "note": "10+ years designing complex B2B SaaS products"
         },
         {
           "keyword": "Design Systems",
@@ -1387,16 +1381,10 @@
           "note": "Built scalable Figma component library at Infragistics"
         },
         {
-          "keyword": "Figma & Cursor",
+          "keyword": "AI Tools",
           "inProfile": true,
           "relevance": "required",
-          "note": "Actively uses Figma Make and Cursor for rapid prototyping"
-        },
-        {
-          "keyword": "User Research",
-          "inProfile": true,
-          "relevance": "required",
-          "note": "Conducted research with 10+ companies and usability testing"
+          "note": "Uses Figma Make and Cursor for discovery and prototyping"
         },
         {
           "keyword": "Mentorship",
@@ -1406,8 +1394,8 @@
         }
       ],
       "status": "New",
-      "scannedAt": "2026-12-17T17:14:07.092Z",
-      "isNew": false
+      "scannedAt": "2026-12-18T16:47:04.527Z",
+      "isNew": true
     },
     {
       "id": "job-1rl6ku",
@@ -1466,50 +1454,45 @@
       "title": "Senior Product Designer",
       "company": "American Express",
       "companyDomain": "americanexpress.com",
-      "industry": "Fintech / Enterprise",
-      "location": "Hybrid in New York, NY",
+      "industry": "Fintech",
+      "location": "Hybrid in NYC",
       "postedAt": "2026-12-15",
-      "fitScore": 6,
-      "fitTier": "Possible",
-      "fitExplanation": "Aligned with Michael's visual systems foundation, enterprise fintech context, and NYC hybrid commute radius, though scored lower due to hybrid arrangement (vs. remote preference) and heavier emphasis on branded visual expression over complex B2B workflow architecture.",
-      "source": "Built In",
-      "applyUrl": "N/A",
+      "fitScore": 7,
+      "fitTier": "Good Fit",
+      "fitExplanation": "Solid enterprise fintech alignment with strong emphasis on visual craft, typography, hierarchy, and design systems; scored 7 after deducting 1-2 points for Hybrid NYC vs Remote preference.",
+      "source": "Company Career Page",
+      "applyUrl": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHMhIhVVSboS5nXLP1PpencGmw1mki941HokodxRftLA6vcjJ4L80b7JIduGGCrwyF_oy1ttKZV_ErLtYH1ccGI6scBYf-gAp1LwybLjvAqz6G4cvRKmx46Pl047vIXiF97g-e-dpN-HoKGbXGzF3W1egeMp-nRHvT9hsimQOrB7BCpXytG0qEK36-YybrmqGJaiz4mMceI1bUvXWK_tIWLVZxEBNgscXoqAe-5E2KKz1E6wMgymTHM0zVN7HTwGV_9CifQGajvO0KuEWcKncn8mQ1glmcyX3COC4OPdPZLz6ZLYo87CpH-4KBxEHsFA8quPEBh0UiOov4h341GFzfVTvVQfF4nikMsPZ1aUgIcEqcNZmXTX798Ow==",
       "isOffLinkedIn": true,
-      "jobDescription": "American Express is seeking a Senior Product Designer in New York, NY (Hybrid) to create polished, user-centered digital product experiences with a strong emphasis on visual craft and scalable systems. Core responsibilities and requirements include:\n- Explore multiple visual directions and translate product strategy and creative concepts into high-fidelity, production-ready interfaces and prototypes.\n- Work within and enhance established design systems, translating successful explorations into reusable patterns, components, and visual standards.\n- Collaborate cross-functionally with Product, Engineering, Brand, and Design teams while balancing usability, accessibility, business goals, and technical constraints.\n- Mentor other designers and contribute to raising visual craft across typography, hierarchy, color, and composition.",
+      "jobDescription": "Summary: American Express Enterprise Design and Research (EDR) is hiring a Senior Product Designer in New York to create polished digital experiences across mobile app and web channels with a strong emphasis on visual design craft.\n\nCore Responsibilities:\n- Translate product strategy, user needs, and creative direction into high-fidelity product experiences and prototypes.\n- Work within established design systems and UX patterns while elevating visual quality, consistency, and expression.\n- Translate successful visual explorations into reusable patterns, components, and standards that scale.\n- Balance usability, accessibility, business goals, and technical constraints across servicing and engagement channels.\n\nRequirements:\n- 5-10 years of product design experience with exceptional visual craft across typography, composition, hierarchy, and color.\n- Strong product-design fundamentals, accessibility knowledge, and experience working with scalable design systems.\n- Ability to create high-fidelity prototypes demonstrating end-to-end digital experiences.",
+      "salary": "$123k - $215k",
       "keywords": [
         {
-          "keyword": "Visual Craft",
+          "keyword": "Visual Systems",
           "inProfile": true,
           "relevance": "required",
-          "note": "Graphic design and digital brand background"
+          "note": "Graphic design and visual systems background"
         },
         {
           "keyword": "Design Systems",
           "inProfile": true,
           "relevance": "required",
-          "note": "Built scalable Figma component libraries"
+          "note": "Built and scaled Figma component libraries"
         },
         {
           "keyword": "Accessibility",
           "inProfile": true,
           "relevance": "required",
-          "note": "Core design practice skill in profile"
-        },
-        {
-          "keyword": "Prototyping",
-          "inProfile": true,
-          "relevance": "required",
-          "note": "Rapid and high-fidelity prototyping"
+          "note": "Core accessibility practice in profile"
         },
         {
           "keyword": "Fintech",
           "inProfile": true,
           "relevance": "preferred",
-          "note": "Payment reconciliation and enterprise financial workflows"
+          "note": "Enterprise payments and transaction workflows at Tackle.io"
         }
       ],
       "status": "New",
-      "scannedAt": "2026-12-17T22:49:17.927Z",
+      "scannedAt": "2026-12-18T16:47:04.527Z",
       "isNew": true
     },
     {
@@ -1518,21 +1501,21 @@
       "company": "Phantom",
       "companyDomain": "phantom.com",
       "industry": "Fintech",
-      "location": "Remote (U.S.)",
+      "location": "Remote (U.S. Only)",
       "postedAt": "2026-12-17",
-      "fitScore": 7,
+      "fitScore": 8,
       "fitTier": "Good Fit",
-      "fitExplanation": "Good fit for Michael's strengths in making complex financial transactions, risks, and states intuitive and trustworthy through high-craft interaction design and prototyping. Fully remote U.S. and Series C ($150M), though focused more on consumer trading/mobile-web than B2B SaaS.",
+      "fitExplanation": "Strong match for Michael's experience making high-stakes transactional states, costs, and risks clear and trustworthy at a Series C fintech; slightly lower than 9-10 due to consumer/prosumer focus.",
       "source": "Ashby",
-      "applyUrl": "https://jobs.ashbyhq.com/phantom/0844373f-aecc-4290-bd1e-159d15b29ae2",
+      "applyUrl": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFlB_adGT2gMiVZNl_nckhdKI8spNM3f4Sbs8LJn-rvQ_jrr7u7ibhhMeEZqFG-ghwAqaq8-CAB_PW4C6cTd019ZQo_JoVk_4GgDH2PO3X-6c1T5ANNYpvgnEwdSuye3JdxSSTub4al0yaOUt2w2QEBthN9sUJwhBrFgw==",
       "isOffLinkedIn": true,
-      "jobDescription": "Phantom is hiring a Senior Product Designer to own the design of a dedicated product area, making complex financial and open-market experiences clear and trustworthy. Core responsibilities and requirements include:\n- Lead end-to-end product design from user research and problem framing to prototyping, launch, and iteration.\n- Partner with PMs and engineers to define priorities, shape product direction, and tie design decisions to user and business outcomes.\n- Design coherent mobile and desktop flows that clarify complex concepts, transaction states, costs, risks, and next actions.\n- Build realistic prototypes and leverage research, analytics, critique, and dogfooding to refine experiences across all edge states.\n- Requires 5+ years of end-to-end product design experience across mobile and web, strong systems thinking, and high visual and interaction craft.",
+      "jobDescription": "Summary: Phantom is hiring a Senior Product Designer to own a dedicated product area and make complex open-market financial experiences intuitive, clear, and trustworthy across mobile and desktop.\n\nCore Responsibilities:\n- Lead end-to-end product design from problem framing and user research through prototyping, launch, and iteration.\n- Design coherent mobile and desktop flows that clarify complex transaction states, costs, risks, and next actions.\n- Partner with PMs and engineers to define priorities and connect design decisions to user and business outcomes.\n- Contribute to shared components and patterns across loading, empty, error, recovery, and success states.\n\nRequirements:\n- 5+ years of end-to-end product design experience across mobile and web.\n- Portfolio demonstrating ownership of substantial, complex user journeys and strong product thinking.\n- Excellent visual and interaction design craft, prototyping skills, and systems thinking.",
       "keywords": [
         {
           "keyword": "Transactional Flows",
           "inProfile": true,
           "relevance": "required",
-          "note": "Led multi-cloud marketplace transaction workflows at Tackle.io"
+          "note": "Redesigned core transaction and private offer workflows at Tackle.io"
         },
         {
           "keyword": "Prototyping",
@@ -1541,28 +1524,115 @@
           "note": "High-fidelity interactive prototyping expertise"
         },
         {
-          "keyword": "Visual & Interaction Craft",
-          "inProfile": true,
-          "relevance": "required",
-          "note": "Strong visual hierarchy and tactile interaction design"
-        },
-        {
           "keyword": "Design Systems",
           "inProfile": true,
           "relevance": "preferred",
-          "note": "Experience reusing and evolving shared component libraries"
+          "note": "Built and scaled Figma component libraries"
         },
         {
-          "keyword": "Consumer Mobile Apps",
+          "keyword": "Fintech",
           "inProfile": true,
-          "relevance": "preferred",
-          "note": "Designed iOS/Android/macOS apps for Slingshot at Infragistics"
+          "relevance": "required",
+          "note": "Payment reconciliation and marketplace transactions background"
         }
       ],
       "status": "New",
-      "scannedAt": "2026-12-17T22:49:17.927Z",
+      "scannedAt": "2026-12-18T16:47:04.527Z",
+      "isNew": true
+    },
+    {
+      "id": "job-q2z3ah",
+      "title": "Product Designer",
+      "company": "Tailscale",
+      "companyDomain": "tailscale.com",
+      "industry": "Cloud Infrastructure",
+      "location": "Remote (U.S. Only)",
+      "postedAt": "2026-12-16",
+      "fitScore": 8,
+      "fitTier": "Good Fit",
+      "fitExplanation": "Strong fit for Michael's cloud infrastructure context, complex enterprise administration/IA work, and AI-assisted prototyping (Cursor/Figma Make) at a Series C company; scored 8 as the title is Product Designer (5+ yrs Senior scope) rather than Senior/Staff.",
+      "source": "Greenhouse",
+      "applyUrl": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQES7mfe3euBW1dxk9qWd-C3K_IqZeU8NFj296s7mrRockpJ2C8kVR2nK0o-cQfC_Tw7ebT4ADzmL8kW8mLR47vewwtHkFRfCBH_eQ0I-J1tt06fBwpBl2MBI_3GzK52oWaPWPBzkV5kB71TQO_uaixH",
+      "isOffLinkedIn": true,
+      "jobDescription": "Summary: Tailscale is looking for a Product Designer to join the Aperture team, working on an emerging AI gateway product focused on administration, quota management, and agent access for developers and IT administrators.\n\nCore Responsibilities:\n- Design administration views, quota management, and agent access workflows for developers and IT admins.\n- Guide the transition from a separate administration portal to a unified portal with strong information architecture and pattern consistency.\n- Partner with product engineers to rapidly explore and test UX solutions using working prototypes and LLM-assisted development tools.\n- Conduct user interviews and usability testing to ground design decisions.\n\nRequirements:\n- 5+ years of product design experience owning complex technical workflows end to end.\n- Strong interaction design and information architecture skills.\n- Practical experience with user interviews, usability testing, and building interactive prototypes using code or AI-assisted coding.",
+      "specialty": "Aperture",
+      "salary": "$146k - $183k",
+      "keywords": [
+        {
+          "keyword": "Cloud Infrastructure",
+          "inProfile": true,
+          "relevance": "required",
+          "note": "Deep multi-cloud platform experience at Tackle.io"
+        },
+        {
+          "keyword": "Information Architecture",
+          "inProfile": true,
+          "relevance": "required",
+          "note": "Core design practice skill in profile"
+        },
+        {
+          "keyword": "AI-Assisted Prototyping",
+          "inProfile": true,
+          "relevance": "required",
+          "note": "Uses Cursor and Figma Make for rapid prototyping"
+        },
+        {
+          "keyword": "User Research",
+          "inProfile": true,
+          "relevance": "required",
+          "note": "Conducted research with 10+ companies and usability testing"
+        }
+      ],
+      "status": "New",
+      "scannedAt": "2026-12-18T16:47:04.527Z",
+      "isNew": true
+    },
+    {
+      "id": "job-op5wkr",
+      "title": "Sr./Staff Product Designer",
+      "company": "Runway",
+      "companyDomain": "runwayml.com",
+      "industry": "Enterprise Software",
+      "location": "Remote (U.S. Only)",
+      "postedAt": "2026-12-16",
+      "fitScore": 8,
+      "fitTier": "Good Fit",
+      "fitExplanation": "Great fit for Michael's Senior/Staff-level scope, strong visual and interaction craft, and rapid prototyping on complex AI-powered creative workflows at a Series D company.",
+      "source": "Ashby",
+      "applyUrl": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGxUe3xxOTX725KYZOaG0sRaNArK23kkCErLUFtERfv0csVV-m8UXOBEnhcrSA-DE-4a23tX9B3sOhe87BhsbryGXViIiv9CckxzmM4E6YBCB0xm6XOThi4dUnpcS5RaKT91Lr7v94-bGVL0cLh5gvc7QRffyrFOZgEquFj",
+      "isOffLinkedIn": true,
+      "jobDescription": "Summary: Runway is seeking a Sr./Staff Product Designer to shape its AI-powered creative platform across web and mobile, partnering closely with product, engineering, and research.\n\nCore Responsibilities:\n- Lead design projects including new features and improvements across web and mobile platforms.\n- Produce, iterate, and prototype concepts for complex creative and AI-driven workflows.\n- Partner closely with engineering and product teams to influence product direction and process improvements.\n- Maintain visual and user experience consistency across Runway's product suite.\n\nRequirements:\n- Proven experience designing user flows, prototypes, and high-fidelity UIs for web products.\n- Strong visual design skills and understanding of modern web technologies and interactions.\n- Motivated self-starter experienced in partnering with engineering teams to ship real products.",
+      "salary": "$220k - $290k",
+      "keywords": [
+        {
+          "keyword": "Visual Design",
+          "inProfile": true,
+          "relevance": "required",
+          "note": "Trained in visual systems with strong UI craft"
+        },
+        {
+          "keyword": "Prototyping",
+          "inProfile": true,
+          "relevance": "required",
+          "note": "Rapid prototyping with Figma and Cursor"
+        },
+        {
+          "keyword": "Cross-functional Collaboration",
+          "inProfile": true,
+          "relevance": "required",
+          "note": "Embedded with PM and engineering leads"
+        },
+        {
+          "keyword": "Web Platforms",
+          "inProfile": true,
+          "relevance": "required",
+          "note": "Led web and cross-platform SaaS design at Infragistics and Tackle"
+        }
+      ],
+      "status": "New",
+      "scannedAt": "2026-12-18T16:47:04.527Z",
       "isNew": true
     }
   ],
-  "scannedAt": "2026-12-17T22:50:30.558Z"
+  "scannedAt": "2026-12-18T16:48:15.629Z"
 }
