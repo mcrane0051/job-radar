@@ -453,42 +453,42 @@
     {
       "id": "job-7x9kjz",
       "title": "Staff Product Designer",
-      "specialty": "Dasher Growth",
       "company": "DoorDash",
       "companyDomain": "doordash.com",
-      "industry": "Marketplace / Fintech",
-      "location": "Hybrid in NYC",
-      "postedAt": "2026-12-07",
-      "fitScore": 7,
+      "industry": "Marketplace / Enterprise Software",
+      "location": "Hybrid in New York, NY",
+      "postedAt": "2026-12-19",
+      "fitScore": 8,
       "fitTier": "Good Fit",
-      "fitExplanation": "Good fit for Michael's 0-to-1 product leadership, financial product experience, and marketplace systems thinking. Scored 7 due to Hybrid NYC location (-1 point) and heavier emphasis on gig-worker/consumer growth rather than B2B SaaS.",
+      "fitExplanation": "Strong domain alignment with Michael's marketplace and seller-workflow experience (Tackle.io), plus Staff-level strategic scope building an agentic marketing platform for merchants. Deducted 1-2 points from fitScore per preference for Remote over Hybrid (requires 1-2 days/week in NYC Design Hub).",
       "source": "Greenhouse",
       "applyUrl": "N/A",
       "isOffLinkedIn": true,
-      "jobDescription": "Staff Product Designer on the Core Dasher team driving 0-to-1 growth and financial product initiatives to attract and retain Dasher supply.\n\nResponsibilities:\n- Lead 0-to-1 product opportunities across Growth and Financial Products (including Crimson and financial wellness offerings).\n- Define roadmap milestones through clear product briefs, balancing user needs, business goals, and technical feasibility.\n- Partner across Product, Engineering, Data Science, Marketing, and Finance to ship scalable experiences.\n\nRequirements:\n- Senior/Staff-level portfolio showing craft excellence, systems thinking, and leadership through influence.\n- Background in complex marketplace products or high-growth tech.\n- Comfort prototyping in code and using LLM-powered tools alongside Figma.",
+      "jobDescription": "Summary: Staff Product Designer joining the Ads & Promos Design team to build an agentic marketing platform that helps local merchants reach consumers and grow their businesses. Operates in a hybrid model (1–2 days per week in the NYC Design Hub).\n\nCore Responsibilities:\n- Set the product vision and define projects with a clear point of view, synthesizing customer insights and business goals into actionable roadmaps.\n- Bring clarity to ambiguous, cross-team problems and drive work from concept through launch.\n- Practice and scale build-first design across people, processes, and systems.\n\nRequirements:\n- Staff-level product design experience leading ambiguous, cross-functional initiatives.\n- Ability to translate complex merchant needs into intuitive, automated/agentic workflows.\n- Strong systems thinking and craft across B2B/merchant-facing marketplace tools.",
+      "specialty": "Merchant Marketing",
       "keywords": [
         {
-          "keyword": "0-to-1 Financial Products",
+          "keyword": "Marketplace",
+          "inProfile": true,
+          "relevance": "required",
+          "note": "Led AWS/Azure/GCP marketplace transaction design at Tackle.io"
+        },
+        {
+          "keyword": "Seller Workflows",
+          "inProfile": true,
+          "relevance": "required",
+          "note": "Enabled 500+ enterprise sellers to onboard and transact self-serve"
+        },
+        {
+          "keyword": "0-to-1 Discovery",
           "inProfile": true,
           "relevance": "preferred",
-          "note": "Launched Tackle Contracts & Payments MVP and Slingshot 0-to-1"
-        },
-        {
-          "keyword": "Marketplace Systems Thinking",
-          "inProfile": true,
-          "relevance": "required",
-          "note": "Led core transaction workflows driving $8.8B GMV at Tackle.io"
-        },
-        {
-          "keyword": "AI & Code Prototyping",
-          "inProfile": true,
-          "relevance": "required",
-          "note": "Uses Cursor and Figma Make for rapid prototyping"
+          "note": "Extensive experience navigating ambiguous 0-to-1 problem spaces"
         }
       ],
       "status": "New",
-      "scannedAt": "2026-12-08T00:32:01.190Z",
-      "isNew": false
+      "scannedAt": "2026-12-20T16:09:56.584Z",
+      "isNew": true
     },
     {
       "id": "job-yhive9",
@@ -852,7 +852,7 @@
       ],
       "status": "New",
       "scannedAt": "2026-12-19T22:09:49.700Z",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "job-3x47q6",
@@ -860,16 +860,16 @@
       "company": "Cortex",
       "companyDomain": "cortex.io",
       "industry": "Developer Tools / B2B SaaS",
-      "location": "Remote (U.S.)",
-      "postedAt": "2026-12-15",
-      "fitScore": 9,
+      "location": "Remote (US)",
+      "postedAt": "2026-12-18",
+      "fitScore": 10,
       "fitTier": "Strong Fit",
-      "fitExplanation": "Excellent match for Michael's core expertise in complex B2B SaaS, data-heavy interfaces, and enterprise integrations (such as Salesforce field mapping and multi-cloud workflows at Tackle.io). Fully remote within the U.S. at a Series C ($60M) engineering operations platform.",
-      "source": "RemoteRocketship",
+      "fitExplanation": "Ideal match for Michael's background: Series C engineering operations platform ($60M raised) seeking a Senior Product Designer to own end-to-end design for its Data & Integrations platform. Strongly aligns with his experience in complex B2B SaaS workflows, data systems, cross-functional PM/engineering partnership, Figma, AI prototyping (Claude), and user research.",
+      "source": "Greenhouse",
       "applyUrl": "N/A",
       "isOffLinkedIn": true,
-      "jobDescription": "Cortex is hiring a Senior Product Designer as a senior individual contributor owning product design for its Data & Integrations platform, reporting to the Principal Designer. Core responsibilities and requirements include:\n- Own end-to-end product design for the Data & Integrations platform from problem framing and discovery through wireframes, high-fidelity UI, handoff, and launch.\n- Identify and resolve usability issues in core workflows while driving consistency and visual polish.\n- Partner closely with a Product Manager and engineering team to define solutions, navigate technical trade-offs, and ship usable, robust features.\n- Build high-fidelity prototypes and conduct user testing to validate concepts.\n- Requires 4-6+ years of experience designing complex B2B or enterprise SaaS products, proficiency in Figma, prototyping, AI tools (such as Claude), and user research.",
-      "specialty": "Data & Integrations",
+      "jobDescription": "Summary: Senior individual contributor role owning end-to-end product design for Cortex's Data & Integrations platform, reporting to the Principal Designer. Fully remote within the US with occasional all-company offsites.\n\nCore Responsibilities:\n- Own end-to-end product design from discovery and early concepts through wireframes, high-fidelity designs, handoff, and launch.\n- Identify and resolve usability issues in core workflows while driving consistency and visual polish across owned surfaces.\n- Partner closely with Product Managers and Engineers to define solutions, weigh tradeoffs, and ensure technical soundness.\n- Build high-fidelity prototypes and conduct user testing to validate concepts.\n\nRequirements:\n- 4–6+ years of Product Design experience on complex B2B or enterprise SaaS products.\n- Proven track record of owning end-to-end design and shipping features with measurable user and business impact.\n- Strong proficiency with Figma, prototyping tools, Claude/AI workflows, and user research methods.\n- Comfort operating in fast-paced, ambiguous environments.",
+      "specialty": "Data & Integrations Platform",
       "salary": "$190k - $210k",
       "keywords": [
         {
@@ -882,30 +882,30 @@
           "keyword": "Data & Integrations",
           "inProfile": true,
           "relevance": "required",
-          "note": "Designed Salesforce integrations and multi-cloud data workflows at Tackle.io"
+          "note": "Designed Salesforce-integrated workflows and multi-cloud data systems at Tackle.io"
         },
         {
           "keyword": "Figma",
           "inProfile": true,
           "relevance": "required",
-          "note": "Core daily design and systems tool"
+          "note": "Core tool in Michael's design practice"
         },
         {
-          "keyword": "Prototyping & User Testing",
+          "keyword": "Prototyping",
           "inProfile": true,
           "relevance": "required",
-          "note": "Conducted research with 10+ enterprise companies and built rapid prototypes"
+          "note": "Rapid and high-fidelity interactive prototyping"
         },
         {
-          "keyword": "Developer Tools",
+          "keyword": "User Research",
           "inProfile": true,
-          "relevance": "preferred",
-          "note": "Background in cloud infrastructure and developer-adjacent SaaS"
+          "relevance": "required",
+          "note": "Conducted user research across 10+ companies and continuous discovery"
         }
       ],
       "status": "New",
-      "scannedAt": "2026-12-17T22:49:17.927Z",
-      "isNew": false
+      "scannedAt": "2026-12-20T16:09:56.584Z",
+      "isNew": true
     },
     {
       "id": "job-dvpkp2",
@@ -1550,7 +1550,7 @@
       ],
       "status": "New",
       "scannedAt": "2026-12-19T22:09:49.700Z",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "job-q2z3ah",
@@ -1597,7 +1597,7 @@
       ],
       "status": "New",
       "scannedAt": "2026-12-19T22:09:49.700Z",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "job-op5wkr",
@@ -1737,7 +1737,7 @@
       ],
       "status": "New",
       "scannedAt": "2026-12-19T22:09:49.700Z",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "job-zal3j4",
@@ -1837,44 +1837,46 @@
       "company": "Robinhood",
       "companyDomain": "robinhood.com",
       "industry": "Fintech",
-      "location": "Hybrid - New York, NY",
+      "location": "Hybrid in New York, NY",
       "postedAt": "2026-12-17",
-      "fitScore": 6,
-      "fitTier": "Possible",
-      "fitExplanation": "Strong fintech brand and core platform/design system scope, but scored lower due to the candidate's strong preference for Remote over Hybrid (3 days/week in NYC) and consumer-investing focus.",
-      "source": "WoodyJobs",
+      "fitScore": 8,
+      "fitTier": "Good Fit",
+      "fitExplanation": "Strong alignment with Michael's fintech-adjacent transactional experience, systems thinking, and high-craft interaction design for complex, high-stakes workflows. Publicly traded fintech leader; deducted points because the role is Hybrid in NYC rather than Remote.",
+      "source": "Greenhouse",
       "applyUrl": "N/A",
-      "isOffLinkedIn": false,
-      "jobDescription": "Robinhood is seeking a Senior Product Designer in New York (Hybrid, 3 days in-office per week) to shape vision and execution across core platforms and financial technology experiences.\n\nCore Responsibilities:\n- Lead end-to-end design from problem framing and user research through prototyping and final execution.\n- Partner with product, engineering, research, and data teams to influence product strategy.\n- Own and evolve shared design systems, components, and interaction patterns.\n- Mentor other designers and advocate for accessible, inclusive design.\n\nRequirements:\n- 5+ years of product design experience.\n- Expertise in Figma, Sketch, prototyping, design systems, user research, and accessibility.",
+      "isOffLinkedIn": true,
+      "jobDescription": "Summary: Senior Product Designer on the Brokerage/Trading team leading design strategy and execution for Robinhood's core equities trading experience in New York, NY.\n\nCore Responsibilities:\n- Lead and execute product design strategy for core equities trading surfaces, including order forms and ladder charts, to improve speed and comprehension.\n- Partner closely with engineering, product management, design leadership, and legal teams from concept through production.\n- Utilize and evaluate AI tools within the design process to optimize workflows and propose novel solutions.\n- Help shape long-term design standards across the broader trading organization.\n\nRequirements:\n- Proven experience designing complex user interfaces and multifaceted products, ideally in fintech, trading platforms, or complex editing applications.\n- Ability to operate independently, lead 0-to-1 projects, and deliver against weekly milestones.\n- Deep focus on interaction craft and cohesive multi-surface systems.",
+      "specialty": "Trading",
+      "salary": "$129k - $195k",
       "keywords": [
-        {
-          "keyword": "Design Systems",
-          "inProfile": true,
-          "relevance": "required",
-          "note": "Built and scaled Figma design systems"
-        },
         {
           "keyword": "Fintech",
           "inProfile": true,
           "relevance": "required",
-          "note": "Experience with complex transactional and payment flows"
+          "note": "Experience in payment reconciliation and high-stakes transactional flows"
         },
         {
-          "keyword": "Accessibility",
+          "keyword": "Complex UI",
           "inProfile": true,
           "relevance": "required",
-          "note": "Listed in core design practice skills"
+          "note": "Specializes in information-dense, high-complexity interfaces"
         },
         {
-          "keyword": "Mentorship",
+          "keyword": "Interaction Craft",
+          "inProfile": true,
+          "relevance": "required",
+          "note": "Focuses on tactile interaction design and visual hierarchy"
+        },
+        {
+          "keyword": "AI Tools",
           "inProfile": true,
           "relevance": "preferred",
-          "note": "Managed and mentored a team of 3 designers"
+          "note": "Uses Figma Make and Cursor to accelerate prototyping"
         }
       ],
       "status": "New",
-      "scannedAt": "2026-12-19T15:55:05.091Z",
-      "isNew": false
+      "scannedAt": "2026-12-20T16:09:56.584Z",
+      "isNew": true
     },
     {
       "id": "job-dv8z10",
@@ -1966,7 +1968,7 @@
       ],
       "status": "New",
       "scannedAt": "2026-12-19T22:09:49.700Z",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "job-k6ms98",
@@ -2012,8 +2014,54 @@
       ],
       "status": "New",
       "scannedAt": "2026-12-19T22:09:49.700Z",
+      "isNew": false
+    },
+    {
+      "id": "job-7rz47",
+      "title": "Senior Product Designer",
+      "company": "ApartmentIQ",
+      "companyDomain": "apartmentiq.io",
+      "industry": "B2B SaaS / PropTech",
+      "location": "Remote (US)",
+      "postedAt": "2026-12-18",
+      "fitScore": 9,
+      "fitTier": "Strong Fit",
+      "fitExplanation": "Strong alignment with Michael's expertise in data-heavy B2B SaaS, complex workflows, and AI-assisted design. ApartmentIQ is a profitable Series C company ($25M Series C in Aug 2026) offering a fully remote US role focused on simplifying dense data tables, charts, and AI-powered market intelligence workflows.",
+      "source": "Greenhouse",
+      "applyUrl": "N/A",
+      "isOffLinkedIn": true,
+      "jobDescription": "Summary: Senior Product Designer for ApartmentIQ's Market Survey product, a data-rich B2B SaaS platform used by multifamily operators, revenue managers, and analysts to track rents, concessions, and market comps.\n\nCore Responsibilities:\n- Simplify complex data workflows including tables, charts, comp sets, and reporting so users can scan, compare, and act on trends quickly.\n- Design AI-powered features alongside product and engineering, shaping outputs, verification UX, and turning unstructured data into clear insights.\n- Fix bugs and make small UI tweaks directly via agentic coding workflows and pull requests.\n- Experiment with AI tools and build small utilities to accelerate team velocity.\n\nRequirements:\n- 5+ years of product design experience shipping data-heavy B2B SaaS applications (analytics, dashboards, or BI).\n- Portfolio demonstrating design process, tradeoffs, and post-launch outcomes.\n- Daily hands-on use of AI tools in the design process.\n- Strong craft in data visualization, information hierarchy, and dense interfaces.",
+      "specialty": "Market Survey",
+      "keywords": [
+        {
+          "keyword": "Data Visualization",
+          "inProfile": true,
+          "relevance": "required",
+          "note": "Designed revenue tracking and reporting interfaces at Tackle.io"
+        },
+        {
+          "keyword": "B2B SaaS",
+          "inProfile": true,
+          "relevance": "required",
+          "note": "Deep background in enterprise and B2B SaaS"
+        },
+        {
+          "keyword": "AI Tools",
+          "inProfile": true,
+          "relevance": "required",
+          "note": "Uses Figma Make and Cursor in daily workflow"
+        },
+        {
+          "keyword": "Information Hierarchy",
+          "inProfile": true,
+          "relevance": "required",
+          "note": "Visual systems foundation applied to dense enterprise UI"
+        }
+      ],
+      "status": "New",
+      "scannedAt": "2026-12-20T16:09:56.584Z",
       "isNew": true
     }
   ],
-  "scannedAt": "2026-12-19T22:10:53.773Z"
+  "scannedAt": "2026-12-20T16:10:56.134Z"
 }
