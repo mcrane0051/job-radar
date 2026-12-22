@@ -1,59 +1,6 @@
 {
   "jobs": [
     {
-      "id": "job-13vohy",
-      "title": "Senior Product Designer",
-      "specialty": "Growth",
-      "company": "Upstart",
-      "companyDomain": "upstart.com",
-      "industry": "Fintech",
-      "location": "Remote (U.S. Only)",
-      "postedAt": "2026-12-06",
-      "fitScore": 8,
-      "fitTier": "Good Fit",
-      "fitExplanation": "Public AI lending marketplace (post-IPO) hiring remotely in the US for a Senior Product Designer focused on onboarding, verification, and product-led growth—directly aligning with Michael's track record of lifting sign-up conversion from 16% to 71% and designing self-serve financial workflows.",
-      "source": "Company Career Page",
-      "applyUrl": "N/A",
-      "isOffLinkedIn": false,
-      "jobDescription": "Upstart's Lending Experience design team is hiring a Senior Product Designer, Growth (Req R-00517) to optimize the end-to-end borrower journey from rate check through application, verification, loan comparison, and funding.\n\nCore Responsibilities:\n- Deliver new features and refine existing flows across the borrower journey with a focus on product-led growth.\n- Design frictionless application, verification, loan comparison, and funding experiences that build user trust and clarity.\n- Partner closely with Product, Data, and Engineering to translate AI model outputs into clear, actionable financial choices.\n- Drive experimentation and iterate on designs based on quantitative performance metrics.\n\nRequirements:\n- 5+ years of product design experience shipping customer-facing digital products across mobile and responsive web.\n- Proven experience using data to identify opportunities, shape experiments, and measure outcomes.\n- Expertise in Figma, user research platforms, and AI-powered prototyping tools.\n- Portfolio demonstrating end-to-end ownership from concept to measurable business impact.\n- Availability to collaborate across US East/West Coast time zones.",
-      "salary": "$162.1k - $224.5k",
-      "keywords": [
-        {
-          "keyword": "Product-Led Growth & Onboarding",
-          "inProfile": true,
-          "relevance": "required",
-          "note": "Redesigned onboarding at Infragistics (16% to 71% conversion) and self-serve seller flows at Tackle"
-        },
-        {
-          "keyword": "Fintech / Financial Workflows",
-          "inProfile": true,
-          "relevance": "required",
-          "note": "Designed multi-cloud payment and transaction flows at Tackle.io"
-        },
-        {
-          "keyword": "Figma",
-          "inProfile": true,
-          "relevance": "required",
-          "note": "Primary design tool across recent roles"
-        },
-        {
-          "keyword": "AI Prototyping Tools",
-          "inProfile": true,
-          "relevance": "required",
-          "note": "Uses Figma Make and Cursor for rapid prototyping and discovery"
-        },
-        {
-          "keyword": "Data-Driven Experimentation",
-          "inProfile": true,
-          "relevance": "required",
-          "note": "Uses Amplitude, Pendo, and conversion metrics to guide iteration"
-        }
-      ],
-      "status": "New",
-      "scannedAt": "2026-12-08T22:25:28.230Z",
-      "isNew": false
-    },
-    {
       "id": "job-kilfsi",
       "title": "Senior Product Designer",
       "company": "Mercury",
@@ -104,59 +51,6 @@
       ],
       "status": "New",
       "scannedAt": "2026-12-22T17:58:58.154Z",
-      "isNew": true
-    },
-    {
-      "id": "job-xwoiac",
-      "title": "Staff Product Designer",
-      "specialty": "Loyalty Buyer Protection",
-      "company": "Affirm",
-      "companyDomain": "affirm.com",
-      "industry": "Fintech",
-      "location": "Remote (U.S. Only)",
-      "postedAt": "2026-12-07",
-      "fitScore": 9,
-      "fitTier": "Strong Fit",
-      "fitExplanation": "Post-IPO fintech leader offering a fully remote US Staff-level role with 0-to-1 ownership of high-trust financial workflows (Buyer Protection and Loyalty) reaching 30M+ users, design system extension, and strong cross-functional strategy.",
-      "source": "Greenhouse",
-      "applyUrl": "N/A",
-      "isOffLinkedIn": true,
-      "jobDescription": "Affirm is seeking a Staff Product Designer to establish the product vision and lead end-to-end design for two new 0-to-1 customer initiatives: Buyer Protection and Loyalty, impacting over 30 million customers.\n\nCore Responsibilities:\n- Lead design from initial discovery through launch in partnership with Product, Engineering, Product Marketing, Analytics, Research, and Content Design.\n- Consolidate Affirm's purchase protections into a cohesive, recognizable program and design a tiered Loyalty model with baseline and premium benefits.\n- Determine where Buyer Protection and Loyalty integrate across Affirm's core products, mobile/web app experiences, and customer communications.\n- Frame ambiguous problem spaces, align cross-functional teams, and use vision work to guide executive investment decisions.\n- Establish visual and UX standards for communicating benefits and rewards, iterating based on research and product data.\n- Build upon and extend Affirm's design system with new reusable patterns.\n\nRequirements:\n- Senior/Staff-level craft and product judgment with experience launching 0-to-1 programs.\n- Ability to lead through influence across multidisciplinary teams and translate complex financial trust mechanics into clear experiences.\n- Strong systems thinking and experience evolving scalable design systems.",
-      "salary": "$173k - $255k",
-      "keywords": [
-        {
-          "keyword": "0-to-1 Product Design",
-          "inProfile": true,
-          "relevance": "required",
-          "note": "Led 0-to-1 design for Slingshot and Tackle Contracts & Payments MVPs"
-        },
-        {
-          "keyword": "Fintech / Trust Workflows",
-          "inProfile": true,
-          "relevance": "required",
-          "note": "Extensive transactional and payment reconciliation design experience at Tackle.io"
-        },
-        {
-          "keyword": "Design Systems",
-          "inProfile": true,
-          "relevance": "required",
-          "note": "Built scalable Figma component library at Infragistics"
-        },
-        {
-          "keyword": "Cross-functional Leadership",
-          "inProfile": true,
-          "relevance": "required",
-          "note": "Partnered with PM, engineering, and executives at Tackle.io and Infragistics"
-        },
-        {
-          "keyword": "User Research",
-          "inProfile": true,
-          "relevance": "preferred",
-          "note": "Conducted user research with 10+ enterprise companies"
-        }
-      ],
-      "status": "New",
-      "scannedAt": "2026-12-08T22:25:28.230Z",
       "isNew": false
     },
     {
@@ -1381,7 +1275,7 @@
       ],
       "status": "New",
       "scannedAt": "2026-12-22T17:58:58.154Z",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "job-nxe48h",
@@ -1777,52 +1671,50 @@
       "title": "Senior Product Designer",
       "company": "ApartmentIQ",
       "companyDomain": "apartmentiq.io",
-      "industry": "B2B SaaS / PropTech",
-      "location": "Remote (U.S. Based)",
+      "industry": "B2B SaaS / PropTech Data & AI",
+      "location": "Remote (U.S.)",
       "postedAt": "2026-12-19",
-      "fitScore": 7,
-      "fitTier": "Good Fit",
-      "fitExplanation": "Strong alignment with Michael's data-heavy B2B SaaS interface design, user discovery, and AI-assisted workflows; scored slightly lower as a profitable growth-stage company ($30M+ raised) rather than a traditional Series C+ enterprise tech firm.",
-      "source": "Greenhouse / Built In",
-      "applyUrl": "N/A",
+      "fitScore": 9,
+      "fitTier": "Strong Fit",
+      "fitExplanation": "Excellent match for Michael's B2B SaaS expertise in simplifying data-dense enterprise workflows. ApartmentIQ is a profitable, Series C company ($25M Series C in Aug 2026) and 100% U.S. remote. Owning the Market Survey product directly leverages Michael's strengths in visual hierarchy, complex data systems, and AI-assisted product design.",
+      "source": "Company Careers / Himalayas",
+      "applyUrl": "https://www.apartmentiq.io/careers",
       "isOffLinkedIn": true,
-      "jobDescription": "ApartmentIQ is hiring a Senior Product Designer to own the end-to-end design lifecycle for its Market Survey product, a data-dense B2B SaaS tool used by multifamily operators, revenue managers, and analysts.\n\nCore Responsibilities:\n- Own Market Survey design end-to-end from customer discovery and jobs-to-be-done framing through shipped, QA'd product.\n- Simplify complex data workflows—including tables, charts, comp sets, and reporting—into clear, scannable interfaces.\n- Design AI-powered features alongside product and engineering, ensuring users can verify AI outputs from unstructured data.\n- Contribute directly to UI polish and minor bug fixes via agentic coding workflows and pull requests.\n\nRequirements:\n- 5+ years of product design experience shipping data-heavy B2B SaaS applications (analytics, dashboards, or BI).\n- Daily, hands-on use of AI in the design process with strong judgment on craft and polish.\n- Strong skills in data visualization, information hierarchy, and dense interfaces.",
-      "specialty": "Market Survey",
-      "salary": "$130K - $180K",
+      "jobDescription": "ApartmentIQ is seeking a Senior Product Designer to own and evolve its core Market Survey product, a data-rich B2B SaaS platform used by multifamily operators, property managers, and revenue analysts.\n\nCore Responsibilities:\n- Shape complex market data—dozens of metrics across comp sets, lease terms, and historical timelines—into cohesive, intuitive user flows with clear hierarchy and sensible defaults.\n- Improve existing customer workflows while introducing new AI-powered capabilities.\n- Conduct customer research to deeply understand user workflows and decision-making.\n- Utilize AI tools throughout the design and prototyping workflow to iterate quickly.\n\nRequirements:\n- 5+ years of product design experience on complex B2B SaaS or data-heavy products.\n- Strong systems thinking, information architecture, and visual craft to make dense data feel simple without sacrificing power.\n- Experience with prototyping, user research, and design systems.",
       "keywords": [
         {
           "keyword": "B2B SaaS",
           "inProfile": true,
           "relevance": "required",
-          "note": "Primary industry focus for candidate (10+ years)"
+          "note": "10+ years specializing in complex B2B SaaS"
         },
         {
-          "keyword": "Data-Heavy Interfaces",
+          "keyword": "Data Visualization / Analytics",
           "inProfile": true,
           "relevance": "required",
-          "note": "Candidate designed revenue tracking, reporting, and mapping UIs at Tackle.io"
+          "note": "Designed revenue tracking and reporting interfaces at Tackle.io"
         },
         {
-          "keyword": "Information Hierarchy",
+          "keyword": "User Research",
           "inProfile": true,
           "relevance": "required",
-          "note": "Explicitly highlighted in candidate's design philosophy"
+          "note": "Conducted enterprise user research and customer discovery"
         },
         {
-          "keyword": "AI Tools",
+          "keyword": "Prototyping",
           "inProfile": true,
           "relevance": "required",
-          "note": "Candidate uses Figma Make and Cursor in daily workflow"
+          "note": "High-fidelity interactive prototyping in Figma and AI tools"
         },
         {
-          "keyword": "User Discovery",
+          "keyword": "Design Systems",
           "inProfile": true,
-          "relevance": "required",
-          "note": "Candidate has extensive customer discovery and research experience"
+          "relevance": "preferred",
+          "note": "Established and scaled design systems"
         }
       ],
       "status": "New",
-      "scannedAt": "2026-12-22T17:58:58.154Z",
+      "scannedAt": "2026-12-22T23:50:28.303Z",
       "isNew": true
     },
     {
@@ -1934,47 +1826,139 @@
       "postedAt": "2026-12-22",
       "fitScore": 9,
       "fitTier": "Strong Fit",
-      "fitExplanation": "Strong alignment with Michael's B2B SaaS, cloud infrastructure, and developer-adjacent experience at Tackle.io, as well as his hands-on prototyping with Figma and AI tools like Cursor.",
-      "source": "Accel Job Board / Ashby",
-      "applyUrl": "https://supabase.com/careers",
+      "fitExplanation": "Strong alignment with Michael's 0-to-1 discovery strength, systems thinking, and experience prototyping rapidly with Figma and AI tools (Figma Make, Cursor). Supabase is a Series F ($10.5B valuation) developer platform offering fully remote work and deep technical product complexity across its Studio dashboard, CLI, MCP, and docs.",
+      "source": "Ashby / Accel Job Board",
+      "applyUrl": "https://jobs.ashbyhq.com/supabase",
       "isOffLinkedIn": true,
-      "jobDescription": "Supabase is hiring a Senior Product Designer to lead discovery and end-to-end product design across the Supabase Studio dashboard, CLI, MCP, and documentation for both experienced developers and AI builders.\n\nCore Responsibilities:\n- Lead product discovery with PMs and engineers: conduct user research, frame ambiguous problems, and decide what to build.\n- Rapidly prototype concepts in Figma, code, or AI tools to align teams and validate with users.\n- Design cohesive end-to-end experiences across Studio, CLI, MCP, and docs, including workflows for AI agents acting on behalf of users.\n- Partner closely with design engineers from project kickoff and contribute to the design system and shared tooling.\n- Raise team craft through design critiques, asynchronous written reasoning, and mentoring other designers.\n\nRequirements:\n- Proven senior-level product design experience on developer tools, infrastructure, or complex technical products.\n- Ability to take vague problems to clear direction independently and communicate decisions asynchronously in writing.\n- Fluency in Figma and building functional prototypes with code or AI tools.",
+      "jobDescription": "Supabase is hiring a Senior Product Designer (IC) to shape how experienced developers and AI builders use the Postgres development platform across its Studio dashboard, CLI, MCP, and documentation.\n\nCore Responsibilities:\n- Lead product discovery alongside PMs and engineers: conduct user research, frame ambiguous problems, and decide what is worth building.\n- Prototype ideas rapidly in Figma, code, or AI tools to align teams and test with users.\n- Design cohesive, end-to-end experiences across Studio, CLI, MCP, and docs.\n- Design for both experienced developers and AI coding agents acting on a user's behalf.\n- Collaborate closely with design engineers from project start and contribute to the shared design system.\n\nRequirements:\n- Proven track record shipping senior-level product design for developer tools, infrastructure, or technical products.\n- Ability to take vague problems to clear product directions without a detailed brief.\n- Fluency in Figma and ability to build working prototypes using code or AI tools.\n- Strong asynchronous written communication skills for a globally distributed remote team.",
       "keywords": [
         {
-          "keyword": "Developer Tools",
+          "keyword": "0-to-1 Discovery",
           "inProfile": true,
           "relevance": "required",
-          "note": "Candidate targets developer tools and has cloud infrastructure context from Tackle.io"
+          "note": "Led 0-to-1 design at Tackle.io and Infragistics"
+        },
+        {
+          "keyword": "Rapid Prototyping",
+          "inProfile": true,
+          "relevance": "required",
+          "note": "Uses Figma Make and Cursor for rapid prototyping"
         },
         {
           "keyword": "Figma",
           "inProfile": true,
           "relevance": "required",
-          "note": "Core daily tool in candidate profile"
-        },
-        {
-          "keyword": "AI Prototyping",
-          "inProfile": true,
-          "relevance": "required",
-          "note": "Candidate uses Figma Make and Cursor for rapid prototyping"
+          "note": "Core design and prototyping tool"
         },
         {
           "keyword": "Design Systems",
           "inProfile": true,
-          "relevance": "preferred",
-          "note": "Candidate built and scaled Figma component libraries at Infragistics"
+          "relevance": "required",
+          "note": "Built scalable Figma component library at Infragistics"
         },
         {
-          "keyword": "User Research",
+          "keyword": "Developer Tools / Infrastructure",
           "inProfile": true,
-          "relevance": "required",
-          "note": "Candidate led user research and discovery at Tackle.io and Infragistics"
+          "relevance": "preferred",
+          "note": "Deep experience with multi-cloud infrastructure at Tackle.io"
         }
       ],
       "status": "New",
-      "scannedAt": "2026-12-22T17:58:58.154Z",
+      "scannedAt": "2026-12-22T23:50:28.303Z",
+      "isNew": true
+    },
+    {
+      "id": "job-dtik4v",
+      "title": "Senior Product Designer",
+      "company": "Point",
+      "companyDomain": "point.com",
+      "industry": "Fintech",
+      "location": "Remote (U.S.)",
+      "postedAt": "2026-12-22",
+      "fitScore": 8,
+      "fitTier": "Good Fit",
+      "fitExplanation": "Strong alignment with Michael's transactional workflow expertise and design philosophy around building user trust in high-stakes financial systems. Point is a Series C fintech ($175M+ raised) with a remote-first U.S. culture. Scored 8 rather than 9-10 because the primary user base is homeowners (consumer-facing) rather than B2B enterprise teams.",
+      "source": "a16z Jobs / Company Careers",
+      "applyUrl": "https://point.com/careers",
+      "isOffLinkedIn": true,
+      "jobDescription": "Point is hiring a Senior Product Designer to own the end-to-end homeowner experience from application submission through funding and investment lifecycle.\n\nCore Responsibilities:\n- Design dashboards, status updates, document upload flows, appraisal coordination, and task workflows that guide homeowners through complex financial commitments.\n- Reduce friction and drop-off during high-stakes application and underwriting steps while building customer confidence and trust.\n- Partner closely with Product Management and Engineering to define priorities and ship high-craft financial experiences.\n\nRequirements:\n- Senior-level product design experience owning complex, multi-step transactional or financial workflows.\n- Strong interaction design, visual hierarchy, and systems thinking.\n- Ability to simplify nuanced financial concepts into clear, trustworthy user experiences.",
+      "keywords": [
+        {
+          "keyword": "Fintech / Transactional Flows",
+          "inProfile": true,
+          "relevance": "required",
+          "note": "Led transactional and payment reconciliation design at Tackle.io"
+        },
+        {
+          "keyword": "Onboarding & Conversion Flows",
+          "inProfile": true,
+          "relevance": "required",
+          "note": "Increased sign-up conversion from 16% to 71% at Infragistics"
+        },
+        {
+          "keyword": "UI/UX Design",
+          "inProfile": true,
+          "relevance": "required",
+          "note": "10+ years of product and interaction design"
+        },
+        {
+          "keyword": "Cross-functional Collaboration",
+          "inProfile": true,
+          "relevance": "required",
+          "note": "Embedded with PM and Engineering at Tackle.io"
+        }
+      ],
+      "status": "New",
+      "scannedAt": "2026-12-22T23:50:28.303Z",
+      "isNew": true
+    },
+    {
+      "id": "job-qby5p6",
+      "title": "Senior Product Designer",
+      "specialty": "Fan Supply",
+      "company": "StubHub",
+      "companyDomain": "stubhub.com",
+      "industry": "Marketplace",
+      "location": "Hybrid - New York, NY",
+      "postedAt": "2026-12-21",
+      "fitScore": 7,
+      "fitTier": "Good Fit",
+      "fitExplanation": "Strong functional fit with Michael's seller workflow and marketplace infrastructure background (500+ enterprise sellers onboarded self-serve and $8.8B GMV at Tackle.io). StubHub is a major public marketplace offering competitive compensation ($180k - $210k), but the score is adjusted down by 2 points due to the Hybrid NYC requirement (3 days/week in office) compared to Remote.",
+      "source": "Greenhouse / Built In",
+      "applyUrl": "N/A",
+      "isOffLinkedIn": true,
+      "salary": "$180k - $210k",
+      "jobDescription": "StubHub is seeking a Senior Product Designer for its Fan Supply team to design the end-to-end seller journey for everyday fans listing and selling tickets on the global marketplace.\n\nCore Responsibilities:\n- Lead design for a focused area of Fan Supply with minimal guidance across web and mobile.\n- Design the end-to-end seller workflow: deciding to sell, creating listings, pricing, managing inventory, delivering tickets, and receiving payouts.\n- Partner with product, engineering, and data to shape strategy, run experiments, and use customer insights to improve seller conversion and marketplace health.\n\nRequirements:\n- 5+ years of product design experience, ideally on marketplace or seller-facing workflows.\n- Strong interaction and visual design craft across web and mobile platforms.\n- Experience using customer insights and experimentation to drive measurable business outcomes.\n- Ability to work hybrid in New York, NY (3 days in office / 2 days remote).",
+      "keywords": [
+        {
+          "keyword": "Marketplace / Seller Workflows",
+          "inProfile": true,
+          "relevance": "required",
+          "note": "Designed enterprise seller workflows and $8.8B GMV marketplace at Tackle.io"
+        },
+        {
+          "keyword": "End-to-End Product Design",
+          "inProfile": true,
+          "relevance": "required",
+          "note": "Full lifecycle ownership from discovery to shipped outcomes"
+        },
+        {
+          "keyword": "Cross-functional Partnership",
+          "inProfile": true,
+          "relevance": "required",
+          "note": "Worked closely with PM, engineering, and data teams"
+        },
+        {
+          "keyword": "Experimentation & Analytics",
+          "inProfile": true,
+          "relevance": "preferred",
+          "note": "Experience with Amplitude, Pendo, and outcome-driven design"
+        }
+      ],
+      "status": "New",
+      "scannedAt": "2026-12-22T23:50:28.303Z",
       "isNew": true
     }
   ],
-  "scannedAt": "2026-12-22T17:59:59.088Z"
+  "scannedAt": "2026-12-22T23:51:23.144Z"
 }
