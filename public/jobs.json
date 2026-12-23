@@ -45,7 +45,7 @@
       ],
       "status": "New",
       "scannedAt": "2026-12-23T17:54:45.683Z",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "job-zhwis5",
@@ -525,7 +525,7 @@
       ],
       "status": "New",
       "scannedAt": "2026-12-23T17:54:45.683Z",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "job-dvpkp2",
@@ -1665,51 +1665,52 @@
       "title": "Senior Product Designer",
       "company": "ApartmentIQ",
       "companyDomain": "apartmentiq.io",
-      "industry": "B2B SaaS / PropTech Data & AI",
+      "industry": "B2B SaaS / PropTech",
       "location": "Remote (U.S.)",
-      "postedAt": "2026-12-19",
+      "postedAt": "2026-12-20",
       "fitScore": 9,
       "fitTier": "Strong Fit",
-      "fitExplanation": "Excellent match for Michael's B2B SaaS expertise in simplifying data-dense enterprise workflows. ApartmentIQ is a profitable, Series C company ($25M Series C in Aug 2026) and 100% U.S. remote. Owning the Market Survey product directly leverages Michael's strengths in visual hierarchy, complex data systems, and AI-assisted product design.",
-      "source": "Company Careers / Himalayas",
-      "applyUrl": "https://www.apartmentiq.io/careers",
+      "fitExplanation": "Strong alignment with Michael's B2B SaaS expertise in data-dense interfaces, enterprise workflows, and bringing visual hierarchy and polish to complex operational systems. ApartmentIQ is Series C, profitable, and fully remote in the U.S.",
+      "source": "Himalayas / Greenhouse",
+      "applyUrl": "N/A",
       "isOffLinkedIn": true,
-      "jobDescription": "ApartmentIQ is seeking a Senior Product Designer to own and evolve its core Market Survey product, a data-rich B2B SaaS platform used by multifamily operators, property managers, and revenue analysts.\n\nCore Responsibilities:\n- Shape complex market data—dozens of metrics across comp sets, lease terms, and historical timelines—into cohesive, intuitive user flows with clear hierarchy and sensible defaults.\n- Improve existing customer workflows while introducing new AI-powered capabilities.\n- Conduct customer research to deeply understand user workflows and decision-making.\n- Utilize AI tools throughout the design and prototyping workflow to iterate quickly.\n\nRequirements:\n- 5+ years of product design experience on complex B2B SaaS or data-heavy products.\n- Strong systems thinking, information architecture, and visual craft to make dense data feel simple without sacrificing power.\n- Experience with prototyping, user research, and design systems.",
+      "jobDescription": "ApartmentIQ is a profitable, Series C PropTech data and AI SaaS platform serving over 1,500 multifamily portfolios. You will own end-to-end product design for their core Market Survey product, transforming complex, data-heavy workflows into cohesive, intuitive experiences.\n\nCore Responsibilities:\n• Own design for the Market Survey product from discovery through shipped, QA'd features.\n• Shape dozens of metrics across comp sets, lease terms, and time into clear, cohesive user flows for property, regional, revenue, and asset managers.\n• Evolve existing workflows while introducing AI-powered features that deliver new customer value.\n• Partner closely with a product manager and engineering lead, utilizing customer calls, internal SMEs, and AI tools as research partners.\n\nRequirements:\n• 5+ years of product design experience shipping data-heavy applications, ideally B2B SaaS (analytics, dashboards, or BI).\n• Portfolio demonstrating clear problem-solving, trade-offs weighed, and post-launch outcomes.\n• Daily, hands-on use of AI tools in the design process with strong judgment on improving output.\n• Exceptional craft in data visualization, information hierarchy, and dense interfaces.",
+      "specialty": "Market Survey",
       "keywords": [
         {
           "keyword": "B2B SaaS",
           "inProfile": true,
           "relevance": "required",
-          "note": "10+ years specializing in complex B2B SaaS"
+          "note": "10+ years of complex B2B SaaS product design experience at Tackle.io and Infragistics."
         },
         {
-          "keyword": "Data Visualization / Analytics",
+          "keyword": "Data-Heavy Interfaces",
           "inProfile": true,
           "relevance": "required",
-          "note": "Designed revenue tracking and reporting interfaces at Tackle.io"
+          "note": "Designed enterprise multi-cloud reporting, revenue tracking, and reconciliation interfaces."
         },
         {
-          "keyword": "User Research",
+          "keyword": "Information Hierarchy",
           "inProfile": true,
           "relevance": "required",
-          "note": "Conducted enterprise user research and customer discovery"
+          "note": "Core design philosophy focuses on visual hierarchy and clarity in information-dense software."
         },
         {
-          "keyword": "Prototyping",
+          "keyword": "AI Design Tools",
           "inProfile": true,
           "relevance": "required",
-          "note": "High-fidelity interactive prototyping in Figma and AI tools"
+          "note": "Uses Figma Make and Cursor to accelerate discovery and prototyping."
         },
         {
-          "keyword": "Design Systems",
+          "keyword": "Data Visualization",
           "inProfile": true,
           "relevance": "preferred",
-          "note": "Established and scaled design systems"
+          "note": "Experience designing analytics, reporting, and revenue tracking interfaces."
         }
       ],
       "status": "New",
-      "scannedAt": "2026-12-22T23:50:28.303Z",
-      "isNew": false
+      "scannedAt": "2026-12-23T23:44:21.479Z",
+      "isNew": true
     },
     {
       "id": "job-pq4u9g",
@@ -1816,50 +1817,50 @@
       "company": "Supabase",
       "companyDomain": "supabase.com",
       "industry": "Developer Tools / Cloud Infrastructure",
-      "location": "Remote (Global / U.S.)",
+      "location": "Remote",
       "postedAt": "2026-12-22",
       "fitScore": 9,
       "fitTier": "Strong Fit",
-      "fitExplanation": "Strong alignment with Michael's 0-to-1 discovery strength, systems thinking, and experience prototyping rapidly with Figma and AI tools (Figma Make, Cursor). Supabase is a Series F ($10.5B valuation) developer platform offering fully remote work and deep technical product complexity across its Studio dashboard, CLI, MCP, and docs.",
-      "source": "Ashby / Accel Job Board",
-      "applyUrl": "https://jobs.ashbyhq.com/supabase",
-      "isOffLinkedIn": true,
-      "jobDescription": "Supabase is hiring a Senior Product Designer (IC) to shape how experienced developers and AI builders use the Postgres development platform across its Studio dashboard, CLI, MCP, and documentation.\n\nCore Responsibilities:\n- Lead product discovery alongside PMs and engineers: conduct user research, frame ambiguous problems, and decide what is worth building.\n- Prototype ideas rapidly in Figma, code, or AI tools to align teams and test with users.\n- Design cohesive, end-to-end experiences across Studio, CLI, MCP, and docs.\n- Design for both experienced developers and AI coding agents acting on a user's behalf.\n- Collaborate closely with design engineers from project start and contribute to the shared design system.\n\nRequirements:\n- Proven track record shipping senior-level product design for developer tools, infrastructure, or technical products.\n- Ability to take vague problems to clear product directions without a detailed brief.\n- Fluency in Figma and ability to build working prototypes using code or AI tools.\n- Strong asynchronous written communication skills for a globally distributed remote team.",
+      "fitExplanation": "Excellent match for Michael's cloud infrastructure and B2B SaaS background, focusing on 0-to-1 discovery, user research, rapid prototyping, and cross-functional collaboration in a fully remote Series F developer platform.",
+      "source": "Built In / Remote Rocketship",
+      "applyUrl": "N/A",
+      "isOffLinkedIn": false,
+      "jobDescription": "Supabase is a Series F open-source Postgres development platform providing backend tools, authentication, APIs, edge functions, and real-time sync for millions of developers. As a Senior Product Designer, you will focus on product discovery and shaping how developers and AI builders interact with the platform.\n\nCore Responsibilities:\n• Lead product design discovery across the Supabase dashboard, CLI, MCP, and documentation.\n• Partner closely with product managers to determine what to build by talking to users, framing ambiguous problems, and prototyping rapidly.\n• Collaborate with design engineers and engineering teams on delivery and execution.\n• Maintain high craft standards while shipping asynchronously in a globally distributed environment.\n\nRequirements:\n• Senior-level product design experience with strong written async communication skills.\n• High craft standards and ability to ship at pace.\n• Experience with AI coding tools or agents, and familiarity designing for APIs, CLIs, or developer/database workflows.\n• Experience collaborating with design engineers and working with design systems.",
       "keywords": [
         {
-          "keyword": "0-to-1 Discovery",
+          "keyword": "Cloud Infrastructure",
           "inProfile": true,
           "relevance": "required",
-          "note": "Led 0-to-1 design at Tackle.io and Infragistics"
+          "note": "Deep cloud marketplace and infrastructure experience at Tackle.io (AWS, Azure, GCP)."
         },
         {
           "keyword": "Rapid Prototyping",
           "inProfile": true,
           "relevance": "required",
-          "note": "Uses Figma Make and Cursor for rapid prototyping"
+          "note": "Extensive rapid prototyping experience using Figma Make and Cursor."
         },
         {
-          "keyword": "Figma",
+          "keyword": "0-to-1 Discovery",
           "inProfile": true,
           "relevance": "required",
-          "note": "Core design and prototyping tool"
+          "note": "Proven track record leading ambiguous 0-to-1 discovery and user research."
         },
         {
           "keyword": "Design Systems",
           "inProfile": true,
-          "relevance": "required",
-          "note": "Built scalable Figma component library at Infragistics"
+          "relevance": "preferred",
+          "note": "Built and scaled Figma component libraries at Infragistics."
         },
         {
-          "keyword": "Developer Tools / Infrastructure",
-          "inProfile": true,
+          "keyword": "Developer Workflows / APIs",
+          "inProfile": false,
           "relevance": "preferred",
-          "note": "Deep experience with multi-cloud infrastructure at Tackle.io"
+          "note": "Has adjacent technical fluency and enterprise SaaS experience, though less direct CLI/MCP design."
         }
       ],
       "status": "New",
-      "scannedAt": "2026-12-22T23:50:28.303Z",
-      "isNew": false
+      "scannedAt": "2026-12-23T23:44:21.479Z",
+      "isNew": true
     },
     {
       "id": "job-dtik4v",
@@ -1905,7 +1906,7 @@
       ],
       "status": "New",
       "scannedAt": "2026-12-23T17:54:45.683Z",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "job-qby5p6",
@@ -2004,7 +2005,7 @@
       ],
       "status": "New",
       "scannedAt": "2026-12-23T17:54:45.683Z",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "job-q6f037",
@@ -2049,7 +2050,7 @@
       ],
       "status": "New",
       "scannedAt": "2026-12-23T17:54:45.683Z",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "job-rmo9uf",
@@ -2096,8 +2097,276 @@
       ],
       "status": "New",
       "scannedAt": "2026-12-23T17:54:45.683Z",
+      "isNew": false
+    },
+    {
+      "id": "job-gu762m",
+      "title": "Staff Product Designer",
+      "company": "Headway",
+      "companyDomain": "headway.co",
+      "industry": "Healthtech / Marketplace",
+      "location": "Remote (U.S.)",
+      "postedAt": "2026-12-23",
+      "fitScore": 8,
+      "fitTier": "Good Fit",
+      "fitExplanation": "Strong Staff-level remote opportunity at a Series D marketplace ($212k-$265k) involving multi-sided workflows (referrers and patients), 0-to-1 product invention, and AI-native prototyping with Cursor. Slightly outside core B2B SaaS/Fintech but aligns well with marketplace and platform complexity.",
+      "source": "Built In / Remote Rocketship / Ashby",
+      "applyUrl": "N/A",
+      "isOffLinkedIn": true,
+      "jobDescription": "Headway is a Series D healthcare technology company building a national network of mental healthcare providers and connecting patients with affordable care. As a Staff Product Designer on the Patient team, you will own design for Care Partnerships, spanning both referrer tooling and patient handoff experiences.\n\nCore Responsibilities:\n• Own end-to-end design for Care Partnerships, including tools used by health system referrers and the experience for referred patients.\n• Invent new products from scratch while scaling existing partnership channels.\n• Build interactive prototypes using AI tools like Claude and Cursor, presenting directly in partner meetings and staying involved through code iteration.\n• Partner closely with PM, engineering, and GTM teams, reporting to the Director of Product Design.\n\nRequirements:\n• Staff-level product design craft paired with strong product strategy instinct.\n• Proven fluency in multi-sprint experimentation, conversion, and retention metrics.\n• Ability to thrive in ambiguity and drive alignment with non-design stakeholders.\n• Enthusiasm for working in an AI-native design environment.",
+      "specialty": "Care Partnerships",
+      "salary": "$212k - $265k",
+      "keywords": [
+        {
+          "keyword": "Marketplace Workflows",
+          "inProfile": true,
+          "relevance": "required",
+          "note": "Led multi-cloud marketplace transaction and seller/buyer workflows at Tackle.io."
+        },
+        {
+          "keyword": "0-to-1 Product Design",
+          "inProfile": true,
+          "relevance": "required",
+          "note": "Led 0-to-1 design for Slingshot at Infragistics and Tackle Contracts & Payments MVPs."
+        },
+        {
+          "keyword": "AI-Native Prototyping",
+          "inProfile": true,
+          "relevance": "required",
+          "note": "Uses Cursor and Figma Make for rapid prototyping and stakeholder alignment."
+        },
+        {
+          "keyword": "Experimentation & Metrics",
+          "inProfile": true,
+          "relevance": "required",
+          "note": "Increased sign-up conversion from 16% to 71% and private offer value by 77%."
+        },
+        {
+          "keyword": "Healthtech",
+          "inProfile": false,
+          "relevance": "preferred",
+          "note": "Primary background is B2B SaaS, cloud marketplaces, and HR tech rather than healthcare."
+        }
+      ],
+      "status": "New",
+      "scannedAt": "2026-12-23T23:44:21.479Z",
+      "isNew": true
+    },
+    {
+      "id": "job-weggm3",
+      "title": "Senior Product Designer",
+      "company": "Point Digital Finance, Inc.",
+      "companyDomain": "point.com",
+      "industry": "Fintech / Real Estate",
+      "location": "Remote (U.S.)",
+      "postedAt": "2026-12-22",
+      "fitScore": 8,
+      "fitTier": "Good Fit",
+      "fitExplanation": "Strong fintech alignment involving complex, regulated multi-step financial workflows, experimentation, and conversion optimization at a Series C remote-first company. Slightly more consumer-facing (homeowners) than pure B2B SaaS.",
+      "source": "Remote Rocketship",
+      "applyUrl": "N/A",
+      "isOffLinkedIn": false,
+      "jobDescription": "Point Digital Finance is a Series C fintech platform enabling homeowners to unlock home equity without monthly interest payments. As a Senior Product Designer, you will own end-to-end homeowner experiences across application, funding, and investment exit.\n\nCore Responsibilities:\n• Own the end-to-end design of core homeowner journeys from application submission through funding and exit.\n• Lead user research and leverage product analytics to identify drop-off points and trust gaps in complex financial flows.\n• Design, test, and iterate on solutions through A/B experimentation to improve conversion, engagement, and satisfaction.\n• Partner closely with cross-functional product, engineering, and business stakeholders.\n\nRequirements:\n• 4+ years of product design experience owning complex, multi-step flows (ideally in fintech or regulated industries).\n• Strong background in user research, product analytics, and impact measurement.\n• High craft in interaction and visual design with the ability to build user trust in high-stakes financial processes.",
+      "keywords": [
+        {
+          "keyword": "Fintech / Financial Workflows",
+          "inProfile": true,
+          "relevance": "required",
+          "note": "Designed payment reconciliation, contract management, and transactional flows at Tackle.io."
+        },
+        {
+          "keyword": "Conversion Optimization",
+          "inProfile": true,
+          "relevance": "required",
+          "note": "Improved sign-up conversion from 16% to 71% at Infragistics."
+        },
+        {
+          "keyword": "User Research & Analytics",
+          "inProfile": true,
+          "relevance": "required",
+          "note": "Experienced with user research, Amplitude, Pendo, and usability testing."
+        },
+        {
+          "keyword": "Trust & Clarity in UX",
+          "inProfile": true,
+          "relevance": "required",
+          "note": "Design philosophy centers on using visual craft to build user trust in high-stakes systems."
+        }
+      ],
+      "status": "New",
+      "scannedAt": "2026-12-23T23:44:21.479Z",
+      "isNew": true
+    },
+    {
+      "id": "job-w7rp8l",
+      "title": "Senior Product Designer",
+      "company": "Hi Rasmus",
+      "companyDomain": "hirasmus.com",
+      "industry": "B2B SaaS / Clinical Tech",
+      "location": "Remote (U.S.)",
+      "postedAt": "2026-12-21",
+      "fitScore": 8,
+      "fitTier": "Good Fit",
+      "fitExplanation": "Strong B2B SaaS systems-level design role owning UX and interaction patterns on top of a design system for high-stakes clinical/billing workflows. Remote in the U.S. at a growth-stage ($50M Series C) company.",
+      "source": "Remote Source / Remote Rocketship",
+      "applyUrl": "N/A",
+      "isOffLinkedIn": true,
+      "jobDescription": "Hi Rasmus is a clinical technology SaaS platform used by over 1,000 autism care organizations across all 50 U.S. states. As Senior Product Designer, UX Patterns, you will own end-to-end design for one to two product teams and define cross-product UX and interaction patterns.\n\nCore Responsibilities:\n• Own end-to-end product design for 1–2 product teams in a high-stakes environment where documentation accuracy impacts billing and compliance.\n• Define the UX and interaction patterns that sit on top of the company's design system.\n• Report to the Chief Product Officer and collaborate closely with the Lead Product Designer, PMs, and frontend engineers.\n• Work with flexible US hours with some morning overlap for European engineering/product partners.\n\nRequirements:\n• Senior-level experience designing complex B2B SaaS workflows and systems-level UX patterns.\n• Strong design system thinking and interaction design craft.\n• Ability to operate autonomously and partner closely with product and engineering leadership.",
+      "specialty": "UX Patterns",
+      "salary": "$150k - $170k",
+      "keywords": [
+        {
+          "keyword": "B2B SaaS",
+          "inProfile": true,
+          "relevance": "required",
+          "note": "10+ years designing complex B2B SaaS products."
+        },
+        {
+          "keyword": "Design Systems & UX Patterns",
+          "inProfile": true,
+          "relevance": "required",
+          "note": "Established scalable Figma design system at Infragistics, cutting dev cycles to 2-3 days."
+        },
+        {
+          "keyword": "Billing & Compliance Workflows",
+          "inProfile": true,
+          "relevance": "preferred",
+          "note": "Experience with high-stakes payment reconciliation and contract workflows at Tackle.io."
+        },
+        {
+          "keyword": "Cross-Functional Leadership",
+          "inProfile": true,
+          "relevance": "required",
+          "note": "Partnered with CEO, engineering leads, and PMs to drive UX strategy."
+        }
+      ],
+      "status": "New",
+      "scannedAt": "2026-12-23T23:44:21.479Z",
+      "isNew": true
+    },
+    {
+      "id": "job-hwe8mm",
+      "title": "Senior Product Designer",
+      "company": "Headway",
+      "companyDomain": "headway.co",
+      "industry": "Healthtech / Marketplace",
+      "location": "Remote (U.S.)",
+      "postedAt": "2026-12-23",
+      "fitScore": 7,
+      "fitTier": "Good Fit",
+      "fitExplanation": "Remote Senior role at a Series D marketplace ($180k-$225k) with AI-first design tooling (Cursor, Claude). Slightly lower fit than the Care Partnerships Staff role because Patient Growth focuses more on SEO, landing pages, and consumer intake.",
+      "source": "Built In / Remote Rocketship / Ashby",
+      "applyUrl": "N/A",
+      "isOffLinkedIn": true,
+      "jobDescription": "Headway is a Series D mental healthcare marketplace connecting patients with over 60,000 providers. As Senior Product Designer, Patient Growth, you will own the front door of the patient experience, driving acquisition and intake conversion.\n\nCore Responsibilities:\n• Own the homepage, landing pages, SEO surfaces, and entry points into search and patient intake.\n• Work in a cross-functional pod with product, engineering, data, research, and marketing to run high-velocity experiments.\n• Prototype and iterate directly in code using AI tools like Claude and Cursor.\n\nRequirements:\n• Senior product design experience owning growth, onboarding, and conversion funnels.\n• Comfort running experiments and measuring impact against company OKRs.\n• Experience prototyping with AI tools and collaborating closely with engineering and marketing.",
+      "specialty": "Patient Growth",
+      "salary": "$180k - $225k",
+      "keywords": [
+        {
+          "keyword": "Onboarding & Conversion",
+          "inProfile": true,
+          "relevance": "required",
+          "note": "Redesigned onboarding at Infragistics, increasing sign-up conversion from 16% to 71%."
+        },
+        {
+          "keyword": "AI Prototyping (Cursor)",
+          "inProfile": true,
+          "relevance": "required",
+          "note": "Uses Cursor and Figma Make in daily design workflow."
+        },
+        {
+          "keyword": "Cross-Functional Pods",
+          "inProfile": true,
+          "relevance": "required",
+          "note": "Embedded collaboration style with PM, engineering, and data."
+        }
+      ],
+      "status": "New",
+      "scannedAt": "2026-12-23T23:44:21.479Z",
+      "isNew": true
+    },
+    {
+      "id": "job-70sgyt",
+      "title": "Staff Product Designer",
+      "company": "Babylist",
+      "companyDomain": "babylist.com",
+      "industry": "E-Commerce / Marketplace",
+      "location": "Remote (U.S.)",
+      "postedAt": "2026-12-22",
+      "fitScore": 7,
+      "fitTier": "Good Fit",
+      "fitExplanation": "Staff-level remote role ($205.8k-$257.3k) at a high-revenue late-stage company ($750M revenue). Good compensation and Staff scope, though consumer e-commerce/merchandising is less aligned than B2B SaaS or enterprise fintech.",
+      "source": "Remote Rocketship / Greenhouse",
+      "applyUrl": "N/A",
+      "isOffLinkedIn": false,
+      "jobDescription": "Babylist is a late-stage, remote-first commerce and parenting ecosystem generating $750M in annual revenue. As a Staff Product Designer, E-Commerce, you will lead the transformation of how families discover and shop for products across web and mobile.\n\nCore Responsibilities:\n• Own end-to-end design for Babylist's web and mobile shopping experience.\n• Build AI-native commerce, merchandising, checkout, and product discovery experiences.\n• Drive systems-level design quality and collaborate cross-functionally across product, engineering, and merchandising.\n\nRequirements:\n• Staff-level product design experience scaling high-traffic e-commerce or marketplace products.\n• Strong craft in interaction design, visual systems, and checkout/transactional flows.\n• Fluency with modern AI-forward product development.",
+      "specialty": "E-Commerce",
+      "salary": "$205.8k - $257.3k",
+      "keywords": [
+        {
+          "keyword": "Transactional & Checkout Flows",
+          "inProfile": true,
+          "relevance": "required",
+          "note": "Deep experience designing complex transactional and deal-booking flows at Tackle.io."
+        },
+        {
+          "keyword": "Staff-Level Leadership",
+          "inProfile": true,
+          "relevance": "required",
+          "note": "4 years in Lead Product Designer capacity, ready for Staff-level scope."
+        },
+        {
+          "keyword": "B2C E-Commerce",
+          "inProfile": false,
+          "relevance": "required",
+          "note": "Background is primarily B2B SaaS rather than consumer retail e-commerce."
+        }
+      ],
+      "status": "New",
+      "scannedAt": "2026-12-23T23:44:21.479Z",
+      "isNew": true
+    },
+    {
+      "id": "job-6vic60",
+      "title": "Senior Product Designer",
+      "company": "Zillow",
+      "companyDomain": "zillow.com",
+      "industry": "Real Estate / Marketplace",
+      "location": "Remote (U.S.)",
+      "postedAt": "2026-12-22",
+      "fitScore": 6,
+      "fitTier": "Possible",
+      "fitExplanation": "Public company, fully remote in the U.S. with solid compensation ($144.1k-$242.3k), but focuses on consumer real estate (Home Details Page) rather than complex B2B SaaS or enterprise workflows.",
+      "source": "Built In",
+      "applyUrl": "N/A",
+      "isOffLinkedIn": false,
+      "jobDescription": "Zillow is a leading public real estate marketplace. As a Senior Product Designer for the Home Details Page, you will shape one of the highest-traffic consumer surfaces on the platform.\n\nCore Responsibilities:\n• Design intuitive, high-craft consumer web and mobile experiences for the Home Details Page.\n• Frame ambiguous user problems clearly and collaborate with product, engineering, and research teams.\n• Evolve visual and interaction patterns to improve engagement and buyer/renter decision-making.\n\nRequirements:\n• 5–7+ years of experience as a product designer or UX designer.\n• Portfolio of shipped consumer-product work showing strong interaction design, visual craft, and clear problem framing.",
+      "specialty": "Home Details Page",
+      "salary": "$144.1k - $242.3k",
+      "keywords": [
+        {
+          "keyword": "Visual & Interaction Craft",
+          "inProfile": true,
+          "relevance": "required",
+          "note": "Strong visual systems foundation and tactile interaction design."
+        },
+        {
+          "keyword": "Problem Framing",
+          "inProfile": true,
+          "relevance": "required",
+          "note": "Experienced in 0-to-1 discovery and ambiguous problem framing."
+        },
+        {
+          "keyword": "Consumer Real Estate",
+          "inProfile": false,
+          "relevance": "required",
+          "note": "Candidate's core expertise is complex B2B SaaS rather than consumer real estate."
+        }
+      ],
+      "status": "New",
+      "scannedAt": "2026-12-23T23:44:21.479Z",
       "isNew": true
     }
   ],
-  "scannedAt": "2026-12-23T17:55:40.175Z"
+  "scannedAt": "2026-12-23T23:45:15.711Z"
 }
