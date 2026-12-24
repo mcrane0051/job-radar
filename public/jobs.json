@@ -50,42 +50,48 @@
     {
       "id": "job-7x9kjz",
       "title": "Staff Product Designer",
+      "specialty": "New Bets",
       "company": "DoorDash",
       "companyDomain": "doordash.com",
       "industry": "Marketplace / Enterprise Software",
-      "location": "Hybrid in New York, NY",
-      "postedAt": "2026-12-19",
-      "fitScore": 8,
+      "location": "Hybrid (New York, NY)",
+      "postedAt": "2026-12-22",
+      "fitScore": 7,
       "fitTier": "Good Fit",
-      "fitExplanation": "Strong domain alignment with Michael's marketplace and seller-workflow experience (Tackle.io), plus Staff-level strategic scope building an agentic marketing platform for merchants. Deducted 1-2 points from fitScore per preference for Remote over Hybrid (requires 1-2 days/week in NYC Design Hub).",
+      "fitExplanation": "Strong Staff-level scope leading 'Meals for Work' within DoorDash for Business (enterprise admin tools + marketplace ordering). Scored 7 instead of 8-9 due to the 1-2 days/week Hybrid NYC requirement, as the candidate prefers Remote.",
       "source": "Greenhouse",
       "applyUrl": "N/A",
       "isOffLinkedIn": true,
-      "jobDescription": "Summary: Staff Product Designer joining the Ads & Promos Design team to build an agentic marketing platform that helps local merchants reach consumers and grow their businesses. Operates in a hybrid model (1–2 days per week in the NYC Design Hub).\n\nCore Responsibilities:\n- Set the product vision and define projects with a clear point of view, synthesizing customer insights and business goals into actionable roadmaps.\n- Bring clarity to ambiguous, cross-team problems and drive work from concept through launch.\n- Practice and scale build-first design across people, processes, and systems.\n\nRequirements:\n- Staff-level product design experience leading ambiguous, cross-functional initiatives.\n- Ability to translate complex merchant needs into intuitive, automated/agentic workflows.\n- Strong systems thinking and craft across B2B/merchant-facing marketplace tools.",
-      "specialty": "Merchant Marketing",
+      "jobDescription": "DoorDash is hiring a Staff Product Designer to lead 'Meals for Work' within DoorDash for Business. The role spans enterprise admin tools for workplace food programs alongside consumer ordering experiences, operating 1-2 days/week from the NYC office.\n\nCore Responsibilities:\n- Lead design vision and systems architecture for workplace dining, catering, and recurring meal benefits.\n- Design scalable admin tools enabling workplace managers to configure, manage, and operate food programs.\n- Build reusable workflows, shared tools, and decision frameworks that accelerate team experimentation.\n- Prototype and build with LLM-powered tools alongside traditional design workflows.\n\nRequirements:\n- Staff-level product design experience across enterprise/admin tooling and marketplace systems.\n- Strong systems thinking, rapid prototyping, and track record of driving measurable revenue/experimentation impact.",
       "keywords": [
+        {
+          "keyword": "Enterprise Software",
+          "inProfile": true,
+          "relevance": "required",
+          "note": "Enterprise seller and admin tooling at Tackle.io"
+        },
         {
           "keyword": "Marketplace",
           "inProfile": true,
           "relevance": "required",
-          "note": "Led AWS/Azure/GCP marketplace transaction design at Tackle.io"
+          "note": "Multi-cloud marketplace transactions experience"
         },
         {
-          "keyword": "Seller Workflows",
+          "keyword": "Systems Thinking",
           "inProfile": true,
           "relevance": "required",
-          "note": "Enabled 500+ enterprise sellers to onboard and transact self-serve"
+          "note": "Platform-level systems architecture"
         },
         {
-          "keyword": "0-to-1 Discovery",
+          "keyword": "Rapid Prototyping",
           "inProfile": true,
-          "relevance": "preferred",
-          "note": "Extensive experience navigating ambiguous 0-to-1 problem spaces"
+          "relevance": "required",
+          "note": "Uses Figma Make and Cursor"
         }
       ],
       "status": "New",
-      "scannedAt": "2026-12-20T16:09:56.584Z",
-      "isNew": false
+      "scannedAt": "2026-12-24T23:27:56.117Z",
+      "isNew": true
     },
     {
       "id": "job-4ctfml",
@@ -1718,44 +1724,50 @@
       "title": "Senior Product Designer",
       "company": "Supabase",
       "companyDomain": "supabase.com",
-      "industry": "Developer Tools / Cloud Infrastructure",
-      "location": "Remote (U.S. / Global)",
+      "industry": "Developer Tools",
+      "location": "Remote (Global / U.S.)",
       "postedAt": "2026-12-21",
       "fitScore": 9,
       "fitTier": "Strong Fit",
-      "fitExplanation": "Excellent match for Michael's deep technical B2B SaaS and cloud infrastructure experience (Tackle.io multi-cloud platform), high-craft systems thinking, and daily use of AI tools for rapid prototyping. Supabase is Series D and fully remote.",
+      "fitExplanation": "Strong alignment with Michael's 10+ years of complex B2B SaaS and technical systems experience. Supabase is a Series F developer platform where the role focuses on ambiguous discovery, rapid prototyping with Figma/code/AI tools, and unifying experiences across dashboards, CLI, and docs.",
       "source": "Ashby",
       "applyUrl": "N/A",
       "isOffLinkedIn": true,
-      "jobDescription": "Summary: Senior individual contributor role shaping how developers and AI builders interact with Supabase across the web dashboard (Studio), CLI, MCP, and documentation.\n\nCore Responsibilities:\n- Drive the discovery phase of product design alongside PMs: conduct user research, frame ambiguous problems, and prototype rapidly.\n- Design end-to-end workflows across Studio, CLI, MCP, and developer documentation.\n- Collaborate closely with design engineers on delivery and contribute to the shared design system.\n- Document design rationale clearly for asynchronous global teams and mentor peers through critique.\n\nRequirements:\n- Proven senior-level product design experience on developer tools, cloud infrastructure, or complex technical B2B products.\n- Fluency in Figma and ability to build working prototypes using code or AI tools.\n- Ability to take ambiguous problem spaces to clear direction independently.",
+      "jobDescription": "Supabase is a Postgres-based cloud development platform providing database, auth, storage, edge functions, and vector search tools. This senior IC role focuses on product discovery and shaping how both experienced developers and AI builders interact with the platform.\n\nCore Responsibilities:\n- Lead product discovery with PMs and engineers through user research, problem framing, and prioritization.\n- Rapidly prototype concepts in Figma, code, or AI tools to align stakeholders and validate with users.\n- Design cohesive end-to-end workflows across Supabase Studio, CLI, MCP, and documentation.\n- Partner closely with design engineers from project inception and contribute to the shared design system.\n- Mentor peers through critique and clear written async communication.\n\nRequirements:\n- Proven track record shipping senior-level product design for developer tools, cloud infrastructure, or technical B2B products.\n- Ability to bring structure to ambiguous problems without detailed briefs.\n- Fluency in Figma and building interactive prototypes with code or AI tools.\n- High craft bar and strong async written communication skills.",
       "keywords": [
         {
-          "keyword": "Cloud Infrastructure / Developer Tools",
+          "keyword": "B2B SaaS",
           "inProfile": true,
           "relevance": "required",
-          "note": "Deep multi-cloud AWS/Azure/GCP experience at Tackle.io"
+          "note": "10+ years in complex B2B SaaS"
         },
         {
-          "keyword": "Design Systems",
+          "keyword": "Developer Tools",
           "inProfile": true,
           "relevance": "required",
-          "note": "Built scalable Figma design system at Infragistics"
+          "note": "Platform & developer-adjacent tooling at Tackle.io"
+        },
+        {
+          "keyword": "User Research",
+          "inProfile": true,
+          "relevance": "required",
+          "note": "Led user research & discovery across Tackle and Infragistics"
         },
         {
           "keyword": "Rapid Prototyping",
           "inProfile": true,
           "relevance": "required",
-          "note": "Uses Figma Make and Cursor for interactive prototypes"
+          "note": "Uses Figma, Figma Make, and Cursor for prototyping"
         },
         {
-          "keyword": "Ambiguous 0-to-1 Discovery",
+          "keyword": "Design Systems",
           "inProfile": true,
-          "relevance": "required",
-          "note": "Strong track record in 0-to-1 product discovery"
+          "relevance": "preferred",
+          "note": "Built and scaled Figma design systems"
         }
       ],
       "status": "New",
-      "scannedAt": "2026-12-24T17:45:39.053Z",
+      "scannedAt": "2026-12-24T23:27:56.117Z",
       "isNew": true
     },
     {
@@ -1802,7 +1814,7 @@
       ],
       "status": "New",
       "scannedAt": "2026-12-24T17:45:39.053Z",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "job-qby5p6",
@@ -1849,7 +1861,7 @@
       ],
       "status": "New",
       "scannedAt": "2026-12-24T17:45:39.053Z",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "job-ib7j1e",
@@ -2001,45 +2013,51 @@
       "specialty": "Design Systems",
       "company": "Headway",
       "companyDomain": "headway.co",
-      "industry": "Healthtech / Marketplace",
+      "industry": "Marketplace / Healthcare SaaS",
       "location": "Remote (U.S.)",
       "postedAt": "2026-12-23",
       "fitScore": 8,
       "fitTier": "Good Fit",
-      "fitExplanation": "Strong fit for Michael's visual craft, typography/hierarchy rigor, and experience scaling Figma design systems (Infragistics). Headway is Series D and remote. Slightly lower score than Care Partnerships due to React/Tailwind component-building expectations.",
+      "fitExplanation": "Strong fit for Michael's visual systems foundation and design system leadership (having cut design-to-dev cycles from 2 weeks to 2-3 days at Infragistics). Slight deduction only because the role emphasizes hands-on React/Tailwind component building.",
       "source": "Ashby",
       "applyUrl": "N/A",
       "isOffLinkedIn": true,
-      "jobDescription": "Summary: Staff-level Design Systems designer partnering with product designers and Web Platforms engineers to evolve Helix, Headway's design system powering both its consumer marketplace and B2B SaaS EHR.\n\nCore Responsibilities:\n- Design flexible, scalable components and establish high standards for typography, spacing, color, states, and information density.\n- Define token structures, component APIs, and clear pattern documentation to unblock product teams.\n- Partner with product designers to distinguish one-off requests from systemic gaps.\n- Prototype and build simpler components using AI tools and front-end code.\n\nRequirements:\n- 8+ years designing digital products, including 2+ years on a multi-team design system.\n- Deep visual craft and systems thinking.\n- Familiarity with React and Tailwind and comfort building or prototyping in code.",
-      "salary": "$212k - $265k",
+      "salary": "$212K - $265K",
+      "jobDescription": "Headway is seeking a Staff Product Designer to scale Helix, its design system powering both its consumer therapist marketplace and its B2B SaaS EHR for providers.\n\nCore Responsibilities:\n- Design flexible, scalable Figma library components with wired variants, properties, and design tokens.\n- Hold a high bar for typography, spacing, color, interaction states, and information density.\n- Partner with Web Platforms and product designers to document patterns and unblock multi-team delivery.\n- Contribute to simpler front-end components and work within an AI-first design workflow.\n\nRequirements:\n- 8+ years of digital product design experience, including 2+ years leading a multi-team design system.\n- Deep visual craft, systems thinking, and technical understanding of component APIs and tokens.\n- Comfort working with React and Tailwind alongside Figma.",
       "keywords": [
         {
           "keyword": "Design Systems",
           "inProfile": true,
           "relevance": "required",
-          "note": "Established Figma component library reducing dev cycles from 2 weeks to 2-3 days"
+          "note": "Established Figma component library at Infragistics"
         },
         {
           "keyword": "Visual Craft",
           "inProfile": true,
           "relevance": "required",
-          "note": "Foundation in graphic design and visual systems"
+          "note": "Trained in graphic design & visual systems"
         },
         {
-          "keyword": "SaaS & Marketplace",
+          "keyword": "Figma",
+          "inProfile": true,
+          "relevance": "required",
+          "note": "Primary design tool"
+        },
+        {
+          "keyword": "B2B SaaS",
           "inProfile": true,
           "relevance": "preferred",
-          "note": "Deep B2B SaaS and marketplace background"
+          "note": "Supports EHR SaaS + marketplace"
         },
         {
-          "keyword": "React & Tailwind",
-          "inProfile": false,
+          "keyword": "Accessibility",
+          "inProfile": true,
           "relevance": "preferred",
-          "note": "Uses Cursor for prototyping, though React/Tailwind coding is not highlighted"
+          "note": "Listed in candidate's design practice"
         }
       ],
       "status": "New",
-      "scannedAt": "2026-12-24T17:45:39.053Z",
+      "scannedAt": "2026-12-24T23:27:56.117Z",
       "isNew": true
     },
     {
@@ -2090,49 +2108,49 @@
     {
       "id": "job-w7rp8l",
       "title": "Senior Product Designer",
+      "specialty": "UX Patterns",
       "company": "Hi Rasmus",
       "companyDomain": "hirasmus.com",
-      "industry": "B2B SaaS / Clinical Tech",
+      "industry": "B2B SaaS",
       "location": "Remote (U.S.)",
       "postedAt": "2026-12-21",
       "fitScore": 8,
       "fitTier": "Good Fit",
-      "fitExplanation": "Strong B2B SaaS systems-level design role owning UX and interaction patterns on top of a design system for high-stakes clinical/billing workflows. Remote in the U.S. at a growth-stage ($50M Series C) company.",
-      "source": "Remote Source / Remote Rocketship",
+      "fitExplanation": "Very strong alignment with Michael's B2B SaaS, high-stakes workflow, and systems-level UX background. Hi Rasmus serves 1,000+ organizations and raised $50M in growth equity from Updata Partners; the role focuses on complex clinical/billing/compliance workflows.",
+      "source": "Updata Partners Job Board",
       "applyUrl": "N/A",
       "isOffLinkedIn": true,
-      "jobDescription": "Hi Rasmus is a clinical technology SaaS platform used by over 1,000 autism care organizations across all 50 U.S. states. As Senior Product Designer, UX Patterns, you will own end-to-end design for one to two product teams and define cross-product UX and interaction patterns.\n\nCore Responsibilities:\n• Own end-to-end product design for 1–2 product teams in a high-stakes environment where documentation accuracy impacts billing and compliance.\n• Define the UX and interaction patterns that sit on top of the company's design system.\n• Report to the Chief Product Officer and collaborate closely with the Lead Product Designer, PMs, and frontend engineers.\n• Work with flexible US hours with some morning overlap for European engineering/product partners.\n\nRequirements:\n• Senior-level experience designing complex B2B SaaS workflows and systems-level UX patterns.\n• Strong design system thinking and interaction design craft.\n• Ability to operate autonomously and partner closely with product and engineering leadership.",
-      "specialty": "UX Patterns",
-      "salary": "$150k - $170k",
+      "salary": "$150K - $170K",
+      "jobDescription": "Hi Rasmus is a clinical operations B2B SaaS platform serving over 1,000 behavioral health organizations globally. Reporting to the CPO, this role owns end-to-end UX and interaction patterns for one to two product teams where accuracy has direct billing and compliance impact.\n\nCore Responsibilities:\n- Own end-to-end product design for complex clinical, scheduling, authorization, and documentation workflows.\n- Define cohesive UX and interaction patterns that scale across the entire platform.\n- Collaborate closely with U.S. and Denmark-based product and engineering teams (East Coast-friendly morning overlap).\n- Conduct user research with clinicians and clinic staff to reduce friction in high-interruption environments.\n\nRequirements:\n- Senior-to-Principal level experience designing complex, workflow-heavy B2B SaaS products.\n- Strong systems thinking, interaction design craft, and ability to work autonomously.\n- Availability for morning overlap with European engineering/product partners.",
       "keywords": [
         {
           "keyword": "B2B SaaS",
           "inProfile": true,
           "relevance": "required",
-          "note": "10+ years designing complex B2B SaaS products."
+          "note": "10+ years in complex B2B SaaS"
         },
         {
-          "keyword": "Design Systems & UX Patterns",
+          "keyword": "Complex Workflows",
           "inProfile": true,
           "relevance": "required",
-          "note": "Established scalable Figma design system at Infragistics, cutting dev cycles to 2-3 days."
+          "note": "Billing, compliance, and transactional workflows at Tackle"
         },
         {
-          "keyword": "Billing & Compliance Workflows",
-          "inProfile": true,
-          "relevance": "preferred",
-          "note": "Experience with high-stakes payment reconciliation and contract workflows at Tackle.io."
-        },
-        {
-          "keyword": "Cross-Functional Leadership",
+          "keyword": "User Research",
           "inProfile": true,
           "relevance": "required",
-          "note": "Partnered with CEO, engineering leads, and PMs to drive UX strategy."
+          "note": "Conducted research with 10+ enterprise companies"
+        },
+        {
+          "keyword": "Systems Thinking",
+          "inProfile": true,
+          "relevance": "required",
+          "note": "Cross-platform UX patterns and architecture"
         }
       ],
       "status": "New",
-      "scannedAt": "2026-12-23T23:44:21.479Z",
-      "isNew": false
+      "scannedAt": "2026-12-24T23:27:56.117Z",
+      "isNew": true
     },
     {
       "id": "job-hwe8mm",
@@ -2140,45 +2158,45 @@
       "specialty": "Patient Growth",
       "company": "Headway",
       "companyDomain": "headway.co",
-      "industry": "Healthtech / Marketplace",
+      "industry": "Marketplace / Healthcare SaaS",
       "location": "Remote (U.S.)",
       "postedAt": "2026-12-23",
       "fitScore": 7,
       "fitTier": "Good Fit",
-      "fitExplanation": "Good alignment with Michael's onboarding conversion wins (16% to 71%) and AI prototyping skills, at a Series D remote company. Slightly less aligned than B2B/workflow-heavy roles due to focus on SEO surfaces and top-of-funnel marketing/landing pages.",
+      "fitExplanation": "Good fit leveraging Michael's proven conversion and self-serve onboarding wins (16% to 71% sign-up conversion at Infragistics) and AI prototyping tools, though the focus is more consumer/growth-oriented than B2B enterprise workflows.",
       "source": "Ashby",
       "applyUrl": "N/A",
       "isOffLinkedIn": true,
-      "jobDescription": "Summary: Own the patient acquisition front door at Headway, including homepage, landing pages, search and intake entry points, and SEO surfaces.\n\nCore Responsibilities:\n- Work in a cross-functional growth pod with product, engineering, data, research, and marketing to run high-velocity experiments.\n- Measure conversion impact and iterate on intake and search entry flows.\n- Build reusable patterns within the Helix design system.\n- Use AI tools like Claude and Cursor to prototype and iterate directly in code.\n\nRequirements:\n- 5+ years of product design experience with a track record of driving measurable growth and conversion outcomes.\n- Experience with experimentation, intake/onboarding flows, and SEO or web acquisition surfaces.\n- Proficiency with Figma and AI-assisted prototyping.",
-      "salary": "$180k - $225k",
+      "salary": "$180K - $225K",
+      "jobDescription": "Headway's Patient Growth team owns the initial patient journey, from homepage and SEO landing pages through search and intake. You will work in an autonomous cross-functional pod focused on experimentation and acquisition.\n\nCore Responsibilities:\n- Design and test homepage, landing pages, and entry points for organic and paid traffic.\n- Run end-to-end growth experiments with PM, data, and marketing partners.\n- Build reusable growth patterns on top of the Helix design system.\n- Prototype and iterate rapidly using AI tools such as Claude and Cursor.\n\nRequirements:\n- 5+ years of product design experience with shipped conversion or acquisition case studies.\n- Fluency in A/B experimentation, production-quality UI craft, and AI-assisted prototyping.\n- Marketplace or healthcare experience is a plus.",
       "keywords": [
         {
-          "keyword": "Onboarding & Conversion",
+          "keyword": "Self-Serve Onboarding",
           "inProfile": true,
           "relevance": "required",
-          "note": "Increased user sign-up conversion from 16% to 71%"
+          "note": "Increased sign-up conversion from 16% to 71%"
         },
         {
-          "keyword": "Experimentation",
+          "keyword": "Prototyping",
           "inProfile": true,
           "relevance": "required",
-          "note": "Data-driven iteration using Amplitude and Pendo"
+          "note": "Rapid prototyping with Figma Make and Cursor"
         },
         {
-          "keyword": "AI Prototyping",
+          "keyword": "Design Systems",
           "inProfile": true,
           "relevance": "preferred",
-          "note": "Uses Cursor and Figma Make"
+          "note": "Experience contributing to and scaling design systems"
         },
         {
-          "keyword": "SEO Surfaces",
-          "inProfile": false,
+          "keyword": "Marketplace",
+          "inProfile": true,
           "relevance": "preferred",
-          "note": "Background is primarily product workflows rather than SEO"
+          "note": "Deep marketplace background at Tackle.io"
         }
       ],
       "status": "New",
-      "scannedAt": "2026-12-24T17:45:39.053Z",
+      "scannedAt": "2026-12-24T23:27:56.117Z",
       "isNew": true
     },
     {
@@ -2188,44 +2206,44 @@
       "company": "Babylist",
       "companyDomain": "babylist.com",
       "industry": "Marketplace / E-Commerce",
-      "location": "Remote (U.S. & Canada)",
-      "postedAt": "2026-12-22",
+      "location": "Remote (U.S.)",
+      "postedAt": "2026-12-24",
       "fitScore": 7,
       "fitTier": "Good Fit",
-      "fitExplanation": "Staff-level remote role at a late-stage marketplace matching Michael's systems thinking, full-funnel conversion focus, and AI-native prototyping. Rated Good Fit rather than Strong Fit as it is B2C retail e-commerce rather than B2B SaaS.",
+      "fitExplanation": "Good Staff-level Remote US opportunity at a Series C marketplace ($400M+ valuation). Aligns with Michael's visual craft, research, and AI-enabled prototyping strengths, though it is B2C e-commerce rather than B2B SaaS.",
       "source": "Greenhouse",
       "applyUrl": "N/A",
       "isOffLinkedIn": true,
-      "jobDescription": "Summary: Spearhead the end-to-end design vision and strategy for Babylist's e-commerce shopping experience across web and native mobile, from discovery and merchandising through cart and checkout.\n\nCore Responsibilities:\n- Define the 12-18 month product design vision for e-commerce and align cross-functional partners around step-function improvements.\n- Run generative and evaluative research and translate qualitative and quantitative insights into product decisions.\n- Leverage AI-native workflows, rapid prototyping, and front-end code contributions to ship experiences.\n- Mentor designers and contribute to reusable design system components.\n\nRequirements:\n- 10+ years of product design experience with a portfolio of shipped web and mobile commerce/marketplace work.\n- Deep fluency in full-funnel e-commerce patterns, systems thinking, and design systems.\n- Strong strategic communication and mentorship skills.",
-      "salary": "$206k - $257k",
+      "salary": "$206K - $257K",
+      "jobDescription": "Babylist is a Series C universal registry and e-commerce marketplace for growing families. The Staff Product Designer, E-Commerce is the primary design owner for the end-to-end shopping experience across web and native mobile.\n\nCore Responsibilities:\n- Own the end-to-end shopping journey, partnering with merchandising, brand, and content teams.\n- Design agentic commerce experiences where AI assists parents in finding, comparing, and buying products.\n- Plan and execute generative and evaluative user research to guide product strategy.\n- Rapidly build working prototypes and contribute to production-quality front-end polish.\n\nRequirements:\n- Staff-level product design experience with strong e-commerce or marketplace pattern fluency.\n- Hands-on user research, product strategy, and AI-native prototyping skills.\n- High bar for visual craft and cross-functional leadership.",
       "keywords": [
         {
-          "keyword": "Systems Thinking",
+          "keyword": "Marketplace",
           "inProfile": true,
           "relevance": "required",
-          "note": "Strong systems thinking across complex multi-surface platforms"
+          "note": "Deep marketplace workflow experience"
         },
         {
-          "keyword": "User Research & Strategy",
+          "keyword": "User Research",
           "inProfile": true,
           "relevance": "required",
-          "note": "Conducted user research and drove UX strategy with leadership"
+          "note": "Led generative and evaluative research at Infragistics"
         },
         {
-          "keyword": "Mentorship",
+          "keyword": "Visual Craft",
           "inProfile": true,
-          "relevance": "preferred",
-          "note": "Managed and mentored a team of 3 designers at Infragistics"
+          "relevance": "required",
+          "note": "Graphic design and visual systems background"
         },
         {
-          "keyword": "B2C E-Commerce",
-          "inProfile": false,
+          "keyword": "Rapid Prototyping",
+          "inProfile": true,
           "relevance": "required",
-          "note": "Primary background is B2B SaaS and cloud marketplaces rather than retail e-commerce"
+          "note": "AI-enabled prototyping with Cursor and Figma Make"
         }
       ],
       "status": "New",
-      "scannedAt": "2026-12-24T17:45:39.053Z",
+      "scannedAt": "2026-12-24T23:27:56.117Z",
       "isNew": true
     },
     {
@@ -2268,7 +2286,60 @@
       "status": "New",
       "scannedAt": "2026-12-23T23:44:21.479Z",
       "isNew": false
+    },
+    {
+      "id": "job-j2q1fv",
+      "title": "Staff Product Designer",
+      "specialty": "AI Experience",
+      "company": "StackAdapt",
+      "companyDomain": "stackadapt.com",
+      "industry": "B2B SaaS / Enterprise Software",
+      "location": "Remote (U.S.)",
+      "postedAt": "2026-12-21",
+      "fitScore": 9,
+      "fitTier": "Strong Fit",
+      "fitExplanation": "Strong Staff-level fit on a complex, data-rich B2B SaaS platform ($2.5B valuation). Michael's experience turning dense enterprise data and multi-step workflows into clear, trustworthy interfaces aligns directly with StackAdapt's AI experience team.",
+      "source": "Greenhouse",
+      "applyUrl": "N/A",
+      "isOffLinkedIn": true,
+      "salary": "$156K - $214.5K",
+      "jobDescription": "StackAdapt is a programmatic advertising B2B SaaS platform powered by automated optimization. As a Staff Product Designer on the AI experience team (Ivy), you will lead end-to-end design strategy for AI-driven workflows across complex, data-heavy marketing systems.\n\nCore Responsibilities:\n- Drive end-to-end design strategy for generative UI and AI-powered workflows across the platform.\n- Establish trust patterns for AI features, including reasoning transparency, confidence signaling, and error recovery.\n- Lead complex, cross-team initiatives from problem framing through launch in partnership with Product, Engineering, and Research.\n- Build shared frameworks and patterns while mentoring designers to elevate platform-wide quality.\n\nRequirements:\n- Extensive experience designing complex, data-rich enterprise or B2B SaaS products.\n- Experience designing AI-powered interfaces and fluency with AI prototyping tools (e.g., Cursor, Claude Code).\n- Strong mastery of interaction design, information architecture, and systems thinking.",
+      "keywords": [
+        {
+          "keyword": "B2B SaaS",
+          "inProfile": true,
+          "relevance": "required",
+          "note": "10+ years designing data-heavy B2B SaaS"
+        },
+        {
+          "keyword": "Systems Thinking",
+          "inProfile": true,
+          "relevance": "required",
+          "note": "Core strength across complex transactional workflows"
+        },
+        {
+          "keyword": "Information Architecture",
+          "inProfile": true,
+          "relevance": "required",
+          "note": "Core design practice skill"
+        },
+        {
+          "keyword": "Cursor",
+          "inProfile": true,
+          "relevance": "preferred",
+          "note": "Uses Cursor and Figma Make for rapid prototyping"
+        },
+        {
+          "keyword": "Mentorship",
+          "inProfile": true,
+          "relevance": "preferred",
+          "note": "Managed and mentored 3 designers at Infragistics"
+        }
+      ],
+      "status": "New",
+      "scannedAt": "2026-12-24T23:27:56.117Z",
+      "isNew": true
     }
   ],
-  "scannedAt": "2026-12-24T17:46:30.992Z"
+  "scannedAt": "2026-12-24T23:28:51.323Z"
 }
