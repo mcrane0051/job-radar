@@ -91,7 +91,7 @@
       ],
       "status": "New",
       "scannedAt": "2026-12-24T23:27:56.117Z",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "job-4ctfml",
@@ -184,58 +184,6 @@
       ],
       "status": "New",
       "scannedAt": "2026-12-12T04:12:30.350Z",
-      "isNew": false
-    },
-    {
-      "id": "job-3w9l99",
-      "title": "Senior Product Designer",
-      "company": "Buildertrend",
-      "companyDomain": "buildertrend.com",
-      "industry": "B2B SaaS",
-      "location": "Remote (United States)",
-      "postedAt": "2026-12-08",
-      "fitScore": 8,
-      "fitTier": "Good Fit",
-      "fitExplanation": "Solid B2B SaaS fit involving complex, connected operational and financial workflows (invoicing, job costing, procurement, change orders) and AI-driven states. Mature PE-backed company, fully remote in the US.",
-      "source": "Remote Rocketship",
-      "applyUrl": "N/A",
-      "isOffLinkedIn": true,
-      "jobDescription": "Design core operational and financial workflows for Buildertrend's cloud-based construction management platform, helping field crews and office teams coordinate complex projects.\n\nCore Responsibilities:\n- Own end-to-end design for connected B2B workflows spanning discovery, problem framing, delivery, and iteration.\n- Lead design in ambiguous problem spaces and co-own target metrics with Product and Engineering.\n- Design system-aware interactions across field and office surfaces, including AI-driven states such as uncertainty, error recovery, and human-in-the-loop oversight.\n- Select appropriate research methods combining customer evidence, behavioral analytics, and field insights.\n- Mentor other Product Designers through critiques and reviews while contributing to the design system.\n\nRequirements:\n- 6+ years of digital product design experience with a strong portfolio.\n- 3+ years of B2B SaaS experience designing connected, data-heavy workflows.\n- Hands-on user research experience and critical judgment in AI-assisted prototyping.",
-      "salary": "$135k - $165k",
-      "keywords": [
-        {
-          "keyword": "B2B SaaS",
-          "inProfile": true,
-          "relevance": "required",
-          "note": "10+ years of B2B SaaS product design"
-        },
-        {
-          "keyword": "Complex Workflows",
-          "inProfile": true,
-          "relevance": "required",
-          "note": "Invoicing, procurement, and operational workflow expertise"
-        },
-        {
-          "keyword": "AI-Assisted Design",
-          "inProfile": true,
-          "relevance": "preferred",
-          "note": "Uses AI tools for prototyping and workflow acceleration"
-        },
-        {
-          "keyword": "Mentorship",
-          "inProfile": true,
-          "relevance": "preferred",
-          "note": "Managed and mentored a team of 3 designers at Infragistics"
-        },
-        {
-          "keyword": "Design Systems",
-          "inProfile": true,
-          "relevance": "required",
-          "note": "Strong systems-thinking and component library experience"
-        }
-      ],
-      "status": "New",
-      "scannedAt": "2026-12-11T04:24:24.292Z",
       "isNew": false
     },
     {
@@ -1724,50 +1672,62 @@
       "title": "Senior Product Designer",
       "company": "Supabase",
       "companyDomain": "supabase.com",
-      "industry": "Developer Tools",
-      "location": "Remote (Global / U.S.)",
-      "postedAt": "2026-12-21",
+      "industry": "Developer Tools / Cloud Infrastructure",
+      "location": "Remote",
+      "postedAt": "2026-12-22",
       "fitScore": 9,
       "fitTier": "Strong Fit",
-      "fitExplanation": "Strong alignment with Michael's 10+ years of complex B2B SaaS and technical systems experience. Supabase is a Series F developer platform where the role focuses on ambiguous discovery, rapid prototyping with Figma/code/AI tools, and unifying experiences across dashboards, CLI, and docs.",
+      "fitExplanation": "Strong alignment with Michael's B2B SaaS, technical product, and 0-to-1 discovery experience. Supabase is a Series F ($11B valuation) fully remote developer platform seeking a senior IC to frame ambiguous problems, prototype rapidly in Figma, code, or AI tools, and collaborate closely with PMs and engineers across Studio, CLI, and MCP.",
       "source": "Ashby",
       "applyUrl": "N/A",
       "isOffLinkedIn": true,
-      "jobDescription": "Supabase is a Postgres-based cloud development platform providing database, auth, storage, edge functions, and vector search tools. This senior IC role focuses on product discovery and shaping how both experienced developers and AI builders interact with the platform.\n\nCore Responsibilities:\n- Lead product discovery with PMs and engineers through user research, problem framing, and prioritization.\n- Rapidly prototype concepts in Figma, code, or AI tools to align stakeholders and validate with users.\n- Design cohesive end-to-end workflows across Supabase Studio, CLI, MCP, and documentation.\n- Partner closely with design engineers from project inception and contribute to the shared design system.\n- Mentor peers through critique and clear written async communication.\n\nRequirements:\n- Proven track record shipping senior-level product design for developer tools, cloud infrastructure, or technical B2B products.\n- Ability to bring structure to ambiguous problems without detailed briefs.\n- Fluency in Figma and building interactive prototypes with code or AI tools.\n- High craft bar and strong async written communication skills.",
+      "jobDescription": "Supabase is hiring a Senior Product Designer to shape how experienced developers and AI builders use its Postgres development platform across the Studio dashboard, CLI, MCP, and documentation.\n\nCore Responsibilities:\n- Lead product discovery on ambiguous problems by defining them with product managers and engineers, conducting user research, and deciding what to build\n- Prototype ideas rapidly in Figma, code, or AI tools to align teams and validate with users\n- Design cohesive end-to-end experiences across Supabase Studio, CLI, MCP, and docs\n- Design workflows for both traditional developers and AI coding agents acting on a user's behalf\n- Partner closely with design engineers from project inception and contribute to the design system\n- Raise team craft through critique, async written documentation, and mentoring designers\n\nRequirements:\n- Proven experience shipping senior-level product design work for developer tools, cloud infrastructure, or complex technical products\n- Ability to turn loosely defined problems into clear product direction without a detailed brief\n- Fluency in Figma and ability to build working prototypes using code or AI tools\n- Strong async written communication skills for collaborating across global time zones",
       "keywords": [
-        {
-          "keyword": "B2B SaaS",
-          "inProfile": true,
-          "relevance": "required",
-          "note": "10+ years in complex B2B SaaS"
-        },
         {
           "keyword": "Developer Tools",
           "inProfile": true,
           "relevance": "required",
-          "note": "Platform & developer-adjacent tooling at Tackle.io"
+          "note": "Listed in candidate's core industries"
         },
         {
-          "keyword": "User Research",
+          "keyword": "Cloud Infrastructure",
           "inProfile": true,
           "relevance": "required",
-          "note": "Led user research & discovery across Tackle and Infragistics"
+          "note": "Multi-cloud platform experience at Tackle.io"
         },
         {
-          "keyword": "Rapid Prototyping",
+          "keyword": "0-to-1 Discovery",
           "inProfile": true,
           "relevance": "required",
-          "note": "Uses Figma, Figma Make, and Cursor for prototyping"
+          "note": "Extensive 0-to-1 discovery and problem framing background"
+        },
+        {
+          "keyword": "Figma",
+          "inProfile": true,
+          "relevance": "required",
+          "note": "Core design tool"
+        },
+        {
+          "keyword": "AI Prototyping",
+          "inProfile": true,
+          "relevance": "required",
+          "note": "Uses Figma Make and Cursor for rapid prototyping"
         },
         {
           "keyword": "Design Systems",
           "inProfile": true,
           "relevance": "preferred",
-          "note": "Built and scaled Figma design systems"
+          "note": "Built scalable Figma component libraries at Infragistics"
+        },
+        {
+          "keyword": "Mentoring",
+          "inProfile": true,
+          "relevance": "preferred",
+          "note": "Managed and mentored a team of 3 designers"
         }
       ],
       "status": "New",
-      "scannedAt": "2026-12-24T23:27:56.117Z",
+      "scannedAt": "2026-12-25T17:46:46.650Z",
       "isNew": true
     },
     {
@@ -2013,51 +1973,45 @@
       "specialty": "Design Systems",
       "company": "Headway",
       "companyDomain": "headway.co",
-      "industry": "Marketplace / Healthcare SaaS",
-      "location": "Remote (U.S.)",
+      "industry": "HealthTech / Marketplace",
+      "location": "Remote",
       "postedAt": "2026-12-23",
       "fitScore": 8,
       "fitTier": "Good Fit",
-      "fitExplanation": "Strong fit for Michael's visual systems foundation and design system leadership (having cut design-to-dev cycles from 2 weeks to 2-3 days at Infragistics). Slight deduction only because the role emphasizes hands-on React/Tailwind component building.",
+      "fitExplanation": "Strong Staff-level remote opportunity at a Series D company ($2.3B valuation). Rebuilding the Helix design system across both a consumer marketplace and a B2B SaaS EHR aligns well with Michael's systems thinking, visual craft background, and design system work at Infragistics.",
       "source": "Ashby",
       "applyUrl": "N/A",
       "isOffLinkedIn": true,
-      "salary": "$212K - $265K",
-      "jobDescription": "Headway is seeking a Staff Product Designer to scale Helix, its design system powering both its consumer therapist marketplace and its B2B SaaS EHR for providers.\n\nCore Responsibilities:\n- Design flexible, scalable Figma library components with wired variants, properties, and design tokens.\n- Hold a high bar for typography, spacing, color, interaction states, and information density.\n- Partner with Web Platforms and product designers to document patterns and unblock multi-team delivery.\n- Contribute to simpler front-end components and work within an AI-first design workflow.\n\nRequirements:\n- 8+ years of digital product design experience, including 2+ years leading a multi-team design system.\n- Deep visual craft, systems thinking, and technical understanding of component APIs and tokens.\n- Comfort working with React and Tailwind alongside Figma.",
+      "jobDescription": "Headway is hiring a Staff Product Designer to lead and evolve Helix, the design system powering both its consumer therapist marketplace and its B2B SaaS EHR product for clinicians.\n\nCore Responsibilities:\n- Rebuild and scale the Helix design system across consumer apps, brand moments, and B2B SaaS workflows\n- Design scalable components, design tokens, documentation, and accessible UI patterns\n- Partner across a large product organization to raise the bar for visual and interaction craft\n- Leverage AI-first design workflows to accelerate system adoption and prototyping\n\nRequirements:\n- Senior/Staff-level experience architecting and scaling design systems across multiple platforms\n- Strong visual systems foundation, accessibility knowledge, and component-library expertise\n- Proven ability to partner with engineering and product teams to drive system-wide adoption",
+      "salary": "$212k - $265k",
       "keywords": [
         {
           "keyword": "Design Systems",
           "inProfile": true,
           "relevance": "required",
-          "note": "Established Figma component library at Infragistics"
+          "note": "Established Figma component library reducing dev cycles from 2 weeks to 2-3 days"
         },
         {
           "keyword": "Visual Craft",
           "inProfile": true,
           "relevance": "required",
-          "note": "Trained in graphic design & visual systems"
+          "note": "Trained in visual systems and graphic design"
         },
         {
-          "keyword": "Figma",
+          "keyword": "Accessibility",
           "inProfile": true,
           "relevance": "required",
-          "note": "Primary design tool"
+          "note": "Core design practice skill in profile"
         },
         {
           "keyword": "B2B SaaS",
           "inProfile": true,
           "relevance": "preferred",
-          "note": "Supports EHR SaaS + marketplace"
-        },
-        {
-          "keyword": "Accessibility",
-          "inProfile": true,
-          "relevance": "preferred",
-          "note": "Listed in candidate's design practice"
+          "note": "10+ years of B2B SaaS product design"
         }
       ],
       "status": "New",
-      "scannedAt": "2026-12-24T23:27:56.117Z",
+      "scannedAt": "2026-12-25T17:46:46.650Z",
       "isNew": true
     },
     {
@@ -2150,7 +2104,7 @@
       ],
       "status": "New",
       "scannedAt": "2026-12-24T23:27:56.117Z",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "job-hwe8mm",
@@ -2158,45 +2112,45 @@
       "specialty": "Patient Growth",
       "company": "Headway",
       "companyDomain": "headway.co",
-      "industry": "Marketplace / Healthcare SaaS",
-      "location": "Remote (U.S.)",
+      "industry": "HealthTech / Marketplace",
+      "location": "Remote",
       "postedAt": "2026-12-23",
       "fitScore": 7,
       "fitTier": "Good Fit",
-      "fitExplanation": "Good fit leveraging Michael's proven conversion and self-serve onboarding wins (16% to 71% sign-up conversion at Infragistics) and AI prototyping tools, though the focus is more consumer/growth-oriented than B2B enterprise workflows.",
+      "fitExplanation": "Remote Senior role at a Series D marketplace ($2.3B valuation). Michael's proven onboarding and conversion impact (16% to 71% sign-up conversion at Infragistics) and Cursor fluency fit well, though the focus on consumer acquisition and SEO surfaces is slightly less complex than his core B2B SaaS specialty.",
       "source": "Ashby",
       "applyUrl": "N/A",
       "isOffLinkedIn": true,
-      "salary": "$180K - $225K",
-      "jobDescription": "Headway's Patient Growth team owns the initial patient journey, from homepage and SEO landing pages through search and intake. You will work in an autonomous cross-functional pod focused on experimentation and acquisition.\n\nCore Responsibilities:\n- Design and test homepage, landing pages, and entry points for organic and paid traffic.\n- Run end-to-end growth experiments with PM, data, and marketing partners.\n- Build reusable growth patterns on top of the Helix design system.\n- Prototype and iterate rapidly using AI tools such as Claude and Cursor.\n\nRequirements:\n- 5+ years of product design experience with shipped conversion or acquisition case studies.\n- Fluency in A/B experimentation, production-quality UI craft, and AI-assisted prototyping.\n- Marketplace or healthcare experience is a plus.",
+      "jobDescription": "Headway is hiring a Senior Product Designer on its Patient Growth team to own the front door of the patient journey across homepage, landing pages, search intake entry points, and SEO surfaces.\n\nCore Responsibilities:\n- Design and run conversion experiments across homepage, landing pages, and acquisition funnels with PM, data, and marketing partners\n- Design scalable acquisition and SEO surfaces such as location and condition pages\n- Build reusable growth patterns in the Helix design system to accelerate experimentation\n- Prototype and iterate directly in code using AI tools such as Claude and Cursor\n\nRequirements:\n- 5+ years of product design experience with shipped conversion or acquisition work backed by metrics\n- Experience running multi-variant experiments with product and data teams\n- High visual craft and proficiency prototyping with AI tools",
+      "salary": "$180k - $225k",
       "keywords": [
         {
-          "keyword": "Self-Serve Onboarding",
+          "keyword": "Onboarding & Conversion",
           "inProfile": true,
           "relevance": "required",
-          "note": "Increased sign-up conversion from 16% to 71%"
-        },
-        {
-          "keyword": "Prototyping",
-          "inProfile": true,
-          "relevance": "required",
-          "note": "Rapid prototyping with Figma Make and Cursor"
+          "note": "Increased user sign-up conversion from 16% to 71% at Infragistics"
         },
         {
           "keyword": "Design Systems",
           "inProfile": true,
           "relevance": "preferred",
-          "note": "Experience contributing to and scaling design systems"
+          "note": "Built scalable component libraries"
         },
         {
-          "keyword": "Marketplace",
+          "keyword": "Cursor / AI Tools",
+          "inProfile": true,
+          "relevance": "required",
+          "note": "Uses Cursor and Figma Make"
+        },
+        {
+          "keyword": "User Research",
           "inProfile": true,
           "relevance": "preferred",
-          "note": "Deep marketplace background at Tackle.io"
+          "note": "Conducted research and usability testing across 10+ companies"
         }
       ],
       "status": "New",
-      "scannedAt": "2026-12-24T23:27:56.117Z",
+      "scannedAt": "2026-12-25T17:46:46.650Z",
       "isNew": true
     },
     {
@@ -2244,7 +2198,7 @@
       ],
       "status": "New",
       "scannedAt": "2026-12-24T23:27:56.117Z",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "job-6vic60",
@@ -2338,8 +2292,54 @@
       ],
       "status": "New",
       "scannedAt": "2026-12-24T23:27:56.117Z",
+      "isNew": false
+    },
+    {
+      "id": "job-jqkdgh",
+      "title": "Senior Product Designer",
+      "company": "Point Digital Finance",
+      "companyDomain": "point.com",
+      "industry": "FinTech",
+      "location": "Remote",
+      "postedAt": "2026-12-22",
+      "fitScore": 8,
+      "fitTier": "Good Fit",
+      "fitExplanation": "Solid remote FinTech role at a Series C company backed by Andreessen Horowitz and Ribbit Capital. Owning high-stakes home-equity financial workflows from application to exit aligns closely with Michael's expertise in trustworthy transactional and financial interfaces.",
+      "source": "Greenhouse",
+      "applyUrl": "N/A",
+      "isOffLinkedIn": true,
+      "jobDescription": "Point Digital Finance is looking for a Senior Product Designer to own homeowner application-to-exit digital experiences on its home-equity investment platform.\n\nCore Responsibilities:\n- Lead end-to-end product design across complex homeowner financial journeys from application through servicing and exit\n- Translate dense financial concepts and multi-step workflows into clear, trustworthy user experiences\n- Partner closely with product managers and engineers to define requirements, prototype, and ship high-impact features\n\nRequirements:\n- 4+ years of product design experience with a portfolio demonstrating end-to-end ownership\n- Experience simplifying complex, high-stakes workflows in fintech or regulated industries\n- Strong interaction design, information architecture, and prototyping skills",
+      "salary": "$150k - $196k",
+      "keywords": [
+        {
+          "keyword": "FinTech",
+          "inProfile": true,
+          "relevance": "required",
+          "note": "FinTech-adjacent payment reconciliation and transaction experience"
+        },
+        {
+          "keyword": "Transactional Workflows",
+          "inProfile": true,
+          "relevance": "required",
+          "note": "Redesigned core transaction flows at Tackle.io"
+        },
+        {
+          "keyword": "Information Architecture",
+          "inProfile": true,
+          "relevance": "required",
+          "note": "Listed in candidate's design practice"
+        },
+        {
+          "keyword": "End-to-End Ownership",
+          "inProfile": true,
+          "relevance": "required",
+          "note": "Operates across full design lifecycle"
+        }
+      ],
+      "status": "New",
+      "scannedAt": "2026-12-25T17:46:46.650Z",
       "isNew": true
     }
   ],
-  "scannedAt": "2026-12-24T23:28:51.323Z"
+  "scannedAt": "2026-12-25T17:47:33.443Z"
 }
