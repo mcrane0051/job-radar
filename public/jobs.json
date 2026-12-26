@@ -1484,7 +1484,7 @@
       ],
       "status": "New",
       "scannedAt": "2026-12-26T16:52:14.866Z",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "job-dtik4v",
@@ -1535,49 +1535,43 @@
     {
       "id": "job-qby5p6",
       "title": "Senior Product Designer",
-      "specialty": "Fan Supply",
       "company": "StubHub",
       "companyDomain": "stubhub.com",
-      "industry": "Marketplace / E-Commerce",
+      "industry": "Marketplace",
       "location": "Hybrid - New York, NY",
-      "postedAt": "2026-12-21",
+      "postedAt": "2026-12-23",
       "fitScore": 7,
       "fitTier": "Good Fit",
-      "fitExplanation": "Very strong domain alignment with seller marketplace workflows (listing, pricing, fulfillment, payouts) at a late-stage/public marketplace. Score reflects a 2-point deduction because the role is Hybrid (3 days/week in NYC) rather than Remote.",
+      "fitExplanation": "Aligns well with Michael's seller-workflow and marketplace transaction experience (listing, pricing, delivery, payouts), with deductions for Hybrid NYC (3 days/week) and consumer live-events focus rather than B2B SaaS.",
       "source": "Greenhouse",
       "applyUrl": "N/A",
-      "isOffLinkedIn": true,
-      "jobDescription": "Summary: Lead end-to-end product design for StubHub's Fan Supply team, simplifying the seller journey from listing creation and pricing through ticket delivery and payouts.\n\nCore Responsibilities:\n- Own a focused area of the seller experience across web and mobile with minimal guidance.\n- Partner with product, engineering, and data to shape roadmap strategy and turn complex seller workflows into intuitive experiences.\n- Conduct customer research and experimentation to strengthen marketplace supply health.\n- Contribute to the design system and use AI-enabled tools for prototyping.\n\nRequirements:\n- Senior-level product design experience across web and mobile, ideally in marketplaces or complex transactional workflows.\n- Strong interaction design, visual craft, and data-informed experimentation skills.\n- Ability to work hybrid (3 days in office) in New York, NY.",
+      "isOffLinkedIn": false,
+      "jobDescription": "Summary: StubHub is hiring a Senior Product Designer on the Fan Supply team in New York (Hybrid, 3 days/week in office) to lead end-to-end design for seller marketplace workflows across web and mobile.\n\nCore Responsibilities:\n- Lead end-to-end design for a focused area of the seller journey, from listing creation and pricing to ticket delivery and payouts.\n- Partner with product, engineering, and data to shape strategy and roadmap priorities.\n- Simplify complex ticketing rules, marketplace dynamics, and operational constraints into trustworthy experiences.\n- Use research, experimentation, and AI-enabled prototyping tools to iterate.\n\nRequirements:\n- 5+ years of product design experience, including 2+ years leading large-scope design projects.\n- Strong portfolio demonstrating interaction and visual craft on complex workflows with edge cases.\n- Experience designing across responsive web and native mobile (iOS/Android).",
+      "specialty": "Fan Supply",
       "salary": "$180k - $210k",
       "keywords": [
         {
-          "keyword": "Seller Marketplace Workflows",
+          "keyword": "Seller Workflows",
           "inProfile": true,
           "relevance": "required",
           "note": "Enabled 500+ enterprise sellers to onboard and transact self-serve at Tackle.io"
         },
         {
-          "keyword": "End-to-End Product Design",
+          "keyword": "Marketplace Dynamics",
           "inProfile": true,
           "relevance": "required",
-          "note": "10+ years full-lifecycle design experience"
+          "note": "Deep cloud marketplace transaction experience"
         },
         {
-          "keyword": "Design Systems",
-          "inProfile": true,
-          "relevance": "preferred",
-          "note": "Built scalable design systems in Figma"
-        },
-        {
-          "keyword": "Hybrid NYC",
+          "keyword": "Cross-Platform Design",
           "inProfile": true,
           "relevance": "required",
-          "note": "Based in Hamilton, NJ; NYC hybrid is within target locations"
+          "note": "Led web, macOS, iOS, and Android design for Slingshot"
         }
       ],
       "status": "New",
-      "scannedAt": "2026-12-24T17:45:39.053Z",
-      "isNew": false
+      "scannedAt": "2026-12-26T22:48:15.804Z",
+      "isNew": true
     },
     {
       "id": "job-ib7j1e",
@@ -1726,48 +1720,48 @@
     {
       "id": "job-gu762m",
       "title": "Staff Product Designer",
-      "specialty": "Design Systems",
       "company": "Headway",
       "companyDomain": "headway.co",
-      "industry": "HealthTech / B2B SaaS / Marketplace",
-      "location": "Remote (U.S. Only)",
-      "postedAt": "2026-12-23",
+      "industry": "HealthTech / Marketplace / B2B SaaS",
+      "location": "Remote (U.S.)",
+      "postedAt": "2026-12-24",
       "fitScore": 9,
       "fitTier": "Strong Fit",
-      "fitExplanation": "Excellent match for Michael's systems thinking, visual craft background, and experience building scalable Figma design systems (cutting dev cycles from 2 weeks to 2-3 days at Infragistics). Helix supports both a consumer marketplace and a SaaS EHR.",
-      "source": "a16z Jobs",
+      "fitExplanation": "Remote U.S. Staff-level Design Systems role powering both a two-sided marketplace and a B2B SaaS EHR. Strongly aligns with Michael's systems thinking, visual craft, Figma component architecture background, and AI-assisted prototyping.",
+      "source": "Ashby",
       "applyUrl": "N/A",
-      "isOffLinkedIn": true,
+      "isOffLinkedIn": false,
+      "jobDescription": "Summary: Headway is seeking a Staff Product Designer, Design Systems to evolve Helix, the design system enabling both its consumer therapist marketplace and its B2B SaaS EHR platform for providers.\n\nCore Responsibilities:\n- Partner across a large product organization to scale Helix and elevate visual and interaction craft.\n- Support diverse product surfaces across SaaS workflows, consumer apps, and brand moments.\n- Build design system foundations that empower product teams to leverage AI tooling (e.g., Claude Code) for prototyping and iteration.\n\nRequirements:\n- Staff-level experience architecting and scaling design systems across SaaS and multi-platform products.\n- Deep expertise in Figma, component architecture, and cross-functional adoption.\n- Experience with React-aligned design systems and AI-first prototyping workflows.",
+      "specialty": "Design Systems",
       "salary": "$212k - $265k",
-      "jobDescription": "Summary: Lead and evolve Helix, Headway's design system that powers both its consumer therapist marketplace and its SaaS EHR platform for providers.\n\nCore Responsibilities:\n- Rebuild and scale the Helix design system across consumer apps, brand moments, and complex SaaS workflows.\n- Partner closely with product teams to unblock delivery, identify system gaps, and raise visual craft across typography, spacing, color, states, and density.\n- Create clear documentation and reusable patterns to scale design quality across a large product organization.\n- Empower teams to leverage Helix alongside AI coding and prototyping tools like Claude Code.\n\nRequirements:\n- 8+ years designing digital products, including 2+ years on a multi-team design system.\n- Strong visual craft and systems thinking across complex enterprise and consumer surfaces.\n- Experience documenting patterns and partnering with engineering in AI-first workflows.",
       "keywords": [
         {
           "keyword": "Design Systems",
           "inProfile": true,
           "relevance": "required",
-          "note": "Established scalable Figma design system at Infragistics reducing dev cycles to 2-3 days"
+          "note": "Established scalable Figma component library at Infragistics"
         },
         {
-          "keyword": "Visual Craft",
+          "keyword": "Figma",
           "inProfile": true,
           "relevance": "required",
-          "note": "Foundation in graphic design and visual systems applied to enterprise SaaS"
+          "note": "Core tool in candidate profile"
         },
         {
-          "keyword": "B2B SaaS & Marketplace",
+          "keyword": "B2B SaaS",
           "inProfile": true,
-          "relevance": "preferred",
-          "note": "Extensive B2B SaaS and marketplace platform experience at Tackle.io"
+          "relevance": "required",
+          "note": "Extensive enterprise SaaS experience"
         },
         {
-          "keyword": "AI Tooling",
+          "keyword": "AI Prototyping Tools",
           "inProfile": true,
           "relevance": "preferred",
-          "note": "Hands-on experience with Cursor and Figma Make"
+          "note": "Uses Cursor and Figma Make"
         }
       ],
       "status": "New",
-      "scannedAt": "2026-12-26T16:52:14.866Z",
+      "scannedAt": "2026-12-26T22:48:15.804Z",
       "isNew": true
     },
     {
@@ -1872,48 +1866,42 @@
     {
       "id": "job-hwe8mm",
       "title": "Senior Product Designer",
-      "specialty": "Patient Growth",
       "company": "Headway",
       "companyDomain": "headway.co",
       "industry": "HealthTech / Marketplace",
-      "location": "Remote (U.S. Only)",
+      "location": "Remote (U.S.)",
       "postedAt": "2026-12-23",
-      "fitScore": 7,
+      "fitScore": 8,
       "fitTier": "Good Fit",
-      "fitExplanation": "Good fit for Michael's growth/onboarding conversion track record (16% to 71% sign-up conversion at Infragistics) and experimentation skills, though the focus on SEO/landing pages is slightly less complex than his core B2B enterprise workflow expertise.",
-      "source": "a16z Jobs / Built In / RemoteRocketship",
+      "fitExplanation": "Remote U.S. role at a Series D marketplace focusing on front-door growth, intake, and conversion experiments using AI prototyping tools. Slightly less focused on complex B2B workflows than the Care Partnerships role.",
+      "source": "Ashby",
       "applyUrl": "N/A",
-      "isOffLinkedIn": true,
+      "isOffLinkedIn": false,
+      "jobDescription": "Summary: Headway is seeking a Senior Product Designer for its Patient Growth team to own the initial patient journey, including homepage, landing pages, search/intake entry points, and SEO surfaces.\n\nCore Responsibilities:\n- Own end-to-end design for patient acquisition, search entry, and intake conversion surfaces.\n- Work in a cross-functional pod with PM, engineering, data, research, and marketing to run experiments.\n- Prototype and iterate directly with AI tools like Claude and Cursor.\n\nRequirements:\n- 5+ years of product design experience with shipped conversion or acquisition work.\n- Experience running experiments with PM and Marketing teams.\n- Production-quality visual craft and AI-assisted prototyping skills.",
+      "specialty": "Patient Growth",
       "salary": "$180k - $225k",
-      "jobDescription": "Summary: Own the front door of the patient journey at Headway, designing and optimizing the homepage, landing pages, search/intake entry points, and SEO surfaces.\n\nCore Responsibilities:\n- Design and test experiences across the homepage, landing pages, and entry points for paid and organic traffic.\n- Partner with PM, engineering, data, research, and marketing in an autonomous pod to run conversion experiments.\n- Build reusable growth patterns within the Helix design system to accelerate testing velocity.\n- Prototype and iterate on flows directly in code using AI tools like Claude and Cursor.\n\nRequirements:\n- 5+ years of product design experience owning complex user-facing surfaces end-to-end.\n- Strong experimentation mindset with experience connecting design to conversion metrics.\n- Fluency in AI-assisted prototyping and modern design-to-code workflows.",
       "keywords": [
         {
-          "keyword": "Onboarding & Conversion",
+          "keyword": "Conversion & Onboarding",
           "inProfile": true,
           "relevance": "required",
-          "note": "Increased user sign-up conversion from 16% to 71% at Infragistics"
+          "note": "Increased sign-up conversion from 16% to 71% at Infragistics"
         },
         {
-          "keyword": "Experimentation",
+          "keyword": "User Research & Experimentation",
           "inProfile": true,
           "relevance": "required",
-          "note": "Data-driven iteration using Amplitude and Pendo"
+          "note": "Strong user research and analytics background"
         },
         {
-          "keyword": "Design Systems",
+          "keyword": "AI Prototyping Tools",
           "inProfile": true,
           "relevance": "preferred",
-          "note": "Experienced building reusable patterns in Figma component libraries"
-        },
-        {
-          "keyword": "AI Prototyping (Cursor/Claude)",
-          "inProfile": true,
-          "relevance": "required",
-          "note": "Active user of Cursor and Figma Make"
+          "note": "Uses Cursor and Figma Make"
         }
       ],
       "status": "New",
-      "scannedAt": "2026-12-26T16:52:14.866Z",
+      "scannedAt": "2026-12-26T22:48:15.804Z",
       "isNew": true
     },
     {
@@ -1961,7 +1949,7 @@
       ],
       "status": "New",
       "scannedAt": "2026-12-26T16:52:14.866Z",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "job-6vic60",
@@ -2102,7 +2090,199 @@
       "status": "New",
       "scannedAt": "2026-12-25T17:46:46.650Z",
       "isNew": false
+    },
+    {
+      "id": "job-9la9tn",
+      "title": "Senior Product Designer",
+      "company": "Databento",
+      "companyDomain": "databento.com",
+      "industry": "FinTech / Developer Tools / B2B SaaS",
+      "location": "Remote (U.S.)",
+      "postedAt": "2026-12-24",
+      "fitScore": 9,
+      "fitTier": "Strong Fit",
+      "fitExplanation": "Strong alignment with Michael's background in complex B2B SaaS, self-serve onboarding, account/billing/licensing workflows, and high-density technical interfaces. Databento is a Series C ($1.1B valuation) remote-first company with existing design leadership.",
+      "source": "Greenhouse",
+      "applyUrl": "N/A",
+      "isOffLinkedIn": true,
+      "jobDescription": "Summary: Databento is seeking a Senior Product Designer to make institutional-grade market data accessible to individual developers and large financial institutions across its web app, documentation, and developer workflows.\n\nCore Responsibilities:\n- Lead ambiguous, complex design projects from problem framing through launch and iteration.\n- Design end-to-end experiences for data discovery, onboarding, activation, licensing management, and team-wide adoption.\n- Refine high-stakes product surfaces across docs, web app, and marketing pages when market coverage expands.\n- Use product analytics (Amplitude, PostHog) to validate decisions and measure shipped impact.\n- Collaborate closely with engineers and contribute to the design system.\n\nRequirements:\n- 5+ years of product design experience on API, developer, data, or B2B SaaS products.\n- Experience with account, billing, and licensing workflows.\n- Track record of independently driving complex projects with unclear requirements.\n- Strong visual and interaction craft for dense, technical information.",
+      "salary": "$95k - $185k",
+      "keywords": [
+        {
+          "keyword": "B2B SaaS",
+          "inProfile": true,
+          "relevance": "required",
+          "note": "10+ years B2B SaaS experience"
+        },
+        {
+          "keyword": "Onboarding & Activation",
+          "inProfile": true,
+          "relevance": "required",
+          "note": "Led self-serve onboarding at Tackle.io and Infragistics"
+        },
+        {
+          "keyword": "Billing & Licensing Workflows",
+          "inProfile": true,
+          "relevance": "preferred",
+          "note": "Led multi-cloud contracts, payments, and transactional workflows at Tackle.io"
+        },
+        {
+          "keyword": "Amplitude",
+          "inProfile": true,
+          "relevance": "preferred",
+          "note": "Listed in candidate tools"
+        },
+        {
+          "keyword": "Design Systems",
+          "inProfile": true,
+          "relevance": "required",
+          "note": "Built scalable Figma design system at Infragistics"
+        }
+      ],
+      "status": "New",
+      "scannedAt": "2026-12-26T22:48:15.804Z",
+      "isNew": true
+    },
+    {
+      "id": "job-ocq5tg",
+      "title": "Staff Product Designer",
+      "company": "Brex",
+      "companyDomain": "brex.com",
+      "industry": "FinTech / B2B SaaS / Enterprise Software",
+      "location": "Hybrid - New York, NY",
+      "postedAt": "2026-12-24",
+      "fitScore": 8,
+      "fitTier": "Good Fit",
+      "fitExplanation": "Exceptional domain and level match (Staff-level B2B fintech, spend management, enterprise software, high visual craft), with 1-2 points deducted because the role requires 3 days/week hybrid attendance in NYC rather than being fully remote.",
+      "source": "Brex Careers",
+      "applyUrl": "N/A",
+      "isOffLinkedIn": false,
+      "jobDescription": "Summary: Brex is hiring a Staff Product Designer in New York (Hybrid, 3 days/week in office) to drive product design strategy and execution across its intelligent B2B finance, corporate card, bill pay, and spend management platform.\n\nCore Responsibilities:\n- Establish and execute on the design vision for key team initiatives across the business stack.\n- Partner with Product and Engineering leadership to influence short- and long-term strategic direction.\n- Maintain and evolve high visual and craft standards across complex financial workflows.\n- Mentor and raise the bar for product design quality across teams.\n\nRequirements:\n- Extensive product design experience across complex B2B/B2C financial or enterprise software.\n- Strong visual craft, systems thinking, and executive communication skills.\n- Track record of high-ownership execution and cross-functional leadership.",
+      "salary": "$240k - $300k",
+      "keywords": [
+        {
+          "keyword": "FinTech",
+          "inProfile": true,
+          "relevance": "required",
+          "note": "Designed multi-cloud payments and reconciliation at Tackle.io"
+        },
+        {
+          "keyword": "Enterprise Software",
+          "inProfile": true,
+          "relevance": "required",
+          "note": "10+ years enterprise B2B SaaS experience"
+        },
+        {
+          "keyword": "Visual Craft",
+          "inProfile": true,
+          "relevance": "required",
+          "note": "Strong graphic design and visual systems foundation"
+        },
+        {
+          "keyword": "Design Systems",
+          "inProfile": true,
+          "relevance": "preferred",
+          "note": "Built and scaled Figma design systems"
+        }
+      ],
+      "status": "New",
+      "scannedAt": "2026-12-26T22:48:15.804Z",
+      "isNew": true
+    },
+    {
+      "id": "job-db4f5o",
+      "title": "Senior Product Designer",
+      "company": "Brex",
+      "companyDomain": "brex.com",
+      "industry": "FinTech / B2B SaaS / Enterprise Software",
+      "location": "Hybrid - New York, NY",
+      "postedAt": "2026-12-24",
+      "fitScore": 8,
+      "fitTier": "Good Fit",
+      "fitExplanation": "Strong domain alignment with complex B2B financial workflows, AI-assisted prototyping, and design systems at a late-stage fintech. Score reflects a 1-2 point deduction for 3 days/week hybrid requirement in NYC.",
+      "source": "Brex Careers",
+      "applyUrl": "N/A",
+      "isOffLinkedIn": false,
+      "jobDescription": "Summary: Brex is looking for a Senior Product Designer for its Travel & Expenses (T&E) team in New York (Hybrid, 3 days/week in office) to turn complex financial and operational workflows into intuitive customer experiences.\n\nCore Responsibilities:\n- Own the design direction and roadmap for a core area of Travel & Expenses alongside Product and Engineering.\n- Break down ambiguous, loosely defined problems into clear scope, milestones, and shippable increments.\n- Use AI tools for prototyping, research synthesis, and workflow acceleration.\n- Contribute to and evolve Brex's design system at scale.\n\nRequirements:\n- 6+ years of product design experience shipping end-to-end features in complex B2B workflows, financial products, or enterprise software.\n- Strong systems thinking, product judgment, and craft.\n- Experience conducting or partnering on generative and evaluative user research.",
+      "specialty": "T&E",
+      "salary": "$192k - $240k",
+      "keywords": [
+        {
+          "keyword": "Complex B2B Workflows",
+          "inProfile": true,
+          "relevance": "required",
+          "note": "Led complex enterprise transaction and deal-booking flows at Tackle.io"
+        },
+        {
+          "keyword": "FinTech",
+          "inProfile": true,
+          "relevance": "required",
+          "note": "Payment reconciliation and contracts MVP at Tackle.io"
+        },
+        {
+          "keyword": "AI Prototyping Tools",
+          "inProfile": true,
+          "relevance": "preferred",
+          "note": "Uses Figma Make and Cursor"
+        },
+        {
+          "keyword": "Design Systems",
+          "inProfile": true,
+          "relevance": "required",
+          "note": "Design system leadership at Infragistics"
+        }
+      ],
+      "status": "New",
+      "scannedAt": "2026-12-26T22:48:15.804Z",
+      "isNew": true
+    },
+    {
+      "id": "job-syuuu7",
+      "title": "Senior Staff Product Designer",
+      "company": "Gusto",
+      "companyDomain": "gusto.com",
+      "industry": "FinTech / HR Tech / B2B SaaS",
+      "location": "Hybrid - New York, NY",
+      "postedAt": "2026-12-23",
+      "fitScore": 8,
+      "fitTier": "Good Fit",
+      "fitExplanation": "Outstanding fit on scope and domain (UX vision across Business Money, Consumer Money, Payments, and Risk for 500k+ businesses, high-stakes financial UX, AI-native workflows), with 1-2 points deducted for NYC hybrid arrangement.",
+      "source": "Greenhouse",
+      "applyUrl": "N/A",
+      "isOffLinkedIn": false,
+      "jobDescription": "Summary: Gusto is hiring a Senior Staff Product Designer, Finance (Hybrid in New York, NY) to set the UX vision and strategy across Business Money, Consumer Money, Payments, and Risk.\n\nCore Responsibilities:\n- Define cohesive UX vision and strategy across four interconnected financial product areas.\n- Identify systemic gaps and high-impact opportunities spanning multiple pods.\n- Champion AI-first financial UX and rapid prototyping to shorten customer feedback loops.\n- Partner closely with Product, Engineering, Data, and Marketing leadership.\n\nRequirements:\n- 10+ years of product design experience leading design direction across multiple teams or product domains.\n- Experience designing high-trust, high-stakes experiences (payments, risk, compliance, or similar).\n- Fluency with AI-native design and prototyping workflows.",
+      "specialty": "Finance",
+      "salary": "$234k - $296k",
+      "keywords": [
+        {
+          "keyword": "Payments & Risk UX",
+          "inProfile": true,
+          "relevance": "required",
+          "note": "Designed Tackle Contracts & Payments reconciliation system"
+        },
+        {
+          "keyword": "10+ Years Experience",
+          "inProfile": true,
+          "relevance": "required",
+          "note": "10+ years of product design experience"
+        },
+        {
+          "keyword": "B2B SaaS",
+          "inProfile": true,
+          "relevance": "required",
+          "note": "Deep B2B SaaS and HR tech (iCIMS) background"
+        },
+        {
+          "keyword": "AI Prototyping Tools",
+          "inProfile": true,
+          "relevance": "preferred",
+          "note": "Uses Figma Make and Cursor"
+        }
+      ],
+      "status": "New",
+      "scannedAt": "2026-12-26T22:48:15.804Z",
+      "isNew": true
     }
   ],
-  "scannedAt": "2026-12-26T16:53:13.247Z"
+  "scannedAt": "2026-12-26T22:49:11.277Z"
 }
