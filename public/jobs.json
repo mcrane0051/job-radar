@@ -1512,15 +1512,15 @@
       "company": "Headway",
       "companyDomain": "headway.co",
       "industry": "Healthtech / Marketplace / B2B SaaS",
-      "location": "Remote (US)",
+      "location": "Remote (United States)",
       "postedAt": "2026-12-24",
-      "fitScore": 9,
-      "fitTier": "Strong Fit",
-      "fitExplanation": "Excellent match for Michael's 0-to-1 and scaling product design strengths, especially in complex B2B/partner workflows and high-trust handoffs. Designing referrer tools for health systems and payers alongside patient handoff flows mirrors his work on enterprise seller onboarding and multi-party marketplace transactions at Tackle.io, and aligns with his use of AI prototyping tools like Cursor.",
+      "fitScore": 8,
+      "fitTier": "Good Fit",
+      "fitExplanation": "Strong match for Michael's Staff-level target, Remote US preference, and Series D stability ($325M+ raised). The role centers on two-sided marketplace and B2B partner tooling (building tools for health system and payer referrers alongside patient handoff flows), 0-to-1 product invention, and prototyping with AI tools like Cursor and Claude—aligning well with Michael's Tackle.io marketplace/workflow background and AI-assisted design practice.",
       "source": "Ashby",
       "applyUrl": "N/A",
       "isOffLinkedIn": true,
-      "jobDescription": "Own end-to-end design for Care Partnerships on the Patient team, covering both the B2B tools used by health system and payer referrers and the experience of referred patients.\n\nCore Responsibilities:\n- Invent new 0-to-1 products and scale proven partnership-driven referral channels.\n- Partner closely with PM, engineering, and GTM teams, presenting prototypes directly in partner meetings.\n- Run multi-sprint experimentation arcs focused on conversion and retention metrics.\n- Use AI tools such as Claude and Cursor to prototype and iterate through launch.\n\nRequirements:\n- Staff-level product design experience navigating ambiguous problem spaces and shaping product strategy.\n- Fluency in experimentation, customer insights, and communicating design decisions to non-design stakeholders.\n- Comfort working in an AI-native design environment.",
+      "jobDescription": "Headway is a Series D mental healthcare platform connecting over 2.6 million patients with 90,000+ providers while automating insurance credentialing, claims, and payment reconciliation. As Staff Product Designer for Care Partnerships, you will own design for partnership-driven referral channels—spanning both the tools used by health system and payer referrers and the end-to-end patient handoff experience.\n\nCore Responsibilities:\n- Own end-to-end product design for Care Partnerships, from inventing new 0-to-1 products to scaling established workflows.\n- Design seamless, trustworthy handoffs from third-party health system referrals and payer directories into Headway's care platform, as well as the partner-facing referrer tools.\n- Partner closely with Product Management, Engineering, and Go-To-Market teams to shape product direction and present prototypes directly in partner meetings.\n- Operate within an AI-first design organization, using tools like Claude and Cursor to clarify problem spaces, build interactive prototypes, and iterate through launch.\n\nRequirements:\n- Staff-level product design experience owning complex, multi-sided or partnership-driven workflows from ambiguity to launch.\n- Strong product strategy instincts combined with high-craft interaction and systems thinking.\n- Comfort using AI prototyping and coding tools (e.g., Claude, Cursor) alongside design systems to ship production-quality experiences.",
       "specialty": "Care Partnerships",
       "salary": "$212k - $265k",
       "keywords": [
@@ -1528,29 +1528,35 @@
           "keyword": "0-to-1 Product Design",
           "inProfile": true,
           "relevance": "required",
-          "note": "Led 0-to-1 design for Slingshot and Tackle Contracts & Payments MVPs."
+          "note": "Extensive 0-to-1 experience at Tackle.io and Infragistics (Slingshot)"
         },
         {
-          "keyword": "B2B Partner Workflows",
+          "keyword": "Marketplace & Two-Sided Workflows",
           "inProfile": true,
           "relevance": "required",
-          "note": "Designed enterprise seller and multi-party marketplace workflows at Tackle.io."
+          "note": "Core experience designing multi-cloud marketplace seller/buyer workflows at Tackle.io"
         },
         {
-          "keyword": "Prototyping & AI Tools",
+          "keyword": "AI Prototyping (Cursor / Claude)",
           "inProfile": true,
           "relevance": "required",
-          "note": "Uses Figma Make and Cursor for rapid prototyping and stakeholder alignment."
+          "note": "Uses Cursor and Figma Make in daily design and prototyping workflow"
         },
         {
-          "keyword": "Cross-functional Leadership",
+          "keyword": "Cross-Functional Strategy (PM/Eng/GTM)",
           "inProfile": true,
           "relevance": "required",
-          "note": "Partnered closely with PMs, engineering, GTM, and executives."
+          "note": "Proven track record partnering with PM, engineering, and executives"
+        },
+        {
+          "keyword": "Design Systems",
+          "inProfile": true,
+          "relevance": "preferred",
+          "note": "Built scalable Figma design system at Infragistics"
         }
       ],
       "status": "New",
-      "scannedAt": "2026-12-27T17:23:28.576Z",
+      "scannedAt": "2026-12-27T22:53:25.867Z",
       "isNew": true
     },
     {
@@ -1697,7 +1703,7 @@
       ],
       "status": "New",
       "scannedAt": "2026-12-27T17:23:28.576Z",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "job-70sgyt",
@@ -2128,8 +2134,8 @@
       ],
       "status": "New",
       "scannedAt": "2026-12-27T17:23:28.576Z",
-      "isNew": true
+      "isNew": false
     }
   ],
-  "scannedAt": "2026-12-27T17:24:22.854Z"
+  "scannedAt": "2026-12-27T22:54:39.640Z"
 }
