@@ -303,52 +303,6 @@
       "isNew": false
     },
     {
-      "id": "job-jgxhw5",
-      "title": "Senior Product Designer",
-      "company": "Radicle Health",
-      "companyDomain": "radicle-health.com",
-      "industry": "B2B SaaS / Healthcare",
-      "location": "Remote (U.S. Only)",
-      "postedAt": "2026-12-11",
-      "fitScore": 7,
-      "fitTier": "Good Fit",
-      "fitExplanation": "Good match: US Remote at an established, PE-backed (Alpine Software Group) B2B SaaS platform serving 14,000+ organizations. The role centers on complex, regulated enterprise workflows and designing for multiple conflicting stakeholder levels (end users, administrators, regulators), which aligns well with Michael's enterprise UX strengths. Scored 7 due to the healthcare/human services domain being outside his primary industries and a lower compensation band.",
-      "source": "RemoteRocketship",
-      "applyUrl": "N/A",
-      "isOffLinkedIn": true,
-      "jobDescription": "Summary: Radicle Health is hiring a Senior Product Designer to lead design direction and UX for a new-to-market electronic health record (EHR) product serving human services organizations.\n\nCore Responsibilities:\n- Lead design direction and user experience for a critical, new-to-market B2B EHR platform.\n- Apply user-centered, accessible, and inclusive design principles to complex, compliant enterprise software.\n- Partner with Product Management, Researchers, and Engineering to translate complex user needs and regulatory requirements into scalable design patterns.\n\nRequirements:\n- 5+ years of product design experience, including at least 2–3 years designing enterprise B2B software in a regulated industry.\n- Demonstrated experience designing for multiple stakeholder levels within a single product (end users, administrators, external regulators/auditors) and resolving conflicting needs.\n- Strong portfolio showcasing UX/UI craft, service-level thinking, and cross-functional collaboration.",
-      "salary": "$120k - $140k",
-      "keywords": [
-        {
-          "keyword": "Enterprise B2B Software",
-          "inProfile": true,
-          "relevance": "required",
-          "note": "10+ years designing complex B2B SaaS products"
-        },
-        {
-          "keyword": "Multi-Stakeholder Workflows",
-          "inProfile": true,
-          "relevance": "required",
-          "note": "Designed for RevOps, finance, and enterprise sellers at Tackle.io"
-        },
-        {
-          "keyword": "Accessibility & Inclusive Design",
-          "inProfile": true,
-          "relevance": "required",
-          "note": "Core design practice skill listed in profile"
-        },
-        {
-          "keyword": "Regulated Industry / EHR",
-          "inProfile": false,
-          "relevance": "preferred",
-          "note": "Background is in cloud marketplaces, HR tech, and work management rather than healthcare"
-        }
-      ],
-      "status": "New",
-      "scannedAt": "2026-12-14T02:29:19.271Z",
-      "isNew": false
-    },
-    {
       "id": "job-jged8i",
       "title": "Staff Product Designer",
       "specialty": "Personal Banking",
@@ -1557,7 +1511,7 @@
       ],
       "status": "New",
       "scannedAt": "2026-12-27T22:53:25.867Z",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "job-weggm3",
@@ -2135,7 +2089,76 @@
       "status": "New",
       "scannedAt": "2026-12-27T17:23:28.576Z",
       "isNew": false
+    },
+    {
+      "id": "job-uwwqvy",
+      "title": "Staff Product Designer",
+      "company": "Nivoda",
+      "companyDomain": "nivoda.com",
+      "industry": "B2B Marketplace / Enterprise Software",
+      "location": "Hybrid - New York, NY",
+      "postedAt": "2026-12-28",
+      "fitScore": 8,
+      "fitTier": "Good Fit",
+      "fitExplanation": "Strong alignment with Michael's 10+ years in complex B2B SaaS, marketplace, and transactional workflows, as well as his systems thinking, mentorship, and daily use of AI prototyping tools. Scored 8 (Good Fit) with a 1-point deduction because the role is Hybrid in NYC rather than Remote.",
+      "source": "Ashby",
+      "applyUrl": "https://jobs.ashbyhq.com/nivoda",
+      "isOffLinkedIn": true,
+      "jobDescription": "Nivoda (Series C, $96M raised) operates a global B2B marketplace and vertical SaaS operating system for the jewelry industry across 70+ countries. As Staff Product Designer reporting to the Head of Design, you will define the design direction across multiple product areas and partner with Product and Engineering leaders to ship measurable business outcomes.\n\nCore Responsibilities:\n- Frame ambiguous, cross-team problems into actionable product initiatives and prioritize across craft, speed, and impact.\n- Own end-to-end design from concept to launch, delivering high-fidelity designs and production-ready prototypes.\n- Solve problems spanning multiple workflows and build shared leverage such as prompt libraries, component generators, and workflow automations.\n- Coach colleagues on responsible AI usage and mentor fellow designers while raising the bar for visual and interaction craft.\n- Partner with product, engineering, and commercial teams using customer research, data, and prototypes to shape roadmaps.\n\nRequirements:\n- 8+ years of product design experience with a portfolio demonstrating craft excellence, systems thinking, and leadership through influence.\n- Practical proficiency with Figma, Git, and Jira, plus hands-on fluency with agentic/LLM-powered tools (e.g., Claude) and code editors for prototyping in production.\n- Proven track record designing cohesive solutions across complex, multi-team B2B workflows and collaborating closely with engineering.",
+      "keywords": [
+        {
+          "keyword": "Figma",
+          "inProfile": true,
+          "relevance": "required",
+          "note": "10+ years of product design and design systems experience in Figma."
+        },
+        {
+          "keyword": "Systems Thinking",
+          "inProfile": true,
+          "relevance": "required",
+          "note": "Built scalable design systems and cohesive multi-workflow enterprise experiences at Tackle.io and Infragistics."
+        },
+        {
+          "keyword": "B2B Marketplace",
+          "inProfile": true,
+          "relevance": "preferred",
+          "note": "Led design for Tackle.io's multi-cloud B2B marketplace transactional platform ($8.8B GMV)."
+        },
+        {
+          "keyword": "AI Prototyping",
+          "inProfile": true,
+          "relevance": "required",
+          "note": "Uses Figma Make and Cursor for rapid prototyping and stakeholder alignment."
+        },
+        {
+          "keyword": "User Research",
+          "inProfile": true,
+          "relevance": "required",
+          "note": "Conducted user research, customer interviews, and usability studies across 10+ enterprise companies."
+        },
+        {
+          "keyword": "Cross-functional Leadership",
+          "inProfile": true,
+          "relevance": "required",
+          "note": "Partnered with PM, engineering, and executive leadership; mentored a team of 3 designers."
+        },
+        {
+          "keyword": "Git",
+          "inProfile": false,
+          "relevance": "required",
+          "note": "Uses Cursor for AI-assisted prototyping, though Git/production codebase contributions are not explicitly listed in profile."
+        },
+        {
+          "keyword": "Jira",
+          "inProfile": false,
+          "relevance": "preferred",
+          "note": "Extensive agile product collaboration experience, though Jira is not explicitly listed in tools."
+        }
+      ],
+      "status": "New",
+      "scannedAt": "2026-12-28T21:30:53.884Z",
+      "isNew": true
     }
   ],
-  "scannedAt": "2026-12-27T22:54:39.640Z"
+  "scannedAt": "2026-12-28T21:32:18.190Z"
 }
