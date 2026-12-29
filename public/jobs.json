@@ -2095,70 +2095,64 @@
       "title": "Staff Product Designer",
       "company": "Nivoda",
       "companyDomain": "nivoda.com",
-      "industry": "B2B Marketplace / Enterprise Software",
-      "location": "Hybrid - New York, NY",
+      "industry": "B2B Marketplace",
+      "location": "Remote (NYC / U.S.)",
       "postedAt": "2026-12-28",
-      "fitScore": 8,
-      "fitTier": "Good Fit",
-      "fitExplanation": "Strong alignment with Michael's 10+ years in complex B2B SaaS, marketplace, and transactional workflows, as well as his systems thinking, mentorship, and daily use of AI prototyping tools. Scored 8 (Good Fit) with a 1-point deduction because the role is Hybrid in NYC rather than Remote.",
+      "fitScore": 9,
+      "fitTier": "Strong Fit",
+      "fitExplanation": "Strong alignment with Michael's 10+ years of B2B SaaS and marketplace experience at Tackle.io. Nivoda is a Series C ($96M raised) B2B marketplace seeking a Staff-level IC to set interaction standards, lead ambiguous cross-team workflows, mentor designers, and leverage AI tools (e.g., Cursor/Claude) alongside Figma.",
       "source": "Ashby",
       "applyUrl": "https://jobs.ashbyhq.com/nivoda",
       "isOffLinkedIn": true,
-      "jobDescription": "Nivoda (Series C, $96M raised) operates a global B2B marketplace and vertical SaaS operating system for the jewelry industry across 70+ countries. As Staff Product Designer reporting to the Head of Design, you will define the design direction across multiple product areas and partner with Product and Engineering leaders to ship measurable business outcomes.\n\nCore Responsibilities:\n- Frame ambiguous, cross-team problems into actionable product initiatives and prioritize across craft, speed, and impact.\n- Own end-to-end design from concept to launch, delivering high-fidelity designs and production-ready prototypes.\n- Solve problems spanning multiple workflows and build shared leverage such as prompt libraries, component generators, and workflow automations.\n- Coach colleagues on responsible AI usage and mentor fellow designers while raising the bar for visual and interaction craft.\n- Partner with product, engineering, and commercial teams using customer research, data, and prototypes to shape roadmaps.\n\nRequirements:\n- 8+ years of product design experience with a portfolio demonstrating craft excellence, systems thinking, and leadership through influence.\n- Practical proficiency with Figma, Git, and Jira, plus hands-on fluency with agentic/LLM-powered tools (e.g., Claude) and code editors for prototyping in production.\n- Proven track record designing cohesive solutions across complex, multi-team B2B workflows and collaborating closely with engineering.",
+      "jobDescription": "Nivoda is a Series C B2B marketplace and operating system for the global jewelry industry, connecting buyers, manufacturers, and suppliers across 70+ countries. Reporting to the Head of Design, the Staff Product Designer will own the design direction across multiple product areas and workflows.\n\nCore Responsibilities:\n- Translate ambiguous, cross-functional problem spaces into actionable product direction and shipped experiences.\n- Own end-to-end design from concept through launch, delivering high-fidelity designs and production-ready prototypes.\n- Set interaction patterns, craft standards, and systems-level frameworks that other designers build upon.\n- Leverage AI and agentic tools (such as Claude and LLM-powered workflows) to build shared team leverage, prompt libraries, and workflow automations.\n- Partner closely with Product, Engineering, and Commercial leaders to influence roadmaps using research, data, and prototypes.\n- Mentor designers, contribute to hiring, and engage directly with customers.\n\nRequirements:\n- 8+ years of product design experience with a portfolio demonstrating craft excellence, systems thinking, and leadership through influence.\n- Strong proficiency in Figma, Git, and Jira, plus hands-on fluency with AI/agentic tools and code editors for prototyping in production.\n- Proven track record of designing cohesive solutions across complex, multi-team workflows and driving measurable business outcomes.",
       "keywords": [
         {
-          "keyword": "Figma",
+          "keyword": "B2B Marketplace",
           "inProfile": true,
           "relevance": "required",
-          "note": "10+ years of product design and design systems experience in Figma."
+          "note": "Led multi-cloud marketplace transaction workflows ($8.8B GMV) at Tackle.io"
+        },
+        {
+          "keyword": "Staff Product Designer",
+          "inProfile": true,
+          "relevance": "required",
+          "note": "10+ years experience including 4+ years as Lead Product Designer"
         },
         {
           "keyword": "Systems Thinking",
           "inProfile": true,
           "relevance": "required",
-          "note": "Built scalable design systems and cohesive multi-workflow enterprise experiences at Tackle.io and Infragistics."
+          "note": "Built and scaled Figma design systems at Infragistics and Tackle.io"
         },
         {
-          "keyword": "B2B Marketplace",
-          "inProfile": true,
-          "relevance": "preferred",
-          "note": "Led design for Tackle.io's multi-cloud B2B marketplace transactional platform ($8.8B GMV)."
-        },
-        {
-          "keyword": "AI Prototyping",
+          "keyword": "Figma",
           "inProfile": true,
           "relevance": "required",
-          "note": "Uses Figma Make and Cursor for rapid prototyping and stakeholder alignment."
+          "note": "Core daily design and prototyping tool"
         },
         {
-          "keyword": "User Research",
+          "keyword": "AI Tools & Prototyping",
           "inProfile": true,
           "relevance": "required",
-          "note": "Conducted user research, customer interviews, and usability studies across 10+ enterprise companies."
+          "note": "Uses Figma Make and Cursor to accelerate discovery and prototyping"
         },
         {
-          "keyword": "Cross-functional Leadership",
-          "inProfile": true,
-          "relevance": "required",
-          "note": "Partnered with PM, engineering, and executive leadership; mentored a team of 3 designers."
-        },
-        {
-          "keyword": "Git",
-          "inProfile": false,
-          "relevance": "required",
-          "note": "Uses Cursor for AI-assisted prototyping, though Git/production codebase contributions are not explicitly listed in profile."
-        },
-        {
-          "keyword": "Jira",
+          "keyword": "Git & Production Code",
           "inProfile": false,
           "relevance": "preferred",
-          "note": "Extensive agile product collaboration experience, though Jira is not explicitly listed in tools."
+          "note": "Uses Cursor for prototyping, though direct Git/production code contributions may be a stretch"
+        },
+        {
+          "keyword": "Mentorship",
+          "inProfile": true,
+          "relevance": "preferred",
+          "note": "Managed and mentored a team of 3 designers at Infragistics"
         }
       ],
       "status": "New",
-      "scannedAt": "2026-12-28T21:30:53.884Z",
+      "scannedAt": "2026-12-29T18:51:03.653Z",
       "isNew": true
     }
   ],
-  "scannedAt": "2026-12-28T21:32:18.190Z"
+  "scannedAt": "2026-12-29T18:51:57.901Z"
 }
