@@ -1083,7 +1083,7 @@
       ],
       "status": "New",
       "scannedAt": "2026-12-30T00:38:34.766Z",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "job-pq4u9g",
@@ -1325,7 +1325,7 @@
       ],
       "status": "New",
       "scannedAt": "2026-12-30T00:38:34.766Z",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "job-ib7j1e",
@@ -2105,59 +2105,59 @@
       "id": "job-uwwqvy",
       "title": "Staff Product Designer",
       "company": "Nivoda",
-      "companyDomain": "nivoda.net",
-      "industry": "B2B Marketplace",
-      "location": "Hybrid in New York, NY (Remote OK)",
+      "companyDomain": "nivoda.com",
+      "industry": "B2B Marketplace / B2B SaaS",
+      "location": "Remote (US)",
       "postedAt": "2026-12-28",
       "fitScore": 9,
       "fitTier": "Strong Fit",
-      "fitExplanation": "Near-ideal match for Michael's Staff-level readiness, B2B marketplace transaction expertise, and systems thinking. Series C company with strong AI-forward design culture; scored 9 reflecting potential NYC hybrid requirement.",
-      "source": "Ashby / The Design Project",
+      "fitExplanation": "Strong alignment with Michael's 10+ years of B2B SaaS and marketplace experience. At Tackle.io, he led complex multi-party seller/buyer transactional workflows ($8.8B GMV) and self-serve onboarding, which directly translates to Nivoda's global B2B jewelry marketplace. His background in establishing design systems, mentoring designers, and using AI prototyping tools (Figma Make, Cursor) aligns closely with Nivoda's need for a Staff IC who sets interaction standards, builds AI workflow leverage, and ships production-ready prototypes.",
+      "source": "Ashby",
       "applyUrl": "N/A",
       "isOffLinkedIn": true,
-      "jobDescription": "Nivoda is a Series C B2B marketplace operating system for the global jewelry industry across 70+ countries. Reporting to the Head of Design, the Staff Product Designer will set design direction across multiple product areas and act as a peer to product and engineering leaders.\n\nCore Responsibilities:\n- Shape ambiguous, cross-team problems into shipped products while balancing craft, speed, and measurable business impact\n- Own end-to-end design from concept to launch, delivering high-fidelity designs and production-ready prototypes\n- Design across interconnected marketplace workflows and build shared leverage (prompt libraries, component generators, workflow automations)\n- Partner with product, engineering, and commercial teams, influencing roadmaps through research, data, and working prototypes\n- Engage directly with buyers and suppliers to ground decisions in customer reality\n- Mentor other designers and raise the team's craft and AI fluency bar\n\nRequirements:\n- 8+ years of product design experience with a portfolio showing craft excellence, systems thinking, and leadership through influence\n- Strong practical proficiency in Figma, Git, and Jira, plus hands-on fluency with agentic AI tools (e.g., Claude)\n- Comfort using code editors and LLM-powered tools for production prototyping and codebase contributions\n- Track record of designing solutions that span multiple teams and complex workflows",
+      "jobDescription": "Nivoda is a Series C B2B marketplace and operating system for the global jewelry industry, connecting buyers, manufacturers, and suppliers across 70+ countries. Reporting to the Head of Design, the Staff Product Designer will set the design direction across multiple product areas and partner with product and engineering leaders.\n\nCore Responsibilities:\n- Turn ambiguous, cross-team problems into shipped work by balancing craft, speed, and measurable business impact.\n- Own end-to-end design from concept to launch, delivering high-fidelity designs and production-ready prototypes.\n- Set interaction patterns and design standards that other designers build upon.\n- Design across interconnected workflows and build shared leverage such as prompt libraries, component generators, and workflow automations.\n- Coach colleagues on responsible AI usage and mentor other designers.\n- Partner closely with product, engineering, and commercial teams, staying close to customers through direct research and data.\n\nRequirements:\n- 8+ years of product design or relevant experience.\n- Portfolio demonstrating visual craft excellence, systems thinking, and leadership through influence.\n- Practical experience with Figma, Git, and Jira, plus hands-on fluency with agentic AI tools (e.g., Claude) and code editors for prototyping in production.\n- Proven track record designing solutions that span multiple teams and complex workflows.",
       "keywords": [
         {
           "keyword": "B2B Marketplace",
           "inProfile": true,
           "relevance": "required",
-          "note": "Lead Product Designer for Tackle.io multi-cloud B2B marketplace ($8.8B GMV)"
+          "note": "Led multi-cloud marketplace transactional workflows at Tackle.io ($8.8B GMV)"
         },
         {
           "keyword": "Systems Thinking",
           "inProfile": true,
           "relevance": "required",
-          "note": "Built scalable Figma design systems and cross-workflow architecture"
+          "note": "Built scalable Figma design system at Infragistics and enterprise workflows at Tackle.io"
         },
         {
           "keyword": "Figma",
           "inProfile": true,
           "relevance": "required",
-          "note": "Core daily tool including Figma Make"
+          "note": "Core design and prototyping tool across Tackle.io and Infragistics"
         },
         {
-          "keyword": "AI & Agentic Tools",
+          "keyword": "AI-Assisted Workflows",
           "inProfile": true,
           "relevance": "required",
-          "note": "Uses Cursor and Figma Make for rapid prototyping and discovery"
+          "note": "Uses Figma Make and Cursor for rapid prototyping and stakeholder alignment"
         },
         {
-          "keyword": "Mentorship",
+          "keyword": "Mentorship & Design Leadership",
+          "inProfile": true,
+          "relevance": "required",
+          "note": "Managed and mentored 3 designers at Infragistics; Lead Product Designer at Tackle.io"
+        },
+        {
+          "keyword": "Git & Code Editors",
           "inProfile": true,
           "relevance": "preferred",
-          "note": "Managed and mentored a team of 3 designers at Infragistics"
-        },
-        {
-          "keyword": "Git / Code Prototyping",
-          "inProfile": true,
-          "relevance": "required",
-          "note": "Uses Cursor; comfortable bridging design and engineering"
+          "note": "Uses Cursor for AI-assisted prototyping; should highlight Git/codebase familiarity"
         }
       ],
       "status": "New",
-      "scannedAt": "2026-12-30T00:38:34.766Z",
+      "scannedAt": "2026-12-30T18:27:55.766Z",
       "isNew": true
     }
   ],
-  "scannedAt": "2026-12-30T00:39:30.136Z"
+  "scannedAt": "2026-12-30T18:29:07.909Z"
 }
