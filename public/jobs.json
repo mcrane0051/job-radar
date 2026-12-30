@@ -1036,54 +1036,54 @@
     {
       "id": "job-7rz47",
       "title": "Senior Product Designer",
+      "specialty": "Market Survey",
       "company": "ApartmentIQ",
       "companyDomain": "apartmentiq.io",
-      "industry": "B2B SaaS / PropTech",
-      "location": "Remote (U.S.)",
-      "postedAt": "2026-12-20",
+      "industry": "B2B SaaS",
+      "location": "Remote (U.S. Only)",
+      "postedAt": "2026-12-28",
       "fitScore": 9,
       "fitTier": "Strong Fit",
-      "fitExplanation": "Strong alignment with Michael's B2B SaaS expertise in data-dense interfaces, enterprise workflows, and bringing visual hierarchy and polish to complex operational systems. ApartmentIQ is Series C, profitable, and fully remote in the U.S.",
-      "source": "Himalayas / Greenhouse",
+      "fitExplanation": "Strong alignment with Michael's 10+ years of complex, data-heavy B2B SaaS experience, revenue/pricing workflows, and daily use of AI tools in design. Fully remote U.S. role at a profitable Series C company.",
+      "source": "Greenhouse / UI/UX Jobs Board",
       "applyUrl": "N/A",
       "isOffLinkedIn": true,
-      "jobDescription": "ApartmentIQ is a profitable, Series C PropTech data and AI SaaS platform serving over 1,500 multifamily portfolios. You will own end-to-end product design for their core Market Survey product, transforming complex, data-heavy workflows into cohesive, intuitive experiences.\n\nCore Responsibilities:\n• Own design for the Market Survey product from discovery through shipped, QA'd features.\n• Shape dozens of metrics across comp sets, lease terms, and time into clear, cohesive user flows for property, regional, revenue, and asset managers.\n• Evolve existing workflows while introducing AI-powered features that deliver new customer value.\n• Partner closely with a product manager and engineering lead, utilizing customer calls, internal SMEs, and AI tools as research partners.\n\nRequirements:\n• 5+ years of product design experience shipping data-heavy applications, ideally B2B SaaS (analytics, dashboards, or BI).\n• Portfolio demonstrating clear problem-solving, trade-offs weighed, and post-launch outcomes.\n• Daily, hands-on use of AI tools in the design process with strong judgment on improving output.\n• Exceptional craft in data visualization, information hierarchy, and dense interfaces.",
-      "specialty": "Market Survey",
+      "jobDescription": "ApartmentIQ is a profitable, Series C B2B SaaS data platform for the multifamily real estate industry. The Senior Product Designer will own the Market Survey product, transforming complex pricing, rent, concession, and comp-set metrics into clear, cohesive workflows while introducing AI-powered capabilities.\n\nCore Responsibilities:\n- Evolve the Market Survey product by simplifying dense data workflows including tables, charts, comp sets, and reporting\n- Partner with product and engineering to design AI-powered features that turn unstructured or incomplete data into clear, verifiable insights\n- Establish strong information hierarchy, sensible defaults, and tailored detail for diverse user personas (onsite teams, regional, revenue, and asset managers)\n- Ship small UI improvements and bug fixes directly via agentic coding workflows and pull requests\n- Experiment with AI tools to accelerate team velocity and share effective practices\n\nRequirements:\n- 5+ years of product design experience shipping data-heavy B2B SaaS applications (analytics, dashboards, BI)\n- Portfolio demonstrating end-to-end design process, trade-offs, and post-launch outcomes\n- Daily hands-on fluency with AI tools in the design workflow\n- Strong craft in data visualization, information hierarchy, and polished dense interfaces",
       "keywords": [
         {
           "keyword": "B2B SaaS",
           "inProfile": true,
           "relevance": "required",
-          "note": "10+ years of complex B2B SaaS product design experience at Tackle.io and Infragistics."
+          "note": "10+ years in complex B2B SaaS (Tackle.io, Infragistics)"
         },
         {
           "keyword": "Data-Heavy Interfaces",
           "inProfile": true,
           "relevance": "required",
-          "note": "Designed enterprise multi-cloud reporting, revenue tracking, and reconciliation interfaces."
+          "note": "Extensive experience with enterprise revenue tracking and reporting"
         },
         {
-          "keyword": "Information Hierarchy",
+          "keyword": "AI Tools",
           "inProfile": true,
           "relevance": "required",
-          "note": "Core design philosophy focuses on visual hierarchy and clarity in information-dense software."
-        },
-        {
-          "keyword": "AI Design Tools",
-          "inProfile": true,
-          "relevance": "required",
-          "note": "Uses Figma Make and Cursor to accelerate discovery and prototyping."
+          "note": "Uses Figma Make and Cursor in daily workflow"
         },
         {
           "keyword": "Data Visualization",
           "inProfile": true,
+          "relevance": "required",
+          "note": "Core strength in information hierarchy and dense enterprise UI"
+        },
+        {
+          "keyword": "Prototyping",
+          "inProfile": true,
           "relevance": "preferred",
-          "note": "Experience designing analytics, reporting, and revenue tracking interfaces."
+          "note": "Rapid prototyping and cross-functional collaboration with engineering"
         }
       ],
       "status": "New",
-      "scannedAt": "2026-12-23T23:44:21.479Z",
-      "isNew": false
+      "scannedAt": "2026-12-30T00:38:34.766Z",
+      "isNew": true
     },
     {
       "id": "job-pq4u9g",
@@ -1278,43 +1278,54 @@
     {
       "id": "job-qby5p6",
       "title": "Senior Product Designer",
+      "specialty": "Fan Supply",
       "company": "StubHub",
       "companyDomain": "stubhub.com",
       "industry": "Marketplace",
-      "location": "Hybrid - New York, NY",
-      "postedAt": "2026-12-23",
+      "location": "Hybrid in New York, NY",
+      "postedAt": "2026-12-29",
       "fitScore": 7,
       "fitTier": "Good Fit",
-      "fitExplanation": "Aligns well with Michael's seller-workflow and marketplace transaction experience (listing, pricing, delivery, payouts), with deductions for Hybrid NYC (3 days/week) and consumer live-events focus rather than B2B SaaS.",
-      "source": "Greenhouse",
+      "fitExplanation": "Strong domain alignment with Michael's seller workflow and transactional onboarding experience at Tackle.io (500+ enterprise sellers, private offers, payouts). Score adjusted by 2 points due to 3-day/week hybrid NYC requirement.",
+      "source": "Greenhouse / eFinancialCareers",
       "applyUrl": "N/A",
-      "isOffLinkedIn": false,
-      "jobDescription": "Summary: StubHub is hiring a Senior Product Designer on the Fan Supply team in New York (Hybrid, 3 days/week in office) to lead end-to-end design for seller marketplace workflows across web and mobile.\n\nCore Responsibilities:\n- Lead end-to-end design for a focused area of the seller journey, from listing creation and pricing to ticket delivery and payouts.\n- Partner with product, engineering, and data to shape strategy and roadmap priorities.\n- Simplify complex ticketing rules, marketplace dynamics, and operational constraints into trustworthy experiences.\n- Use research, experimentation, and AI-enabled prototyping tools to iterate.\n\nRequirements:\n- 5+ years of product design experience, including 2+ years leading large-scope design projects.\n- Strong portfolio demonstrating interaction and visual craft on complex workflows with edge cases.\n- Experience designing across responsive web and native mobile (iOS/Android).",
-      "specialty": "Fan Supply",
-      "salary": "$180k - $210k",
+      "isOffLinkedIn": true,
+      "jobDescription": "StubHub is a global live-event ticket marketplace seeking a Senior Product Designer for its Fan Supply team. This role focuses on making the end-to-end seller experience simple, trustworthy, and intuitive across web and mobile—from listing creation and pricing to ticket delivery and payout.\n\nCore Responsibilities:\n- Lead end-to-end UX/UI design for a focused area of the Fan Supply seller journey with minimal oversight\n- Partner closely with product, engineering, and data teams to frame problems, identify opportunities, and shape roadmap priorities\n- Translate complex marketplace and transactional seller workflows into intuitive, trustworthy web and mobile experiences\n- Develop a compelling long-term vision for seller experiences while iterating continuously using customer insights and experimentation\n\nRequirements:\n- Proven experience as a Senior Product Designer owning complex end-to-end user journeys across web and mobile\n- Strong cross-functional partnership skills with product management, engineering, and data analytics\n- Experience using experimentation and user research to drive marketplace health and conversion\n- Ability to work hybrid (3 days in office, 2 days remote) in New York, NY",
       "keywords": [
         {
           "keyword": "Seller Workflows",
           "inProfile": true,
           "relevance": "required",
-          "note": "Enabled 500+ enterprise sellers to onboard and transact self-serve at Tackle.io"
+          "note": "Designed self-serve seller onboarding and transaction flows at Tackle.io"
         },
         {
-          "keyword": "Marketplace Dynamics",
+          "keyword": "Marketplace",
           "inProfile": true,
           "relevance": "required",
-          "note": "Deep cloud marketplace transaction experience"
+          "note": "Deep experience in cloud marketplace transactions and payouts"
         },
         {
-          "keyword": "Cross-Platform Design",
+          "keyword": "End-to-End Design",
           "inProfile": true,
           "relevance": "required",
-          "note": "Led web, macOS, iOS, and Android design for Slingshot"
+          "note": "Full lifecycle ownership from 0-to-1 discovery to shipped outcomes"
+        },
+        {
+          "keyword": "Cross-Functional Collaboration",
+          "inProfile": true,
+          "relevance": "required",
+          "note": "Embedded partnership with PM, engineering, and data teams"
+        },
+        {
+          "keyword": "Experimentation",
+          "inProfile": true,
+          "relevance": "preferred",
+          "note": "Data-driven iteration (increased sign-up conversion from 16% to 71%)"
         }
       ],
       "status": "New",
-      "scannedAt": "2026-12-26T22:48:15.804Z",
-      "isNew": false
+      "scannedAt": "2026-12-30T00:38:34.766Z",
+      "isNew": true
     },
     {
       "id": "job-ib7j1e",
@@ -2094,65 +2105,59 @@
       "id": "job-uwwqvy",
       "title": "Staff Product Designer",
       "company": "Nivoda",
-      "companyDomain": "nivoda.com",
+      "companyDomain": "nivoda.net",
       "industry": "B2B Marketplace",
-      "location": "Remote (NYC / U.S.)",
+      "location": "Hybrid in New York, NY (Remote OK)",
       "postedAt": "2026-12-28",
       "fitScore": 9,
       "fitTier": "Strong Fit",
-      "fitExplanation": "Strong alignment with Michael's 10+ years of B2B SaaS and marketplace experience at Tackle.io. Nivoda is a Series C ($96M raised) B2B marketplace seeking a Staff-level IC to set interaction standards, lead ambiguous cross-team workflows, mentor designers, and leverage AI tools (e.g., Cursor/Claude) alongside Figma.",
-      "source": "Ashby",
-      "applyUrl": "https://jobs.ashbyhq.com/nivoda",
+      "fitExplanation": "Near-ideal match for Michael's Staff-level readiness, B2B marketplace transaction expertise, and systems thinking. Series C company with strong AI-forward design culture; scored 9 reflecting potential NYC hybrid requirement.",
+      "source": "Ashby / The Design Project",
+      "applyUrl": "N/A",
       "isOffLinkedIn": true,
-      "jobDescription": "Nivoda is a Series C B2B marketplace and operating system for the global jewelry industry, connecting buyers, manufacturers, and suppliers across 70+ countries. Reporting to the Head of Design, the Staff Product Designer will own the design direction across multiple product areas and workflows.\n\nCore Responsibilities:\n- Translate ambiguous, cross-functional problem spaces into actionable product direction and shipped experiences.\n- Own end-to-end design from concept through launch, delivering high-fidelity designs and production-ready prototypes.\n- Set interaction patterns, craft standards, and systems-level frameworks that other designers build upon.\n- Leverage AI and agentic tools (such as Claude and LLM-powered workflows) to build shared team leverage, prompt libraries, and workflow automations.\n- Partner closely with Product, Engineering, and Commercial leaders to influence roadmaps using research, data, and prototypes.\n- Mentor designers, contribute to hiring, and engage directly with customers.\n\nRequirements:\n- 8+ years of product design experience with a portfolio demonstrating craft excellence, systems thinking, and leadership through influence.\n- Strong proficiency in Figma, Git, and Jira, plus hands-on fluency with AI/agentic tools and code editors for prototyping in production.\n- Proven track record of designing cohesive solutions across complex, multi-team workflows and driving measurable business outcomes.",
+      "jobDescription": "Nivoda is a Series C B2B marketplace operating system for the global jewelry industry across 70+ countries. Reporting to the Head of Design, the Staff Product Designer will set design direction across multiple product areas and act as a peer to product and engineering leaders.\n\nCore Responsibilities:\n- Shape ambiguous, cross-team problems into shipped products while balancing craft, speed, and measurable business impact\n- Own end-to-end design from concept to launch, delivering high-fidelity designs and production-ready prototypes\n- Design across interconnected marketplace workflows and build shared leverage (prompt libraries, component generators, workflow automations)\n- Partner with product, engineering, and commercial teams, influencing roadmaps through research, data, and working prototypes\n- Engage directly with buyers and suppliers to ground decisions in customer reality\n- Mentor other designers and raise the team's craft and AI fluency bar\n\nRequirements:\n- 8+ years of product design experience with a portfolio showing craft excellence, systems thinking, and leadership through influence\n- Strong practical proficiency in Figma, Git, and Jira, plus hands-on fluency with agentic AI tools (e.g., Claude)\n- Comfort using code editors and LLM-powered tools for production prototyping and codebase contributions\n- Track record of designing solutions that span multiple teams and complex workflows",
       "keywords": [
         {
           "keyword": "B2B Marketplace",
           "inProfile": true,
           "relevance": "required",
-          "note": "Led multi-cloud marketplace transaction workflows ($8.8B GMV) at Tackle.io"
-        },
-        {
-          "keyword": "Staff Product Designer",
-          "inProfile": true,
-          "relevance": "required",
-          "note": "10+ years experience including 4+ years as Lead Product Designer"
+          "note": "Lead Product Designer for Tackle.io multi-cloud B2B marketplace ($8.8B GMV)"
         },
         {
           "keyword": "Systems Thinking",
           "inProfile": true,
           "relevance": "required",
-          "note": "Built and scaled Figma design systems at Infragistics and Tackle.io"
+          "note": "Built scalable Figma design systems and cross-workflow architecture"
         },
         {
           "keyword": "Figma",
           "inProfile": true,
           "relevance": "required",
-          "note": "Core daily design and prototyping tool"
+          "note": "Core daily tool including Figma Make"
         },
         {
-          "keyword": "AI Tools & Prototyping",
+          "keyword": "AI & Agentic Tools",
           "inProfile": true,
           "relevance": "required",
-          "note": "Uses Figma Make and Cursor to accelerate discovery and prototyping"
-        },
-        {
-          "keyword": "Git & Production Code",
-          "inProfile": false,
-          "relevance": "preferred",
-          "note": "Uses Cursor for prototyping, though direct Git/production code contributions may be a stretch"
+          "note": "Uses Cursor and Figma Make for rapid prototyping and discovery"
         },
         {
           "keyword": "Mentorship",
           "inProfile": true,
           "relevance": "preferred",
           "note": "Managed and mentored a team of 3 designers at Infragistics"
+        },
+        {
+          "keyword": "Git / Code Prototyping",
+          "inProfile": true,
+          "relevance": "required",
+          "note": "Uses Cursor; comfortable bridging design and engineering"
         }
       ],
       "status": "New",
-      "scannedAt": "2026-12-29T18:51:03.653Z",
+      "scannedAt": "2026-12-30T00:38:34.766Z",
       "isNew": true
     }
   ],
-  "scannedAt": "2026-12-29T18:51:57.901Z"
+  "scannedAt": "2026-12-30T00:39:30.136Z"
 }
