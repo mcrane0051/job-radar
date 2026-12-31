@@ -251,58 +251,6 @@
       "isNew": false
     },
     {
-      "id": "job-dvpkp2",
-      "title": "Senior Product Designer",
-      "company": "Toast",
-      "companyDomain": "toasttab.com",
-      "industry": "B2B SaaS",
-      "location": "Remote (U.S.)",
-      "postedAt": "2026-12-14",
-      "fitScore": 8,
-      "fitTier": "Good Fit",
-      "fitExplanation": "Solid fit for Michael's expertise in information-dense enterprise workflows, error recovery, accessibility, and design systems. Remote U.S. (EST preferred, matching NJ base) and public B2B SaaS company stage align well, though hospitality/kitchen ops is a newer domain.",
-      "source": "Toast Careers",
-      "applyUrl": "N/A",
-      "isOffLinkedIn": true,
-      "jobDescription": "Toast is looking for a Senior Product Designer to lead design for its Kitchen Display System (KDS) and Kitchen Operations workflows, helping cooks, expediters, and managers coordinate orders efficiently during high-volume service.\n\nCore Responsibilities:\n- Own end-to-end design from discovery and problem framing through prototyping, testing, launch, and iteration\n- Conduct field research with kitchen teams to understand ticket routing, prep station workflows, and handoffs\n- Design scannable, high-clarity interfaces and interactions that hold up under pressure across screen sizes and station layouts\n- Partner with Product and Engineering to balance tradeoffs and align kitchen experiences with front-of-house teams\n- Define success metrics using customer feedback and product data, and contribute reusable patterns to the Toast design system\n- Mentor other designers through critique\n\nRequirements:\n- 5+ years of product design experience with a portfolio showing end-to-end ownership of shipped work and measurable outcomes\n- Strong interaction and visual design skills, especially for dense information, accessibility, edge cases, and error recovery",
-      "specialty": "Kitchen Operations",
-      "keywords": [
-        {
-          "keyword": "B2B SaaS",
-          "inProfile": true,
-          "relevance": "required",
-          "note": "10+ years in B2B SaaS enterprise workflows"
-        },
-        {
-          "keyword": "Information Architecture",
-          "inProfile": true,
-          "relevance": "required",
-          "note": "Specializes in information-dense enterprise interfaces"
-        },
-        {
-          "keyword": "Design Systems",
-          "inProfile": true,
-          "relevance": "required",
-          "note": "Built and contributed to scalable Figma design systems"
-        },
-        {
-          "keyword": "Accessibility",
-          "inProfile": true,
-          "relevance": "required",
-          "note": "Core design practice skill listed in profile"
-        },
-        {
-          "keyword": "Prototyping",
-          "inProfile": true,
-          "relevance": "required",
-          "note": "High-fidelity interactive prototyping experience"
-        }
-      ],
-      "status": "New",
-      "scannedAt": "2026-12-16T20:17:57.746Z",
-      "isNew": false
-    },
-    {
       "id": "job-jged8i",
       "title": "Staff Product Designer",
       "specialty": "Personal Banking",
@@ -406,58 +354,6 @@
       ],
       "status": "New",
       "scannedAt": "2026-12-19T15:55:05.091Z",
-      "isNew": false
-    },
-    {
-      "id": "job-1rl6ku",
-      "title": "Senior Product Designer",
-      "company": "Harvey",
-      "companyDomain": "harvey.ai",
-      "industry": "Enterprise Software",
-      "location": "Hybrid - New York, NY",
-      "postedAt": "2026-12-14",
-      "fitScore": 7,
-      "fitTier": "Good Fit",
-      "fitExplanation": "Strong match on complex enterprise AI workflows, design systems, visual/interaction craft, and user research at a Series C+ company. Score reflects a 1-2 point deduction because the role is Hybrid in NYC rather than Remote.",
-      "source": "Ashby",
-      "applyUrl": "N/A",
-      "isOffLinkedIn": true,
-      "jobDescription": "Harvey is seeking a Senior Product Designer in New York to craft intuitive, trustworthy enterprise AI interfaces for legal and professional services.\n\nCore Responsibilities:\n- Lead the design of end-to-end product experiences from initial concept through polished execution\n- Collaborate closely with product managers, engineers, and AI researchers to translate business objectives into user-centered designs\n- Craft interfaces that help users understand, trust, and effectively guide AI outputs\n- Shape and refine the design system to ensure a cohesive, scalable visual language across the product\n- Conduct user research and build interactive prototypes to validate new features, workflows, and interactions\n\nRequirements:\n- 5+ years of experience designing products in a fast-paced environment with a strong portfolio\n- Ability to simplify complex challenges into intuitive experiences\n- Deep understanding of design systems and strong visual and interaction design craft\n- Experience conducting user research and articulating design rationale to stakeholders",
-      "salary": "$167.5k - $251.3k",
-      "keywords": [
-        {
-          "keyword": "Enterprise Software",
-          "inProfile": true,
-          "relevance": "required",
-          "note": "Deep background in high-stakes enterprise B2B SaaS"
-        },
-        {
-          "keyword": "Design Systems",
-          "inProfile": true,
-          "relevance": "required",
-          "note": "Established and scaled Figma component libraries"
-        },
-        {
-          "keyword": "User Research",
-          "inProfile": true,
-          "relevance": "required",
-          "note": "Conducted user research across 10+ companies and stakeholder workshops"
-        },
-        {
-          "keyword": "Prototyping",
-          "inProfile": true,
-          "relevance": "required",
-          "note": "Rapid and interactive prototyping with Figma and AI tools"
-        },
-        {
-          "keyword": "Visual Design",
-          "inProfile": true,
-          "relevance": "required",
-          "note": "Graphic design foundation focused on clarity and trust"
-        }
-      ],
-      "status": "New",
-      "scannedAt": "2026-12-16T20:17:57.746Z",
       "isNew": false
     },
     {
@@ -795,46 +691,53 @@
       "title": "Senior Product Designer",
       "company": "Coinbase",
       "companyDomain": "coinbase.com",
-      "industry": "Fintech & Cloud Infrastructure",
+      "industry": "Fintech",
       "location": "Remote (US)",
-      "postedAt": "2026-12-16",
+      "postedAt": "2026-12-29",
       "fitScore": 9,
       "fitTier": "Strong Fit",
-      "fitExplanation": "High alignment with Michael's strength in data-dense enterprise UX, visual workflow builders, and ambiguous 0-to-1 platform problem spaces.",
-      "source": "Coinbase Careers",
+      "fitExplanation": "Excellent match for Michael's experience in high-stakes financial and transactional workflows, real-time data systems, and visual craft. Public fintech leader offering fully remote U.S. work.",
+      "source": "Greenhouse",
       "applyUrl": "N/A",
-      "isOffLinkedIn": false,
-      "jobDescription": "Coinbase's Platform Design and Research team is hiring a Senior Product Designer for its Infra pillar to bring design rigor to internal tools and dashboards used across the company.\n\nCore Responsibilities:\n- Contribute to product and design strategy across Coinbase's infrastructure tools.\n- Design high-craft UI and interaction patterns for data-intensive enterprise tools, including visual workflow builders, configuration management systems, and real-time operational dashboards.\n- Own end-to-end design for release-pipeline experiences, giving engineers visibility into code deployment.\n- Independently define ambiguous problem spaces using research and usage data.\n\nRequirements:\n- 7+ years of professional product design experience owning end-to-end flows from discovery through launch.\n- Strong background in data-heavy, workflow-intensive enterprise or infrastructure products.",
-      "specialty": "Platform",
+      "isOffLinkedIn": true,
+      "specialty": "Prediction Markets",
+      "salary": "$180,370 - $212,200",
+      "jobDescription": "Coinbase is hiring a Senior Product Designer to join its Prediction Markets team within the Consumer & Business group. You will own the customer experience inside the Coinbase app for trading on real-world event outcomes.\n\nCore Responsibilities:\n- Own end-to-end product design for Prediction Markets across mobile and web, spanning market discovery, browsing, pricing, order entry, settlement, and payout.\n- Design engagement and retention loops including watchlists, alerts, resolution updates, and post-payout journeys.\n- Partner with Product Management and Engineering to shape the roadmap, scope iterative releases, and incorporate real-time data constraints.\n- Collaborate with Product Creative on visual expression for major events and mentor other designers through critiques.\n\nRequirements:\n- 5+ years of product design experience shipping products at scale on web and mobile.\n- Portfolio demonstrating end-to-end product design, strong UX thinking, systems thinking across surfaces, and high visual craft.\n- Experience incorporating technical constraints and real-time data into design decisions, plus responsible use of generative AI.",
       "keywords": [
         {
-          "keyword": "Enterprise UX",
+          "keyword": "Transactional & Settlement Flows",
           "inProfile": true,
           "relevance": "required",
-          "note": "Extensive enterprise workflow design at Tackle.io and Infragistics"
+          "note": "Designed core transaction and payment reconciliation flows at Tackle.io"
         },
         {
-          "keyword": "Data-Heavy Interfaces",
+          "keyword": "Systems Thinking",
           "inProfile": true,
           "relevance": "required",
-          "note": "Designed revenue tracking, field mapping, and reporting interfaces"
+          "note": "Strong systems design background across enterprise platforms"
         },
         {
-          "keyword": "0-to-1 Discovery",
+          "keyword": "Visual Craft",
           "inProfile": true,
           "relevance": "required",
-          "note": "Led 0-to-1 design for Slingshot and Tackle Contracts & Payments"
+          "note": "Foundation in visual systems and graphic design"
         },
         {
-          "keyword": "Workflow Builders",
+          "keyword": "Generative AI",
           "inProfile": true,
           "relevance": "preferred",
-          "note": "Experience with complex multi-step transactional and mapping flows"
+          "note": "Uses Figma Make and Cursor for rapid prototyping"
+        },
+        {
+          "keyword": "5+ Years Experience",
+          "inProfile": true,
+          "relevance": "required",
+          "note": "10+ years of product design experience"
         }
       ],
       "status": "New",
-      "scannedAt": "2026-12-19T15:55:05.091Z",
-      "isNew": false
+      "scannedAt": "2026-12-31T00:28:45.493Z",
+      "isNew": true
     },
     {
       "id": "job-iis5d1",
@@ -1816,46 +1719,52 @@
       "title": "Senior Product Designer",
       "company": "Point Digital Finance",
       "companyDomain": "point.com",
-      "industry": "FinTech",
-      "location": "Remote",
-      "postedAt": "2026-12-22",
+      "industry": "Fintech",
+      "location": "Remote (US)",
+      "postedAt": "2026-12-29",
       "fitScore": 8,
       "fitTier": "Good Fit",
-      "fitExplanation": "Solid remote FinTech role at a Series C company backed by Andreessen Horowitz and Ribbit Capital. Owning high-stakes home-equity financial workflows from application to exit aligns closely with Michael's expertise in trustworthy transactional and financial interfaces.",
+      "fitExplanation": "Good fit for Michael's fintech-adjacent and complex multi-step workflow expertise. Series C home equity fintech offering 100% remote U.S. work and strong alignment on dashboards, onboarding/application flows, and AI prototyping.",
       "source": "Greenhouse",
       "applyUrl": "N/A",
       "isOffLinkedIn": true,
-      "jobDescription": "Point Digital Finance is looking for a Senior Product Designer to own homeowner application-to-exit digital experiences on its home-equity investment platform.\n\nCore Responsibilities:\n- Lead end-to-end product design across complex homeowner financial journeys from application through servicing and exit\n- Translate dense financial concepts and multi-step workflows into clear, trustworthy user experiences\n- Partner closely with product managers and engineers to define requirements, prototype, and ship high-impact features\n\nRequirements:\n- 4+ years of product design experience with a portfolio demonstrating end-to-end ownership\n- Experience simplifying complex, high-stakes workflows in fintech or regulated industries\n- Strong interaction design, information architecture, and prototyping skills",
-      "salary": "$150k - $196k",
+      "salary": "$177,650 - $196,350",
+      "jobDescription": "Point Digital Finance is a Series C fintech platform ($246M raised) enabling homeowners to access home equity. As a Senior Product Designer, you will own the post-application homeowner experience from submission through funding and exit.\n\nCore Responsibilities:\n- Own end-to-end design of the homeowner dashboard, status updates, document upload, and task flows from application submission to funding.\n- Lead customer research with homeowners and internal support teams, pairing qualitative insights with funnel analytics and A/B experiments.\n- Partner with Product, Engineering, Operations, and Compliance to scope iterative MVPs and navigate regulatory constraints.\n- Contribute to design systems to ensure consistency across homeowner-facing touchpoints.\n\nRequirements:\n- 4+ years of product design experience with a portfolio showing end-to-end ownership of complex, multi-step flows and measurable outcomes.\n- Comfort with product analytics, A/B testing, user research, and navigating regulatory constraints.\n- Fluency in Figma, strong visual design skills, and AI prototyping skills.",
       "keywords": [
         {
-          "keyword": "FinTech",
+          "keyword": "Fintech & Complex Workflows",
           "inProfile": true,
           "relevance": "required",
-          "note": "FinTech-adjacent payment reconciliation and transaction experience"
+          "note": "Led payment reconciliation and multi-step deal workflows at Tackle.io"
         },
         {
-          "keyword": "Transactional Workflows",
+          "keyword": "Conversion & Funnel Optimization",
           "inProfile": true,
           "relevance": "required",
-          "note": "Redesigned core transaction flows at Tackle.io"
+          "note": "Increased sign-up conversion from 16% to 71% at Infragistics"
         },
         {
-          "keyword": "Information Architecture",
+          "keyword": "AI Prototyping",
           "inProfile": true,
           "relevance": "required",
-          "note": "Listed in candidate's design practice"
+          "note": "Uses Figma Make and Cursor for rapid prototyping"
         },
         {
-          "keyword": "End-to-End Ownership",
+          "keyword": "Figma",
           "inProfile": true,
           "relevance": "required",
-          "note": "Operates across full design lifecycle"
+          "note": "Deep mastery of Figma and design systems"
+        },
+        {
+          "keyword": "A/B Testing & Analytics",
+          "inProfile": true,
+          "relevance": "preferred",
+          "note": "Experienced with Amplitude, Pendo, and data-driven iteration"
         }
       ],
       "status": "New",
-      "scannedAt": "2026-12-25T17:46:46.650Z",
-      "isNew": false
+      "scannedAt": "2026-12-31T00:28:45.493Z",
+      "isNew": true
     },
     {
       "id": "job-9la9tn",
@@ -2106,58 +2015,105 @@
       "title": "Staff Product Designer",
       "company": "Nivoda",
       "companyDomain": "nivoda.com",
-      "industry": "B2B Marketplace / B2B SaaS",
-      "location": "Remote (US)",
-      "postedAt": "2026-12-28",
+      "industry": "B2B Marketplace",
+      "location": "Remote (US) / Hybrid NYC",
+      "postedAt": "2026-12-29",
       "fitScore": 9,
       "fitTier": "Strong Fit",
-      "fitExplanation": "Strong alignment with Michael's 10+ years of B2B SaaS and marketplace experience. At Tackle.io, he led complex multi-party seller/buyer transactional workflows ($8.8B GMV) and self-serve onboarding, which directly translates to Nivoda's global B2B jewelry marketplace. His background in establishing design systems, mentoring designers, and using AI prototyping tools (Figma Make, Cursor) aligns closely with Nivoda's need for a Staff IC who sets interaction standards, builds AI workflow leverage, and ships production-ready prototypes.",
-      "source": "Ashby",
+      "fitExplanation": "Strong alignment with Michael's B2B marketplace and complex transactional workflow background at Tackle.io. Series C company seeking 8+ years of experience, systems thinking, high visual craft, cross-team leadership, and daily fluency with AI tools like Claude.",
+      "source": "Ashby / Jobicy",
       "applyUrl": "N/A",
       "isOffLinkedIn": true,
-      "jobDescription": "Nivoda is a Series C B2B marketplace and operating system for the global jewelry industry, connecting buyers, manufacturers, and suppliers across 70+ countries. Reporting to the Head of Design, the Staff Product Designer will set the design direction across multiple product areas and partner with product and engineering leaders.\n\nCore Responsibilities:\n- Turn ambiguous, cross-team problems into shipped work by balancing craft, speed, and measurable business impact.\n- Own end-to-end design from concept to launch, delivering high-fidelity designs and production-ready prototypes.\n- Set interaction patterns and design standards that other designers build upon.\n- Design across interconnected workflows and build shared leverage such as prompt libraries, component generators, and workflow automations.\n- Coach colleagues on responsible AI usage and mentor other designers.\n- Partner closely with product, engineering, and commercial teams, staying close to customers through direct research and data.\n\nRequirements:\n- 8+ years of product design or relevant experience.\n- Portfolio demonstrating visual craft excellence, systems thinking, and leadership through influence.\n- Practical experience with Figma, Git, and Jira, plus hands-on fluency with agentic AI tools (e.g., Claude) and code editors for prototyping in production.\n- Proven track record designing solutions that span multiple teams and complex workflows.",
+      "jobDescription": "Nivoda is a Series C B2B marketplace for the global jewelry industry connecting retailers, manufacturers, and suppliers across 70+ countries. As a Staff Product Designer reporting to the Head of Design, you will set design direction across multiple product areas and partner with product and engineering leaders.\n\nCore Responsibilities:\n- Shape ambiguous, cross-team problems into shipped product solutions while balancing craft, speed, and measurable business outcomes.\n- Own end-to-end design from concept to launch, delivering high-fidelity designs and production-ready prototypes.\n- Solve problems spanning multiple workflows and build shared leverage including component generators, prompt libraries, and workflow automations.\n- Coach colleagues on responsible AI usage and set interaction patterns and standards for the broader design team.\n\nRequirements:\n- 8+ years of product design or relevant experience with a portfolio demonstrating craft excellence, systems thinking, and leadership through influence.\n- Practical experience with Figma, Git, and Jira, plus hands-on fluency with agentic AI tools such as Claude and code editors.\n- Track record of designing scalable solutions across teams and complex workflows.",
       "keywords": [
         {
           "keyword": "B2B Marketplace",
           "inProfile": true,
           "relevance": "required",
-          "note": "Led multi-cloud marketplace transactional workflows at Tackle.io ($8.8B GMV)"
+          "note": "Led multi-cloud B2B marketplace transaction workflows at Tackle.io"
         },
         {
           "keyword": "Systems Thinking",
           "inProfile": true,
           "relevance": "required",
-          "note": "Built scalable Figma design system at Infragistics and enterprise workflows at Tackle.io"
+          "note": "Architected scalable design systems and complex enterprise workflows"
+        },
+        {
+          "keyword": "AI-Assisted Design (Claude/LLM)",
+          "inProfile": true,
+          "relevance": "required",
+          "note": "Uses Figma Make and Cursor in daily discovery and prototyping"
         },
         {
           "keyword": "Figma",
           "inProfile": true,
           "relevance": "required",
-          "note": "Core design and prototyping tool across Tackle.io and Infragistics"
+          "note": "Core design and design system tool across 10+ years"
         },
         {
-          "keyword": "AI-Assisted Workflows",
+          "keyword": "8+ Years Experience",
           "inProfile": true,
           "relevance": "required",
-          "note": "Uses Figma Make and Cursor for rapid prototyping and stakeholder alignment"
-        },
-        {
-          "keyword": "Mentorship & Design Leadership",
-          "inProfile": true,
-          "relevance": "required",
-          "note": "Managed and mentored 3 designers at Infragistics; Lead Product Designer at Tackle.io"
-        },
-        {
-          "keyword": "Git & Code Editors",
-          "inProfile": true,
-          "relevance": "preferred",
-          "note": "Uses Cursor for AI-assisted prototyping; should highlight Git/codebase familiarity"
+          "note": "10+ years of product design experience"
         }
       ],
       "status": "New",
-      "scannedAt": "2026-12-30T18:27:55.766Z",
+      "scannedAt": "2026-12-31T00:28:45.493Z",
+      "isNew": true
+    },
+    {
+      "id": "job-j25a0l",
+      "title": "Staff Product Designer",
+      "company": "A Place for Mom",
+      "companyDomain": "aplaceformom.com",
+      "industry": "Marketplace",
+      "location": "Remote (US)",
+      "postedAt": "2026-12-29",
+      "fitScore": 8,
+      "fitTier": "Good Fit",
+      "fitExplanation": "Strong Staff-level remote U.S. opportunity at a well-funded, late-stage marketplace. Aligns well with Michael's strengths in complex multi-step decision journeys, CRM/advisor-connected workflows, and mentoring.",
+      "source": "Ashby / Jobicy",
+      "applyUrl": "N/A",
+      "isOffLinkedIn": true,
+      "specialty": "Family Experience",
+      "salary": "$165,000 - $185,000",
+      "jobDescription": "A Place for Mom is a growth-equity-backed senior care marketplace connecting families with senior living communities and advisors. As a Staff Product Designer, you will lead product design for Consumer Experience across web properties and advisor-connected workflows.\n\nCore Responsibilities:\n- Lead end-to-end product design for Consumer workstreams from discovery and journey mapping through production-ready design.\n- Design connected experiences across APFM.com, AgingCare, Care Hub, advisor-connected CRM workflows, and AI-enabled channels.\n- Partner with cross-functional teams to frame problems, define success criteria, and translate complex decisions into intuitive workflows.\n- Leverage research, analytics, and funnel data to inform decisions, strengthen shared design patterns, and mentor designers.\n\nRequirements:\n- 7+ years of product design experience with strong interaction design, information architecture, systems thinking, and product judgment.\n- Proficiency in Figma, SaaS/CRM-connected workflows, and active experimentation with AI tools while understanding trust and quality risks.\n- Ability to navigate ambiguity and keep broader marketplace and service journeys in view.",
+      "keywords": [
+        {
+          "keyword": "Marketplace Design",
+          "inProfile": true,
+          "relevance": "required",
+          "note": "Extensive marketplace UX experience at Tackle.io"
+        },
+        {
+          "keyword": "CRM & Advisor Workflows",
+          "inProfile": true,
+          "relevance": "preferred",
+          "note": "Designed Salesforce-integrated workflows at Tackle.io"
+        },
+        {
+          "keyword": "Figma",
+          "inProfile": true,
+          "relevance": "required",
+          "note": "Expert Figma and design systems user"
+        },
+        {
+          "keyword": "Mentorship",
+          "inProfile": true,
+          "relevance": "preferred",
+          "note": "Managed and mentored a team of 3 designers at Infragistics"
+        },
+        {
+          "keyword": "7+ Years Experience",
+          "inProfile": true,
+          "relevance": "required",
+          "note": "10+ years of product design experience"
+        }
+      ],
+      "status": "New",
+      "scannedAt": "2026-12-31T00:28:45.493Z",
       "isNew": true
     }
   ],
-  "scannedAt": "2026-12-30T18:29:07.909Z"
+  "scannedAt": "2026-12-31T00:29:33.893Z"
 }
