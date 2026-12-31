@@ -737,7 +737,7 @@
       ],
       "status": "New",
       "scannedAt": "2026-12-31T00:28:45.493Z",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "job-iis5d1",
@@ -1720,50 +1720,56 @@
       "company": "Point Digital Finance",
       "companyDomain": "point.com",
       "industry": "Fintech",
-      "location": "Remote (US)",
+      "location": "Remote (U.S. Only)",
       "postedAt": "2026-12-29",
       "fitScore": 8,
       "fitTier": "Good Fit",
-      "fitExplanation": "Good fit for Michael's fintech-adjacent and complex multi-step workflow expertise. Series C home equity fintech offering 100% remote U.S. work and strong alignment on dashboards, onboarding/application flows, and AI prototyping.",
+      "fitExplanation": "Strong fit for Michael's fintech-adjacent background in complex, regulated transactional flows and multi-step onboarding/application journeys. Point is a Series C fintech ($115M raised) offering full-stack home equity financial products in a remote-friendly US environment with a $177,650 - $196,350 salary range. Scored 8 rather than 9-10 because the primary user journey is homeowner/consumer-facing rather than B2B SaaS.",
       "source": "Greenhouse",
       "applyUrl": "N/A",
       "isOffLinkedIn": true,
+      "jobDescription": "Summary: Point is hiring a Senior Product Designer to own the end-to-end homeowner experience from application submission through funding and investment lifecycle on its full-stack home equity platform.\n\nCore Responsibilities:\n- Design homeowner dashboards, status updates, and task flows that guide users through document uploads, product confirmations, home appraisals, and review requests.\n- Partner closely with Product, Engineering, Operations, and Compliance to scope projects, navigate regulatory constraints, and ship high-quality work.\n- Break down design visions into iterative, shippable MVPs to learn quickly and drive measurable improvements in completion and satisfaction.\n- Contribute to shared design systems to maintain consistency across homeowner-facing touchpoints.\n\nRequirements:\n- 4+ years of product design experience with a portfolio showing end-to-end ownership of complex, multi-step flows.\n- Proficiency in Figma and experience contributing to design systems.\n- Proven ability to thrive in a fast-paced startup environment with a track record of measurable improvements in completion, engagement, or satisfaction.",
       "salary": "$177,650 - $196,350",
-      "jobDescription": "Point Digital Finance is a Series C fintech platform ($246M raised) enabling homeowners to access home equity. As a Senior Product Designer, you will own the post-application homeowner experience from submission through funding and exit.\n\nCore Responsibilities:\n- Own end-to-end design of the homeowner dashboard, status updates, document upload, and task flows from application submission to funding.\n- Lead customer research with homeowners and internal support teams, pairing qualitative insights with funnel analytics and A/B experiments.\n- Partner with Product, Engineering, Operations, and Compliance to scope iterative MVPs and navigate regulatory constraints.\n- Contribute to design systems to ensure consistency across homeowner-facing touchpoints.\n\nRequirements:\n- 4+ years of product design experience with a portfolio showing end-to-end ownership of complex, multi-step flows and measurable outcomes.\n- Comfort with product analytics, A/B testing, user research, and navigating regulatory constraints.\n- Fluency in Figma, strong visual design skills, and AI prototyping skills.",
       "keywords": [
-        {
-          "keyword": "Fintech & Complex Workflows",
-          "inProfile": true,
-          "relevance": "required",
-          "note": "Led payment reconciliation and multi-step deal workflows at Tackle.io"
-        },
-        {
-          "keyword": "Conversion & Funnel Optimization",
-          "inProfile": true,
-          "relevance": "required",
-          "note": "Increased sign-up conversion from 16% to 71% at Infragistics"
-        },
-        {
-          "keyword": "AI Prototyping",
-          "inProfile": true,
-          "relevance": "required",
-          "note": "Uses Figma Make and Cursor for rapid prototyping"
-        },
         {
           "keyword": "Figma",
           "inProfile": true,
           "relevance": "required",
-          "note": "Deep mastery of Figma and design systems"
+          "note": "Primary design tool in candidate profile"
         },
         {
-          "keyword": "A/B Testing & Analytics",
+          "keyword": "Design Systems",
+          "inProfile": true,
+          "relevance": "required",
+          "note": "Built and scaled Figma component libraries at Infragistics and Tackle"
+        },
+        {
+          "keyword": "Multi-step Flows",
+          "inProfile": true,
+          "relevance": "required",
+          "note": "Proven impact simplifying deal-booking and onboarding flows (+77% offer value, 16% to 71% sign-up conversion)"
+        },
+        {
+          "keyword": "Fintech",
+          "inProfile": true,
+          "relevance": "required",
+          "note": "Experience with payment reconciliation, contracts, and transactional flows"
+        },
+        {
+          "keyword": "MVP Delivery",
+          "inProfile": true,
+          "relevance": "required",
+          "note": "Designed and shipped MVPs for Tackle Contracts and Payments"
+        },
+        {
+          "keyword": "Compliance / Regulatory UX",
           "inProfile": true,
           "relevance": "preferred",
-          "note": "Experienced with Amplitude, Pendo, and data-driven iteration"
+          "note": "Experience designing in high-stakes enterprise financial/contract environments"
         }
       ],
       "status": "New",
-      "scannedAt": "2026-12-31T00:28:45.493Z",
+      "scannedAt": "2026-12-31T18:46:27.207Z",
       "isNew": true
     },
     {
@@ -2016,49 +2022,61 @@
       "company": "Nivoda",
       "companyDomain": "nivoda.com",
       "industry": "B2B Marketplace",
-      "location": "Remote (US) / Hybrid NYC",
-      "postedAt": "2026-12-29",
+      "location": "New York, NY (Hybrid)",
+      "postedAt": "2026-12-28",
       "fitScore": 9,
       "fitTier": "Strong Fit",
-      "fitExplanation": "Strong alignment with Michael's B2B marketplace and complex transactional workflow background at Tackle.io. Series C company seeking 8+ years of experience, systems thinking, high visual craft, cross-team leadership, and daily fluency with AI tools like Claude.",
-      "source": "Ashby / Jobicy",
+      "fitExplanation": "Strong alignment with Michael's B2B marketplace and transactional platform leadership at Tackle.io. Nivoda is a Series C B2B marketplace ($96M raised) building the operating system and financing workflows for the global jewellery industry. Requires 8+ years of experience, systems thinking, high visual craft, cross-workflow ownership, and fluency with AI/LLM prototyping tools. Deducted 1 point for NYC hybrid vs pure remote.",
+      "source": "Ashby",
       "applyUrl": "N/A",
       "isOffLinkedIn": true,
-      "jobDescription": "Nivoda is a Series C B2B marketplace for the global jewelry industry connecting retailers, manufacturers, and suppliers across 70+ countries. As a Staff Product Designer reporting to the Head of Design, you will set design direction across multiple product areas and partner with product and engineering leaders.\n\nCore Responsibilities:\n- Shape ambiguous, cross-team problems into shipped product solutions while balancing craft, speed, and measurable business outcomes.\n- Own end-to-end design from concept to launch, delivering high-fidelity designs and production-ready prototypes.\n- Solve problems spanning multiple workflows and build shared leverage including component generators, prompt libraries, and workflow automations.\n- Coach colleagues on responsible AI usage and set interaction patterns and standards for the broader design team.\n\nRequirements:\n- 8+ years of product design or relevant experience with a portfolio demonstrating craft excellence, systems thinking, and leadership through influence.\n- Practical experience with Figma, Git, and Jira, plus hands-on fluency with agentic AI tools such as Claude and code editors.\n- Track record of designing scalable solutions across teams and complex workflows.",
+      "jobDescription": "Summary: Nivoda is seeking a Staff Product Designer to own design direction across multiple product areas of its global B2B jewellery marketplace, reporting to the Head of Design and partnering as a peer with Product and Engineering leaders.\n\nCore Responsibilities:\n- Shape ambiguous, cross-team problems into shipped product work by balancing craft, speed, and business impact.\n- Own end-to-end design from concept to launch, delivering high-fidelity designs and production-ready prototypes.\n- Design across interconnected marketplace workflows and build shared leverage including prompt libraries, component generators, and workflow automations.\n- Partner with product, engineering, and commercial teams using research, data, and working prototypes to influence roadmaps.\n- Engage directly with buyers and suppliers to understand customer needs and mentor other designers through critique and inclusive practices.\n\nRequirements:\n- 8+ years of product design experience with a portfolio demonstrating craft excellence, systems thinking, and leadership through influence.\n- Practical experience with Figma, Git, and Jira, plus hands-on fluency with agentic AI tools such as Claude and code editors for prototyping in production.\n- Proven track record designing solutions across multiple teams and complex workflows in fast-paced environments.",
       "keywords": [
         {
           "keyword": "B2B Marketplace",
           "inProfile": true,
           "relevance": "required",
-          "note": "Led multi-cloud B2B marketplace transaction workflows at Tackle.io"
+          "note": "Direct match with Tackle.io multi-cloud marketplace experience"
         },
         {
           "keyword": "Systems Thinking",
           "inProfile": true,
           "relevance": "required",
-          "note": "Architected scalable design systems and complex enterprise workflows"
-        },
-        {
-          "keyword": "AI-Assisted Design (Claude/LLM)",
-          "inProfile": true,
-          "relevance": "required",
-          "note": "Uses Figma Make and Cursor in daily discovery and prototyping"
+          "note": "Demonstrated through scalable design systems and platform architecture"
         },
         {
           "keyword": "Figma",
           "inProfile": true,
           "relevance": "required",
-          "note": "Core design and design system tool across 10+ years"
+          "note": "Core tool in candidate profile"
         },
         {
-          "keyword": "8+ Years Experience",
+          "keyword": "AI Prototyping",
           "inProfile": true,
           "relevance": "required",
-          "note": "10+ years of product design experience"
+          "note": "Uses Figma Make and Cursor for rapid AI-assisted prototyping"
+        },
+        {
+          "keyword": "Cross-functional Leadership",
+          "inProfile": true,
+          "relevance": "required",
+          "note": "Experience partnering with PM, engineering, and executive leadership"
+        },
+        {
+          "keyword": "Mentorship",
+          "inProfile": true,
+          "relevance": "preferred",
+          "note": "Managed and mentored a team of 3 designers at Infragistics"
+        },
+        {
+          "keyword": "Git",
+          "inProfile": false,
+          "relevance": "required",
+          "note": "Profile lists Cursor; should highlight code-adjacent prototyping experience"
         }
       ],
       "status": "New",
-      "scannedAt": "2026-12-31T00:28:45.493Z",
+      "scannedAt": "2026-12-31T18:46:27.207Z",
       "isNew": true
     },
     {
@@ -2112,8 +2130,8 @@
       ],
       "status": "New",
       "scannedAt": "2026-12-31T00:28:45.493Z",
-      "isNew": true
+      "isNew": false
     }
   ],
-  "scannedAt": "2026-12-31T00:29:33.893Z"
+  "scannedAt": "2026-12-31T18:47:14.122Z"
 }
