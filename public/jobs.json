@@ -2082,56 +2082,56 @@
     {
       "id": "job-j25a0l",
       "title": "Staff Product Designer",
+      "specialty": "Family Experience",
       "company": "A Place for Mom",
       "companyDomain": "aplaceformom.com",
       "industry": "Marketplace",
       "location": "Remote (US)",
-      "postedAt": "2026-12-29",
+      "postedAt": "2026-12-30",
       "fitScore": 8,
       "fitTier": "Good Fit",
-      "fitExplanation": "Strong Staff-level remote U.S. opportunity at a well-funded, late-stage marketplace. Aligns well with Michael's strengths in complex multi-step decision journeys, CRM/advisor-connected workflows, and mentoring.",
-      "source": "Ashby / Jobicy",
+      "fitExplanation": "Strong match on title (Staff Product Designer), Remote US arrangement, and late-stage company scale ($1B+ valuation, backed by General Atlantic, Silver Lake, and Insight Partners). A Place for Mom operates a complex two-sided senior care marketplace with advisor-connected workflows and AI-enabled discovery, aligning well with Michael's marketplace and systems experience and his fluency with AI prototyping tools like Figma Make. Scored 8 rather than 9-10 because the Family Experience focus is primarily consumer-facing rather than enterprise B2B SaaS.",
+      "source": "Company Careers",
       "applyUrl": "N/A",
       "isOffLinkedIn": true,
-      "specialty": "Family Experience",
-      "salary": "$165,000 - $185,000",
-      "jobDescription": "A Place for Mom is a growth-equity-backed senior care marketplace connecting families with senior living communities and advisors. As a Staff Product Designer, you will lead product design for Consumer Experience across web properties and advisor-connected workflows.\n\nCore Responsibilities:\n- Lead end-to-end product design for Consumer workstreams from discovery and journey mapping through production-ready design.\n- Design connected experiences across APFM.com, AgingCare, Care Hub, advisor-connected CRM workflows, and AI-enabled channels.\n- Partner with cross-functional teams to frame problems, define success criteria, and translate complex decisions into intuitive workflows.\n- Leverage research, analytics, and funnel data to inform decisions, strengthen shared design patterns, and mentor designers.\n\nRequirements:\n- 7+ years of product design experience with strong interaction design, information architecture, systems thinking, and product judgment.\n- Proficiency in Figma, SaaS/CRM-connected workflows, and active experimentation with AI tools while understanding trust and quality risks.\n- Ability to navigate ambiguity and keep broader marketplace and service journeys in view.",
+      "jobDescription": "A Place for Mom is hiring a Staff Product Designer for its Family Experience / Consumer Experience team to help families and caregivers navigate complex, high-stakes senior care placement decisions across its two-sided marketplace.\n\nCore Responsibilities:\n• Own end-to-end product design for consumer and family journeys across the care placement lifecycle.\n• Partner with Product, Engineering, Research, Marketing, Analytics, Operations, and Sales leaders to turn ambiguous, emotionally complex decisions into clear, trustworthy workflows.\n• Design connected experiences spanning digital self-serve discovery, advisor-connected workflows, and emerging AI-enabled channels.\n• Prototype rapidly using modern AI-native design tools (such as Figma Make) while maintaining high standards for craft, accessibility, and system patterns.\n\nRequirements:\n• Senior/Staff-level product design experience owning complex, multi-step consumer or marketplace journeys end to end.\n• High-agency builder mindset with strong design judgment, systems thinking, and pragmatic collaboration across product and engineering.\n• Active experimentation with AI design and prototyping tools without compromising user understanding, ethics, or accessibility.\n• Strong track record tying design decisions to user confidence and measurable business outcomes.",
+      "salary": "$165k - $185k",
       "keywords": [
         {
-          "keyword": "Marketplace Design",
+          "keyword": "Marketplace UX",
           "inProfile": true,
           "relevance": "required",
-          "note": "Extensive marketplace UX experience at Tackle.io"
+          "note": "Two-sided senior care marketplace connecting families and providers; aligns with Tackle.io multi-cloud marketplace background."
         },
         {
-          "keyword": "CRM & Advisor Workflows",
+          "keyword": "Figma Make / AI Prototyping",
+          "inProfile": true,
+          "relevance": "required",
+          "note": "Explicitly mentions Figma Make and AI-forward prototyping; directly listed in candidate's tools."
+        },
+        {
+          "keyword": "End-to-End Product Design",
+          "inProfile": true,
+          "relevance": "required",
+          "note": "Full lifecycle ownership from ambiguous discovery to shipped outcomes."
+        },
+        {
+          "keyword": "Cross-Functional Leadership",
+          "inProfile": true,
+          "relevance": "required",
+          "note": "Partnering with PM, Engineering, Research, Sales, and Operations leadership."
+        },
+        {
+          "keyword": "Design Systems & Craft",
           "inProfile": true,
           "relevance": "preferred",
-          "note": "Designed Salesforce-integrated workflows at Tackle.io"
-        },
-        {
-          "keyword": "Figma",
-          "inProfile": true,
-          "relevance": "required",
-          "note": "Expert Figma and design systems user"
-        },
-        {
-          "keyword": "Mentorship",
-          "inProfile": true,
-          "relevance": "preferred",
-          "note": "Managed and mentored a team of 3 designers at Infragistics"
-        },
-        {
-          "keyword": "7+ Years Experience",
-          "inProfile": true,
-          "relevance": "required",
-          "note": "10+ years of product design experience"
+          "note": "Pushing for scalable system patterns, accessibility, and visual/interaction polish."
         }
       ],
       "status": "New",
-      "scannedAt": "2026-12-31T00:28:45.493Z",
-      "isNew": false
+      "scannedAt": "2027-01-01T18:53:00.169Z",
+      "isNew": true
     }
   ],
-  "scannedAt": "2027-01-01T00:37:16.123Z"
+  "scannedAt": "2027-01-01T18:54:38.081Z"
 }
