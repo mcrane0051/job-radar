@@ -1770,7 +1770,7 @@
       ],
       "status": "New",
       "scannedAt": "2026-12-31T18:46:27.207Z",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "job-9la9tn",
@@ -2077,7 +2077,7 @@
       ],
       "status": "New",
       "scannedAt": "2026-12-31T18:46:27.207Z",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "job-j25a0l",
@@ -2133,5 +2133,5 @@
       "isNew": false
     }
   ],
-  "scannedAt": "2026-12-31T18:47:14.122Z"
+  "scannedAt": "2027-01-01T00:37:16.123Z"
 }
